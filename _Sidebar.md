@@ -53,7 +53,7 @@ _**Expert Settings**_
   * Raspivid camera settings
 
 _**Extensions**_
-  * HDMI-in cards
+  * [HDMI-in cards](https://github.com/bortek/EZ-WifiBroadcast/wiki/Extensions-_-HDMI-in-Cards)
   * WebCams
   * Video Switcher
   * Thermal cameras
@@ -61,16 +61,17 @@ _**Extensions**_
 
 _**Common Issues**_
   * Known Limitations
-  * Latency delay issues
+  * [Latency delay issues](https://github.com/bortek/EZ-WifiBroadcast/wiki/Common-Isssues-_-Latency-delay-issues)
   * Bad wiring
   * HF Interference (UHF / regular RC / telemetry radios)
 
-_**Community Builds**_
-  * Pictures
-  * Tips and tricks
+_**Community**_
+  * [Pictures](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-_-Pictures)
+  * [3D Printed Assesories](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-_-3D-Printed-Cases)
+  * [Tips and tricks](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-_-Tips-and-tricks)
 
 _**Hall of Fame**_
   * Contributions
   * Donations
 
-_**Links**_
+[_*Links*_](https://github.com/bortek/EZ-WifiBroadcast/wiki/Links)
