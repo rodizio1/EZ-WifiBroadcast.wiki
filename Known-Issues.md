@@ -4,7 +4,7 @@ todo
 # Bad wiring
 todo
 
-# HF Interference (UHF / regular RC / telemetry radios)
+# HF Interference (UHF / RC Transmitters / telemetry radios)
 todo 
 
 # Latency/Delay issues
