@@ -60,15 +60,16 @@ _**Extensions / AddOns**_
   * FLIR
   * 360° cameras
 
-_**Known Issues**_
-  * Known Limitations
-  * [Latency delay issues](https://github.com/bortek/EZ-WifiBroadcast/wiki/Issues-:-Latency-delay-issues)
-  * Bad wiring
-  * HF Interference (UHF / regular RC / telemetry radios)
-
 _**Community-HUB**_
   * [Pictures](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-:-Pictures)
   * [3D Printed accessories](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-:-3D-Printed-accessories)
   * [Tips and tricks](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-:-Tips-and-tricks)
 
 [_*Links*_](https://github.com/bortek/EZ-WifiBroadcast/wiki/Links)
+
+***
+_**Known Issues**_
+  * Known Limitations
+  * [Latency delay issues](https://github.com/bortek/EZ-WifiBroadcast/wiki/Issues-:-Latency-delay-issues)
+  * Bad wiring
+  * HF Interference (UHF / regular RC / telemetry radios)
