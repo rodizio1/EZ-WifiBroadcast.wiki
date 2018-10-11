@@ -22,7 +22,7 @@ only blue items yet contain content
     * [Telemetry & OSD](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-Setup-_-Advanced-Options-_-Telemetry-&-OSD)
     * [Bi-directional Telemetry](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-Setup-_-Advanced-Options-_-Bidirectional-telemetry)
     * [Configuration Profiles](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-Setup-_-Advanced-Options-_-Configuration-profiles)
-    * USB Tethering
+    * [USB Tethering](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-Setup-_-Advanced-Options-_-USB-Tethering)
     * Wifi-Hotspot
     * Ethernet-Hotspot
     * Ground recording
