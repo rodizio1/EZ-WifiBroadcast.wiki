@@ -27,8 +27,8 @@ _**Software Setup**_
     * [Ethernet Tethering](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-:-Advanced-:-Ethernet-Tethering)
     * [Ground Recording](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-:-Advanced-:-Ground-Recording)
   * RC Control
-    * MavLink
-    * SUMD, IBUS,...
+    * RC via MavLink
+    * regular RC protocols
     * RC RSSI
     * FC Parameters
     * Reliable Setups
