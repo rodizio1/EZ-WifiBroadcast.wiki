@@ -1,18 +1,22 @@
 # UNDER CONSTRUCTION
-* [**Home**](https://github.com/bortek/EZ-WifiBroadcast/wiki)
-* **Introduction**
+
+[_**Home**_](https://github.com/bortek/EZ-WifiBroadcast/wiki)
+
+_**Introduction**_
   * Features & Principles
   * [Release Notes](https://github.com/bortek/EZ-WifiBroadcast/wiki/Release-notes)
   * [Related Software](https://github.com/bortek/EZ-WifiBroadcast/wiki/Related-software)
   * History
-* **Hardware Setup**
+
+_**Hardware Setup**_
   * [Wiring](https://github.com/bortek/EZ-WifiBroadcast/wiki/Wiring)
   * Powering (BECs)
   * [Supported SOCs](https://github.com/bortek/EZ-WifiBroadcast/wiki/Supported-SOCs)
   * [Supported WiFi Adapters](https://github.com/bortek/EZ-WifiBroadcast/wiki/Supported-WiFi-adapters)
   * [Antennas](https://github.com/bortek/EZ-WifiBroadcast/wiki/Antennas)
   * [Reliable Setups](https://github.com/bortek/EZ-WifiBroadcast/wiki/Well-performing-HW-setups)
-* **Software Setup**
+
+_**Software Setup**_
   * Quick Start Guide
   * General Setup Principles
   * Advanced Options
