@@ -26,7 +26,7 @@ _**Software Setup**_
     * [WiFi Hotspot](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-:-Advanced-:-WiFi-Hotspot)
     * [Ethernet Tethering](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-:-Advanced-:-Ethernet-Tethering)
     * [Ground Recording](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-:-Advanced-:-Ground-Recording)
-  * RC Control Setup
+  * RC Control
     * MavLink
     * SUMD, IBUS,...
     * RC RSSI
