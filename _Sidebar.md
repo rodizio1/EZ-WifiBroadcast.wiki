@@ -60,7 +60,7 @@ _**Extensions / AddOns**_
   * Thermal cameras
   * 360° cameras
 
-_**Common Issues**_
+_**Known Issues**_
   * Known Limitations
   * [Latency delay issues](https://github.com/bortek/EZ-WifiBroadcast/wiki/Common-Isssues-_-Latency-delay-issues)
   * Bad wiring
