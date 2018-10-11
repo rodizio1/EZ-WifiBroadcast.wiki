@@ -14,4 +14,4 @@ items with (°) contain content
   * Supported SOCs
   * [Supported WiFi Adapters](https://github.com/bortek/EZ-WifiBroadcast/wiki/Supported-WiFi-adapters)°
   * Antennas
-  * [Well performing HW-setups](https://github.com/bortek/EZ-WifiBroadcast/wiki/Well-performing-HW-setups)
+  * [Well tested Setups](https://github.com/bortek/EZ-WifiBroadcast/wiki/Well-performing-HW-setups)
