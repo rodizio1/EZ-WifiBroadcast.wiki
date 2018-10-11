@@ -1,3 +1,12 @@
+# Known Limitations
+todo
+
+# Bad wiring
+todo
+
+# HF Interference (UHF / regular RC / telemetry radios)
+todo 
+
 # Latency/Delay issues
 
 This page is to give some background and help regarding latency/delay issues some people have been reporting on 2.4GHz with Atheros cards. Starting with 1.6RC4 (soon to be released), there will be a dynamic bandwith reduction feature (as well as logging and graphing of the times this happens) that should further help mitigate the problem.
