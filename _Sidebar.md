@@ -65,8 +65,4 @@ _**Community-HUB**_
 [_*Links*_](https://github.com/bortek/EZ-WifiBroadcast/wiki/Links)
 
 ***
-_**Known Issues**_
-  * Known Limitations
-  * [Latency delay issues](https://github.com/bortek/EZ-WifiBroadcast/wiki/Issues-:-Latency-delay-issues)
-  * Bad wiring
-  * HF Interference (UHF / regular RC / telemetry radios)
+[_**Known Issues**_](https://github.com/bortek/EZ-WifiBroadcast/wiki/Known-Issues)
