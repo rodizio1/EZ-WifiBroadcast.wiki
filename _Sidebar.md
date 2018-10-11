@@ -19,7 +19,7 @@ only blue items yet contain content
   * Quick Start Guide
   * General Setup Principles
   * Advanced Setup Options
-    * Telemetry and OSD
+    * Telemetry & OSD
     * Bi-directional Telemetry
     * Using configuration profiles
     * USB Tethering
