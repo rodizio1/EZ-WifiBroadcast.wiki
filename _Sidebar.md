@@ -1,4 +1,5 @@
-[_***Home***_](https://github.com/bortek/EZ-WifiBroadcast/wiki)
+[ **Home** ](https://github.com/bortek/EZ-WifiBroadcast/wiki)
+
 
 _**Introduction**_
   * [Features](https://github.com/bortek/EZ-WifiBroadcast/wiki/Intro-:-Features)
