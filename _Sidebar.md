@@ -5,7 +5,7 @@
 _**Introduction**_
   * Features & Principles
   * [Release Notes](https://github.com/bortek/EZ-WifiBroadcast/wiki/Release-notes)
-  * [Related Software](https://github.com/bortek/EZ-WifiBroadcast/wiki/Related-software)
+  * [Related Software](https://github.com/bortek/EZ-WifiBroadcast/wiki/Introduction-_-Related-software)
   * History
 
 _**Hardware Setup**_
