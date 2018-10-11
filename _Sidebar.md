@@ -31,9 +31,9 @@
     * Reliable Setups
 * **Ground Stations**
   * Computer
-    * Mission Planner
-    * QGroundControl
-    * GStreamer
+    * [Mission Planner](https://github.com/bortek/EZ-WifiBroadcast/wiki/Ground-Stations-_-Computer-_-Mission-Planner)
+    * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/Ground-Stations-_-Computer-_-QGroundControl)
+    * [GStreamer](https://github.com/bortek/EZ-WifiBroadcast/wiki/Ground-Stations-_-Computer-_-GStreamer)
   * Apps
     * QGroundControl
     * Tower App
