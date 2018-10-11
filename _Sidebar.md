@@ -18,7 +18,7 @@ only blue items yet contain content
 * **Software Setup**
   * Quick Start Guide
   * General Setup Principles
-  * Advanced Setup Options
+  * Advanced Options
     * Telemetry & OSD
     * Bi-directional Telemetry
     * Using configuration profiles
