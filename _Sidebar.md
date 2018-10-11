@@ -8,3 +8,10 @@ items with (°) contain content
   * [Release Notes](https://github.com/bortek/EZ-WifiBroadcast/wiki/Release-notes)°
   * [Related Software](https://github.com/bortek/EZ-WifiBroadcast/wiki/Related-software)°
   * [History](https://github.com/bortek/EZ-WifiBroadcast/wiki/History)
+* Hardware Setup
+  * [Wiring](https://github.com/bortek/EZ-WifiBroadcast/wiki/Wiring)°
+  * Powering (BECs)
+  * Supported SOCs
+  * [Supported WiFi Adapters](https://github.com/bortek/EZ-WifiBroadcast/wiki/Supported-WiFi-adapters)°
+  * Antennas
+  * [Well performing HW-setups](https://github.com/bortek/EZ-WifiBroadcast/wiki/Well-performing-HW-setups)
