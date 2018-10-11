@@ -1,6 +1,4 @@
-# UNDER CONSTRUCTION
-
-[_**Home**_](https://github.com/bortek/EZ-WifiBroadcast/wiki)
+[_***Home***_](https://github.com/bortek/EZ-WifiBroadcast/wiki)
 
 _**Introduction**_
   * [Features](https://github.com/bortek/EZ-WifiBroadcast/wiki/Intro-:-Features)
@@ -67,8 +65,8 @@ _**Known Issues**_
   * HF Interference (UHF / regular RC / telemetry radios)
 
 _**Community-HUB**_
-  * [Pictures](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-_-Pictures)
-  * [3D Printed accessories](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-_-3D-Printed-accessories)
-  * [Tips and tricks](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-_-Tips-and-tricks)
+  * [Pictures](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-:-Pictures)
+  * [3D Printed accessories](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-:-3D-Printed-accessories)
+  * [Tips and tricks](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-:-Tips-and-tricks)
 
 [_*Links*_](https://github.com/bortek/EZ-WifiBroadcast/wiki/Links)
