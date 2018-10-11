@@ -33,7 +33,8 @@
   * Computer
     * Mission Planner
     * QGroundControl
-    * Tower
+    * GStreamer
   * Apps
     * QGroundControl
+    * Tower App
     * FPV_VR
