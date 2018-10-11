@@ -4,4 +4,4 @@ Connect your device either via USB Tethering, Wifi-Hotspot or Ethernet-Hotspot t
 
 ### Windows:
 #### Mission Planner:
-tbd
+...tbd
