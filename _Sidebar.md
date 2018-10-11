@@ -49,9 +49,9 @@ _**Ground Stations**_
 _**Expert Settings**_
   * Understanding MAVLink message types
   * Serial Port settings (SRx_parameters)
-  * [Transmit power settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-Settings-_-Transmit-power-settings)
-  * [Linux console](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-Settings-_-Linux-console)
-  * [Raspivid camera settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-Settings-_-Raspivid-camera-settings)
+  * [Transmit power settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-Transmit-power-settings)
+  * [Linux console](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-Linux-console)
+  * [Raspivid camera settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-Raspivid-camera-settings)
 
 _**Extensions / AddOns**_
   * [HDMI-in cards](https://github.com/bortek/EZ-WifiBroadcast/wiki/Extensions-_-HDMI-in-Cards)
