@@ -14,4 +14,21 @@ only blue items yet contain content
   * [Supported SOCs](https://github.com/bortek/EZ-WifiBroadcast/wiki/Supported-SOCs)
   * [Supported WiFi Adapters](https://github.com/bortek/EZ-WifiBroadcast/wiki/Supported-WiFi-adapters)
   * [Antennas](https://github.com/bortek/EZ-WifiBroadcast/wiki/Antennas)
-  * [Reliable HW-Setups](https://github.com/bortek/EZ-WifiBroadcast/wiki/Well-performing-HW-setups)
+  * [Reliable Setups](https://github.com/bortek/EZ-WifiBroadcast/wiki/Well-performing-HW-setups)
+* Software Setup
+  * Quick Start Guide
+  * General Setup Principles
+  * Advanced Setup Options
+    * Telemetry and OSD
+    * Bi-directional Telemetry
+    * Using configuration profiles
+    * USB Tethering
+    * Wifi-Hotspot
+    * Ethernet-Hotspot
+    * Ground recording
+  * RC Control Setup
+    * MavLink
+    * SUMD, IBUS,...
+    * RC RSSI
+    * FC Parameters
+    * Reliable Setups
