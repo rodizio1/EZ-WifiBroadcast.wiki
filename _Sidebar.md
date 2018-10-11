@@ -44,7 +44,6 @@ _**Ground Stations**_
   * [Fishing FanCam](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-FishingFanCam) (App)
 
 _**Expert Settings**_
-  * Understanding MAVLink message types
   * [OSD MAVLink message types](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-OSD-MAVLink-message-types)
   * Serial Port settings (SRx_parameters)
   * [Transmit power settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-Transmit-power-settings)
