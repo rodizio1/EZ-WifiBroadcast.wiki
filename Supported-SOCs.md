@@ -8,8 +8,8 @@ EZ-WiFiBraodcast as of now supports the follwing SOCs - **(NOTE: RX Pi needs to 
 * Odroid-W
 
 Supported Cameras are:
-* Raspberry Pi Camera Module V1
-* Raspberry Pi Camera Module V2 
+* Raspberry Pi Camera Module V1 ("V1.3" on the PCB)
+* Raspberry Pi Camera Module V2 ("V2.1" on the PCB)
 
 ### *Notes 
 TX: The CPUs are around 75% maxxed out with standard settings (6Mbit bitrate, 8/4/1024 FEC). Two TX dongles and bitrates above about 9Mbit/s (depending on FEC settings etc.) will not be possible.
