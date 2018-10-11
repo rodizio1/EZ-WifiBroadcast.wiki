@@ -1,4 +1,4 @@
-MENU UNDER CONSTRUCTION
+UNDER CONSTRUCTION
 
 items with (°) contain content
 
