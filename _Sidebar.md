@@ -35,15 +35,13 @@ _**RC Control**_
   * Reliable Setups
 
 _**Ground Stations**_
-  * Computer
-    * [Mission Planner](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-Mission-Planner)
-    * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-QGroundControl)
-    * [GStreamer](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-GStreamer)
-  * Apps
-    * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-QGroundControl)
-    * [Tower](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-Tower) 
-    * [FPV_VR](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-FPV_VR)
-    * [Fishing FanCam](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-FishingFanCam)
+  * [Mission Planner](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-Mission-Planner) (PC)
+  * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-QGroundControl) (PC)
+  * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-QGroundControl) (App)
+  * [GStreamer](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-GStreamer) (PC)
+  * [Tower](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-Tower)  (App)
+  * [FPV_VR](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-FPV_VR) (App)
+  * [Fishing FanCam](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-FishingFanCam) (App)
 
 _**Expert Settings**_
   * Understanding MAVLink message types
