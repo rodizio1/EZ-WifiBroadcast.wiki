@@ -21,7 +21,7 @@ only blue items yet contain content
   * Advanced Options
     * Telemetry & OSD
     * Bi-directional Telemetry
-    * Configuration Profiles
+    * [Configuration Profiles](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-Setup-_-Advanced-Options-_-Configuration-profiles)
     * USB Tethering
     * Wifi-Hotspot
     * Ethernet-Hotspot
