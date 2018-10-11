@@ -9,13 +9,13 @@ _**Introduction**_
   * History
 
 _**Hardware Setup**_
-  * [Wiring](https://github.com/bortek/EZ-WifiBroadcast/wiki/Wiring)
+  * [Wiring](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-_-Wiring)
   * Powering (BECs)
-  * [Supported SOCs](https://github.com/bortek/EZ-WifiBroadcast/wiki/Supported-SOCs)
-  * [Supported WiFi Adapters](Hardware _ Supported WiFi adapters)
-  * [Supported Displays](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-Setups-_-Supported-Displays) 
-  * [Antennas](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-Setups-_-Antennas)
-  * [Reliable Setups](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-Setups-_-Reliable-Setups)
+  * [Supported SOCs](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-:-Supported-SOCs)
+  * [Supported WiFi Adapters](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-_-Supported-WiFi-adapters)
+  * [Supported Displays](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-:-Supported-Displays) 
+  * [Antennas](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-:-Antennas)
+  * [Reliable Setups](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-:-Reliable-Setups)
 
 _**Software Setup**_
   * Quick Start Guide
