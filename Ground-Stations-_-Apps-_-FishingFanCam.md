@@ -1,0 +1,13 @@
+## Displaying the video stream on a Mobile App (Android / iOS )
+
+Connect your device either via USB Tethering, Wifi-Hotspot or Ethernet-Hotspot to the Wifibroadcast RX.
+
+### iPhone/iPad:
+[Fishing FanCam app](https://itunes.apple.com/us/app/fishing-fancam/id1187600031)
+
+- Click on the eye icon (on the bottom right)
+- Now a debug screen appears, select all on the upper bar, delete all parameters and set:
+
+`udpsrc port=5000 ! h264parse ! avdec_h264 ! autovideosink sync=false`
+
+Set `FORWARD_STREAM=raw` in wifibroadcast-1.txt to send a raw h264 stream
