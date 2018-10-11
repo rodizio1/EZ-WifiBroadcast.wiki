@@ -37,9 +37,9 @@ _**Software Setup**_
 
 _**Ground Stations**_
   * Computer
-    * [Mission Planner](https://github.com/bortek/EZ-WifiBroadcast/wiki/Ground-Stations-_-Computer-_-Mission-Planner)
-    * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/Ground-Stations-_-Computer-_-QGroundControl)
-    * [GStreamer](https://github.com/bortek/EZ-WifiBroadcast/wiki/Ground-Stations-_-Computer-_-GStreamer)
+    * [Mission Planner](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-Mission-Planner)
+    * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-QGroundControl)
+    * [GStreamer](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-GStreamer)
   * Apps
     * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/Ground-Stations-_-Apps-_-QGroundControl)
     * [Tower](https://github.com/bortek/EZ-WifiBroadcast/wiki/Ground-Stations-_-Apps-_-Tower) 
