@@ -66,7 +66,7 @@ _**Known Issues**_
   * Bad wiring
   * HF Interference (UHF / regular RC / telemetry radios)
 
-_**Community**_
+_**Community-HUB**_
   * [Pictures](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-_-Pictures)
   * [3D Printed accessories](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-_-3D-Printed-accessories)
   * [Tips and tricks](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-_-Tips-and-tricks)
