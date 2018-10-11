@@ -14,7 +14,7 @@ _**Hardware Setup**_
   * [Supported SOCs](https://github.com/bortek/EZ-WifiBroadcast/wiki/Supported-SOCs)
   * [Supported WiFi Adapters](https://github.com/bortek/EZ-WifiBroadcast/wiki/Supported-WiFi-adapters)
   * [Antennas](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-_-Antennas)
-  * [Reliable Setups](https://github.com/bortek/EZ-WifiBroadcast/wiki/Well-performing-HW-setups)
+  * [Reliable Setups](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-Setups---Reliable-Setups)
 
 _**Software Setup**_
   * Quick Start Guide
@@ -48,9 +48,9 @@ _**Ground Stations**_
 _**Expert Settings**_
   * Understanding MAVLink message types
   * Serial Port settings (SRx_parameters)
-  * Transmit power settings
-  * Linux console
-  * Raspivid camera settings
+  * [Transmit power settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-Settings-_-Transmit-power-settings)
+  * [Linux console](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-Settings-_-Linux-console)
+  * [Raspivid camera settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-Settings-_-Raspivid-camera-settings)
 
 _**Extensions**_
   * [HDMI-in cards](https://github.com/bortek/EZ-WifiBroadcast/wiki/Extensions-_-HDMI-in-Cards)
