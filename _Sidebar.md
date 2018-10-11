@@ -13,5 +13,5 @@ only blue items yet contain content
   * Powering (BECs)
   * [Supported SOCs](https://github.com/bortek/EZ-WifiBroadcast/wiki/Supported-SOCs)
   * [Supported WiFi Adapters](https://github.com/bortek/EZ-WifiBroadcast/wiki/Supported-WiFi-adapters)
-  * Antennas
+  * [Antennas](https://github.com/bortek/EZ-WifiBroadcast/wiki/Antennas)
   * [Reliable HW-Setups](https://github.com/bortek/EZ-WifiBroadcast/wiki/Well-performing-HW-setups)
