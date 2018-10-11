@@ -1,6 +1,6 @@
 # UNDER CONSTRUCTION
 
-only blue items yet contain content
+only blue items contain content
 ***
 * [**Home**](https://github.com/bortek/EZ-WifiBroadcast/wiki)
 * **Introduction**
