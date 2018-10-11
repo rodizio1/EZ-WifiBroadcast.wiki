@@ -67,7 +67,7 @@ _**Common Issues**_
 
 _**Community**_
   * [Pictures](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-_-Pictures)
-  * [3D Printed Assesories](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-_-3D-Printed-Cases)
+  * [3D Printed accessories](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-_-3D-Printed-accessories)
   * [Tips and tricks](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-_-Tips-and-tricks)
 
 _**Hall of Fame**_
