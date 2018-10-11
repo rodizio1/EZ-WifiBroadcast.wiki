@@ -96,9 +96,5 @@ Virtually any screen/monitor connected to the HDMI port on your Pi will work. Be
 
 Please note that the monitor has to be connected and powered before the Pi is powered because the auto-detection only works at start-up. You can define your (custom) monitor resolution in config.txt statically though to be able to connect the monitor after the Pi is already running.
 
-### Tested Raspberry Pi Hardware
-- Pi1 B+, Pi 1A+, Pi2 B, Pi3 B, Pi Zero 1.3, Pi Zero W, Odroid-W
-- Official Pi V1 Cam ("V1.3" on the PCB), official Pi V2 Cam ("V2.1" on the PCB)
-
 Take a look [at the pictures](https://github.com/bortek/EZ-WifiBroadcast/wiki/Pictures) of the hardware and their weights.
 
