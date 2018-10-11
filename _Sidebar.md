@@ -3,7 +3,7 @@
 [_**Home**_](https://github.com/bortek/EZ-WifiBroadcast/wiki)
 
 _**Introduction**_
-  * Features & Principles
+  * Features
   * [Release Notes](https://github.com/bortek/EZ-WifiBroadcast/wiki/Release-notes)
   * [Related Software](https://github.com/bortek/EZ-WifiBroadcast/wiki/Introduction-_-Related-software)
   * History
