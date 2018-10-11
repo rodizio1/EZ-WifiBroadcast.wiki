@@ -41,10 +41,10 @@ _**Ground Stations**_
     * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-QGroundControl)
     * [GStreamer](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-GStreamer)
   * Apps
-    * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/Ground-Stations-_-Apps-_-QGroundControl)
-    * [Tower](https://github.com/bortek/EZ-WifiBroadcast/wiki/Ground-Stations-_-Apps-_-Tower) 
-    * [FPV_VR](https://github.com/bortek/EZ-WifiBroadcast/wiki/Ground-Stations-_-Apps-_-FPV_VR)
-    * [Fishing FanCam](https://github.com/bortek/EZ-WifiBroadcast/wiki/Ground-Stations-_-Apps-_-FishingFanCam)
+    * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-QGroundControl)
+    * [Tower](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-Tower) 
+    * [FPV_VR](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-FPV_VR)
+    * [Fishing FanCam](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-FishingFanCam)
 
 _**Expert Settings**_
   * Understanding MAVLink message types
