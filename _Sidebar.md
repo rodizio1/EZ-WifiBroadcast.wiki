@@ -71,8 +71,4 @@ _**Community-HUB**_
   * [3D Printed accessories](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-_-3D-Printed-accessories)
   * [Tips and tricks](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-_-Tips-and-tricks)
 
-_**Hall of Fame**_
-  * Contributions
-  * Donations
-
 [_*Links*_](https://github.com/bortek/EZ-WifiBroadcast/wiki/Links)
