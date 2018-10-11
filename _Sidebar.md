@@ -44,7 +44,8 @@ _**Ground Stations**_
     * [Tower](https://github.com/bortek/EZ-WifiBroadcast/wiki/Ground-Stations-_-Apps-_-Tower) 
     * [FPV_VR](https://github.com/bortek/EZ-WifiBroadcast/wiki/Ground-Stations-_-Apps-_-FPV_VR)
     * [Fishing FanCam](https://github.com/bortek/EZ-WifiBroadcast/wiki/Ground-Stations-_-Apps-_-FishingFanCam)
-_**Advanced Setup**_
+
+_**Expert Settings**_
   * Understanding MAVLink message types
   * Serial Port settings (SRx_parameters)
   * Transmit power settings
