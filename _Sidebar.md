@@ -9,7 +9,7 @@ _**Introduction**_
   * History
 
 _**Hardware Setup**_
-  * [Proper Wiring!](Hardware : Propper Wiring)
+  * [Proper Wiring!](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-:-Propper-Wiring)
   * Powering (BECs)
   * [Supported SOCs](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-:-Supported-SOCs)
   * [Supported WiFi Adapters](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-_-Supported-WiFi-adapters)
