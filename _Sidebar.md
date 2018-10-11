@@ -3,9 +3,9 @@
 [_**Home**_](https://github.com/bortek/EZ-WifiBroadcast/wiki)
 
 _**Introduction**_
-  * [Features](https://github.com/bortek/EZ-WifiBroadcast/wiki/Introduction-_-Features)
-  * [Release Notes](https://github.com/bortek/EZ-WifiBroadcast/wiki/Release-notes)
-  * [Related Software](https://github.com/bortek/EZ-WifiBroadcast/wiki/Introduction-_-Related-software)
+  * [Features](https://github.com/bortek/EZ-WifiBroadcast/wiki/Intro-:-Features)
+  * [Release Notes](https://github.com/bortek/EZ-WifiBroadcast/wiki/Intro-:-Release-notes)
+  * [Related Software](https://github.com/bortek/EZ-WifiBroadcast/wiki/Intro-:-Related-software)
   * History
 
 _**Hardware Setup**_
