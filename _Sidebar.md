@@ -1,5 +1,4 @@
 # UNDER CONSTRUCTION
-***
 * [**Home**](https://github.com/bortek/EZ-WifiBroadcast/wiki)
 * **Introduction**
   * Features & Principles
