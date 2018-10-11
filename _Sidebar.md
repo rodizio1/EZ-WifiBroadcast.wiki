@@ -30,7 +30,7 @@
     * FC Parameters
     * Reliable Setups
 * **Ground Stations**
-  * PC / Macintosh
+  * Computer
     * Mission Planner
     * QGroundControl
     * Tower
