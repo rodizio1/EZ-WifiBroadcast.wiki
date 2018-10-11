@@ -23,9 +23,9 @@ only blue items yet contain content
     * [Bi-directional Telemetry](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-Setup-_-Advanced-Options-_-Bidirectional-telemetry)
     * [Configuration Profiles](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-Setup-_-Advanced-Options-_-Configuration-profiles)
     * [USB Tethering](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-Setup-_-Advanced-Options-_-USB-Tethering)
-    * Wifi-Hotspot
-    * Ethernet-Hotspot
-    * Ground recording
+    * [WiFi Hotspot](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-Setup-_-Advanced-Options-_-WiFi-Hotspot)
+    * [Ethernet Tethering](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-Setup-_-Advanced-Options-_-Ethernet-Tethering)
+    * [Ground Recording](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-Setup-_-Advanced-Options-_-Ground-Recording)
   * RC Control Setup
     * MavLink
     * SUMD, IBUS,...
