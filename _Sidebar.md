@@ -19,7 +19,7 @@ only blue items yet contain content
   * Quick Start Guide
   * General Setup Principles
   * Advanced Options
-    * Telemetry & OSD
+    * [Telemetry & OSD](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-Setup-_-Advanced-Options-_-Telemetry-&-OSD)
     * [Bi-directional Telemetry](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-Setup---Advanced-Options---Bi-directional-telemetry)
     * [Configuration Profiles](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-Setup-_-Advanced-Options-_-Configuration-profiles)
     * USB Tethering
