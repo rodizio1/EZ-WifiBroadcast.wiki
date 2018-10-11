@@ -11,7 +11,7 @@ items with (°) contain content
 * Hardware Setup
   * [Wiring](https://github.com/bortek/EZ-WifiBroadcast/wiki/Wiring)°
   * Powering (BECs)
-  * [Supported SOCs](https://github.com/bortek/EZ-WifiBroadcast/wiki/Supported-SOCs)
+  * [Supported SOCs](https://github.com/bortek/EZ-WifiBroadcast/wiki/Supported-SOCs)°
   * [Supported WiFi Adapters](https://github.com/bortek/EZ-WifiBroadcast/wiki/Supported-WiFi-adapters)°
   * Antennas
   * [Reliable HW-Setups](https://github.com/bortek/EZ-WifiBroadcast/wiki/Well-performing-HW-setups)°
