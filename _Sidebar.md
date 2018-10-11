@@ -1,7 +1,7 @@
 UNDER CONSTRUCTION
 
 only blue items yet contain content
-
+***
 * [Home](https://github.com/bortek/EZ-WifiBroadcast/wiki)
 * Introduction
   * Features & Principles
