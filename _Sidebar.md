@@ -21,7 +21,7 @@ only blue items yet contain content
   * Advanced Options
     * Telemetry & OSD
     * Bi-directional Telemetry
-    * Using configuration profiles
+    * Configuration Profiles
     * USB Tethering
     * Wifi-Hotspot
     * Ethernet-Hotspot
