@@ -35,6 +35,7 @@
     * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/Ground-Stations-_-Computer-_-QGroundControl)
     * [GStreamer](https://github.com/bortek/EZ-WifiBroadcast/wiki/Ground-Stations-_-Computer-_-GStreamer)
   * Apps
-    * QGroundControl
-    * Tower App
+    * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/Ground-Stations-_-Apps-_-QGroundControl)
+    * Tower 
     * FPV_VR
+    * Fishing FanCam 
