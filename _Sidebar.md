@@ -41,7 +41,7 @@ _**Ground Stations**_
   * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-QGroundControl) (PC / Mac / Android /iOS)
   * APM Planner (Linux)
   * [Tower](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Tower) (Android)
-  * [FPV_VR](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-FPV_VR) (Android)
+  * [FPV_VR](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-FPV_VR) (Android)
   * [GStreamer](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-GStreamer) (PC / Mac / Linux)
   * [Fishing FanCam](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-FishingFanCam) (App)
 
