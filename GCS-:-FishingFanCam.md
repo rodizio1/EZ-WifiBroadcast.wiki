@@ -2,9 +2,10 @@
 
 Connect your device either via USB Tethering, Wifi-Hotspot or Ethernet-Hotspot to the Wifibroadcast RX.
 
-### iPhone/iPad:
+## iPhone/iPad:
 [Fishing FanCam app](https://itunes.apple.com/us/app/fishing-fancam/id1187600031)
 
+### Fishing Fan Cam App Settings
 - Click on the eye icon (on the bottom right)
 - Now a debug screen appears, select all on the upper bar, delete all parameters and set:
 
