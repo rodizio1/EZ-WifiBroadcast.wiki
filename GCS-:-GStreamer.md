@@ -13,7 +13,7 @@ Set `FORWARD_STREAM=raw` in wifibroadcast-1.txt to send a raw h264 stream
 
 Some people reported the necessity to add the gst-launch-1.0.exe application to their firewall exception list, see this video for more info: https://www.youtube.com/watch?v=eHCfyWhEAvI
 
-### GstreamerHUD:
+#### GstreamerHUD:
 Another Option is GStreamerHUD, see Github page here:
 https://github.com/MovLab2/GStreamerHUD
 
