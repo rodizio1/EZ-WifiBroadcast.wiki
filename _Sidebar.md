@@ -43,7 +43,7 @@ _**Ground Stations**_
   * [Tower](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Tower) (Android)
   * [FPV_VR](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-FPV_VR) (Android)
   * [GStreamer](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-GStreamer) (PC / Mac / Linux)
-  * [Fishing FanCam](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-FishingFanCam) (App)
+  * [Fishing FanCam](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-FishingFanCam) (iOS)
 
 
 _**Expert Settings**_
