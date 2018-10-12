@@ -44,7 +44,7 @@ _**Ground Stations**_
   * [FPV_VR](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-FPV_VR) (Android)
   * [GStreamer](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-GStreamer) (PC / Mac / Linux)
   * [Fishing FanCam](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-FishingFanCam) (App)
-  * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-QGroundControl) (App)
+
 
 _**Expert Settings**_
   * [OSD MAVLink message types](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-OSD-MAVLink-message-types)
