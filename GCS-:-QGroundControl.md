@@ -1,4 +1,4 @@
-## Displaying the video stream on a Windows/Linux/Mac PC
+## Displaying the video stream via _**QGroundControl**_
 
 Connect your device either via USB Tethering, Wifi-Hotspot or Ethernet-Hotspot to the Wifibroadcast RX.
 
