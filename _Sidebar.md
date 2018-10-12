@@ -37,6 +37,13 @@ _**RC Control**_
   * Reliable Setups
 
 _**Ground Stations**_
+  * Mission Planner (PC / Mac)
+  * QgroundControl (PC / Mac / Android /iOS)
+  * APM Planner (Linux)
+  * Tower (Android)
+  * FPV_VR (Android)
+
+
   * [Mission Planner](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-Mission-Planner) (PC)
   * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-QGroundControl) (PC)
   * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-QGroundControl) (App)
