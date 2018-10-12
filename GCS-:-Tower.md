@@ -1,4 +1,4 @@
-## Displaying the video stream on a Mobile App (Android / iOS )
+## Displaying the video stream via _**Tower**_
 
 Connect your device either via USB Tethering, Wifi-Hotspot or Ethernet-Hotspot to the Wifibroadcast RX.
 
