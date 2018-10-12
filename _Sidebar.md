@@ -37,20 +37,14 @@ _**RC Control**_
   * Reliable Setups
 
 _**Ground Stations**_
-  * Mission Planner (PC / Mac)
-  * QgroundControl (PC / Mac / Android /iOS)
+  * [Mission Planner](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-Mission-Planner) (PC / Mac)
+  * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-QGroundControl) (PC / Mac / Android /iOS)
   * APM Planner (Linux)
-  * Tower (Android)
-  * FPV_VR (Android)
-
-
-  * [Mission Planner](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-Mission-Planner) (PC)
-  * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-QGroundControl) (PC)
-  * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-QGroundControl) (App)
-  * [GStreamer](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-GStreamer) (PC)
-  * [Tower](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-Tower)  (App)
-  * [FPV_VR](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-FPV_VR) (App)
+  * [Tower](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-Tower) (Android)
+  * [FPV_VR](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-FPV_VR) (Android)
+  * [GStreamer](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-GStreamer) (PC / Mac / Linux)
   * [Fishing FanCam](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-FishingFanCam) (App)
+  * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-QGroundControl) (App)
 
 _**Expert Settings**_
   * [OSD MAVLink message types](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-OSD-MAVLink-message-types)
