@@ -37,8 +37,8 @@ _**RC Control**_
   * Reliable Setups
 
 _**Ground Stations**_
-  * [Mission Planner](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-Mission-Planner) (PC / Mac)
-  * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-PC-:-QGroundControl) (PC / Mac / Android /iOS)
+  * [Mission Planner](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Mission-Planner) (PC / Mac)
+  * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-QGroundControl) (PC / Mac / Android /iOS)
   * APM Planner (Linux)
   * [Tower](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-Tower) (Android)
   * [FPV_VR](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-:-Apps-:-FPV_VR) (Android)
