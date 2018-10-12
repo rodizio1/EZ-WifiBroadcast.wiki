@@ -1,9 +1,8 @@
-## Displaying the video stream on a Windows/Linux/Mac PC
+## Displaying the video stream via _**GStreamer**_
 
 Connect your device either via USB Tethering, Wifi-Hotspot or Ethernet-Hotspot to the Wifibroadcast RX.
 
-### Windows:
-#### Gstreamer:
+## Windows:
 [Gstreamer 32-Bit Windows](https://gstreamer.freedesktop.org/data/pkg/windows/1.10.2/gstreamer-1.0-x86-1.10.2.msi)
 [Gstreamer 64-Bit Windows](https://gstreamer.freedesktop.org/data/pkg/windows/1.10.2/gstreamer-1.0-x86_64-1.10.2.msi)
 
@@ -14,7 +13,7 @@ Set `FORWARD_STREAM=raw` in wifibroadcast-1.txt to send a raw h264 stream
 
 Some people reported the necessity to add the gst-launch-1.0.exe application to their firewall exception list, see this video for more info: https://www.youtube.com/watch?v=eHCfyWhEAvI
 
-#### GstreamerHUD:
+### GstreamerHUD:
 Another Option is GStreamerHUD, see Github page here:
 https://github.com/MovLab2/GStreamerHUD
 
@@ -24,7 +23,7 @@ In case you get an error message that "api-ms-win-crt-runtime-l1-1-0.dll" is mis
 
 See [here](https://www.youtube.com/watch?v=eHCfyWhEAvI) for a video: 
 
-### Linux:
+## Linux:
 Install gstreamer using the package management system of your linux distribution
 
 Use the following commandline:
