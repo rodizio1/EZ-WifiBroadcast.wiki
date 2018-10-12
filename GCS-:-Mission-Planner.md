@@ -3,5 +3,7 @@
 Connect your device either via USB Tethering, Wifi-Hotspot or Ethernet-Hotspot to the Wifibroadcast RX.
 
 ### Windows:
-#### Mission Planner:
+...tbd
+
+### Macintosh:
 ...tbd
