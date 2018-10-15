@@ -51,6 +51,7 @@ _**Expert Settings**_
   * Serial Port settings (SRx_parameters)
   * [Transmit power settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-Transmit-power-settings)
   * [Linux console](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-Linux-console)
+  * [Mounting Images](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-Mounting-images)
   * [Raspivid camera settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-Raspivid-camera-settings)
 
 _**Extensions / AddOns**_
