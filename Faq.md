@@ -1,7 +1,10 @@
-* What is the lowest latency I can achieve?
-* What kind of range can I expect?
-* How long does WBC take to regain a lost “connection”? 
-WBC behaves similarly to analog radio. If the signal is disrupted it will come back almost instantly once the disruption cause is eliminated.
+* What is the lowest latency I can achieve? 110ms. Although most setups are in the 125ms range.
+
+* What kind of range can I expect? Depends. 
+Common setups easily achieve 1-3 km. Long range builds have achieved 25 km and more!
+
+* How long does WBC take to regain a lost “connection”? Instantaneous. 
+WBC behaves similarly to analog radio. If the signal is disrupted it will come back almost instantly once the interference is eliminated.
 
 * What are my WBC frequency options so I don’t conflict with my rc transmitter? 
 Best solution is use WBC for rc control. Otherwise WBC can run on 2.4ghz(most common) or 5.8ghz depending on your WiFi dongles. Some dongles are capable of 2.3ghz, however interference has been reported with 2.4ghz transmitters.
