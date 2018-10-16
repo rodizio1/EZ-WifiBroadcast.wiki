@@ -7,7 +7,7 @@ For Pi Zero and TPLink WN722N wifi stick.
 
 There are more cases on the thingiverse.com if you search for wifibroadcast you will get a few results.
 
-![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/case1.jpg){:height="50%" width="50%"}
+![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/case1.jpg){:height="50%" width="10%"}
 ![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/case2.jpg)
 ![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/case3.jpg)
 ![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/case4.jpg)
