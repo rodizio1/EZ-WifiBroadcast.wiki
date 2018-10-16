@@ -18,7 +18,8 @@ Short answer, No. Several limitations apply: WBC OS is raspian, the tx pi requir
 * Can I use this other WiFi dongle that’s not on the list?
 Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable of monitor mode and packet injection. Only some chips are capable of this and then must have compatible drivers.
 
-* Why can’t I just use the pi onboard WiFi for WBC?
+* Why can’t I just use the pi onboard WiFi for WBC? Currently the built-in WiFi does not have the driver support in order to achieve monitor mode and packet injection. The Nexmon project has had limited success but testing has revealed low data injection rates with the pi.
+
 * Why am I getting so many artifacts in my image?
 * Why do I get a low power warning?
 * How many WiFi dongles can I use?
@@ -27,11 +28,18 @@ Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable o
 * Can someone else watch my video stream?
 * Where did my recorded video go?
 * Why is the OSD not on the video recording?
-* What is diversity?
-* Is latency going to improve in future updates?
+
+* What is diversity? A technique to improve the reliability and quality of our WiFi transmission. Multiple antenna and WiFi dongles are used to send and receive signals of slightly different quality which are then combined to get the best result. WBC supports both transmit and receive diversity however in practice most users only add multiple WiFi dongles to the RX Pi. This is perhaps the single biggest improvement you can make for a better experience.
+
+* What is FEC? Forward error correction. In addition to diversity, FEC improves the reliability of the data received by encoding the video frames using an error correcting method. It works at the expense of bandwidth. More FEC can also influence how quickly a corrupt image can recover, more FEC can increase latency, and decrease quality. FEC is part of a balance between number of data blocks and length.
+
+* Is latency going to improve in future updates? Most likely not. Currently several image frames appear to be held in the Broadcom gpu buffer. The Broadcom gpu is closed source and devs feel we are getting the most out of it that is possible.
+
 * How much transmission power is being output?
 * What do these numbers mean on the OSD display?
-* Which rc protocols are supported?
+
+* Which rc protocols are supported? Sumd, ibus, srxl, and Mavlink. Note that Mavlink rc is sending control override messages to send inputs to the flight controller.
+
 * Which telemetry protocols are supported?
 * What is Dronebridge and how is it different?
 * How can I support this project?
