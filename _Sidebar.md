@@ -58,7 +58,7 @@ _**Extensions / AddOns**_
   * [HDMI-in cards](https://github.com/bortek/EZ-WifiBroadcast/wiki/AddOns-:-HDMI-in-Cards)
   * WebCams
   * Video Switcher
-  * FLIR
+  * Thermal (FLIR, Seek)
   * 360° cameras
 
 _**Community-HUB**_
