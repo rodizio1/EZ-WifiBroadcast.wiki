@@ -1,6 +1,7 @@
-### 3D Printed case from RCGroups user mmormota
+If you own a 3D printer then you can choose from ready made models of cases and print them in any color and size.
 
-For Pi Zero and TPLink WN722N wifi stick. If you have a 3D printer and want to print it you there are STL files as well as Solidworks file for further enhancing the model.
+
+For Pi Zero and TPLink WN722N wifi stick.
 
 [Download 3D printed Case files](https://drive.google.com/open?id=0B8ke2EKPqvORMjExVWpnTUY2aWM)
 
@@ -18,7 +19,7 @@ For Pi0 and TPLink 722N.
 
 [STL file download](http://www.unmanned-technologies.de/wp-content/uploads/2017/03/EZ-Wifi_Case_FinGadar.zip)
 
-![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/BEC_Gummi.jpg)
+<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/BEC_Gummi.jpg" height=200 />
 ![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/Cam_Waage.jpg)
 ![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/Deckel_Unterseite.jpg)
 ![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/Einbau.jpg)
@@ -27,16 +28,4 @@ For Pi0 and TPLink 722N.
 ![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/Gehaeuse-1.jpg)
 ![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/Zero_WN722-2.jpg)
 
-
-
-### 3D Printed case from RCGroups user evans036
-
-For Pi3 and Alfa AWUS036NHA
-
-[Thingiverse Link](http://www.thingiverse.com/thing:2220644)
-
-![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/IMG_2501.jpg)
-![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/IMG_2502.jpg)
-![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/IMG_2503.jpg)
-![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/IMG_2504.jpg)
 
