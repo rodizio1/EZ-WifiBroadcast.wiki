@@ -7,13 +7,13 @@ Common setups easily achieve 1-3 km. Long range builds have achieved 25 km and m
 WBC behaves similarly to analog radio. If the signal is disrupted it will come back almost instantly once the interference is eliminated.
 
 * What are my WBC frequency options so I don’t conflict with my rc transmitter? 
-Best solution is use WBC for RC-control as well (All-In-One System, AIO). Besides ease of use it will give you maximum range due to lowest possible HF-interference (even if you consider using other frequencies like e.g. UHF). Otherwise WBC can run on 2.4ghz(most common) or 5.8ghz depending on your WiFi dongles. Some dongles are capable of 2.3ghz, however interference has been reported with 2.4ghz transmitters. You also need to adhere to your local regulations and laws. 2,3ghz is prohibited in most countries.
+Best solution is use WBC for RC-control as well (All-In-One System, AIO). Besides ease of use it will give you maximum range due to lowest possible HF-interference (even if you consider using other frequencies like e.g. UHF). Otherwise WBC can run on 2.4ghz(most common) or 5.8ghz depending on your WiFi dongles. Some dongles are capable of 2.3ghz, however interference has been reported with 2.4ghz transmitters. You also need to adhere to your local regulations and laws. 2.3ghz is prohibited in most countries.
 
 * Do I need a WiFi dongle for video, another for telemetry, and another for rc control? 
 No. At a minimum one WiFi dongle per pi is all that is needed. You can use more than one transmitter dongle however to achieve what is referred to as TX-diversity.
 
 * Can I run WBC on this other board (Orange Pi, Banana Pi, BeagleBoard)?
-Short answer, No. Several limitations apply: WBC OS is raspian, the tx pi requires a raspivid compatible camera, the tx pi makes use of broadcom gpu natively outputting h.264, code is optimized for the rpi. NOTE:There is some flexibility on the RX side.
+Short answer, No. Several limitations apply: WBC OS is raspian, the tx pi requires a raspivid compatible camera, the tx pi makes use of Broadcom gpu natively outputting h.264, code is optimized for the rpi. NOTE:There is some flexibility on the RX side.
 
 * Can I use this other WiFi dongle that’s not on the list?
 Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable of monitor mode and packet injection. Only some chips are capable of this and then must have compatible drivers.
