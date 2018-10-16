@@ -1,7 +1,6 @@
 * What is the lowest latency I can achieve?
 * What kind of range can I expect?
 * How long does WBC take to regain a lost “connection”? 
-
 WBC behaves similarly to analog radio. If the signal is disrupted it will come back almost instantly once the disruption cause is eliminated.
 
 * What are my WBC frequency options so I don’t conflict with my rc transmitter? 
