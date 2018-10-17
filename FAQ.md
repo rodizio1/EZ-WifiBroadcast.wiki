@@ -28,13 +28,14 @@ Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable o
 * **Where did my recorded video go?**
 * **Why is the OSD not on the video recording?**
 
-* **What is diversity?** A technique to improve the reliability and quality of our WiFi transmission. Multiple antenna and WiFi dongles are used to send and receive signals of slightly different quality which are then combined to get the best result. WBC supports both transmit and receive diversity however in practice most users only add multiple WiFi dongles to the RX Pi. This is perhaps the single biggest improvement you can make for a better experience.
+* **What is diversity?** A technique to improve the reliability and quality of our WiFi transmission. Multiple antenna and WiFi dongles are used to send and receive signals of slightly different quality which are then combined to get the best result. WBC supports both transmit and receive diversity however in practice most users only add multiple WiFi dongles to the GroundPi. This is perhaps the single biggest improvement you can make for a better experience. Be aware that diversity on digital systems works far more efficiently because digital packet data can be combined whereas analogue diversity just chooses the overall better signal.
 
 * **What is FEC?** Forward error correction. In addition to diversity, FEC improves the reliability of the data received by encoding the video frames using an error correcting method. It works at the expense of bandwidth. More FEC can also influence how quickly a corrupt image can recover, more FEC can increase latency, and decrease quality. FEC is part of a balance between number of data blocks and length.
 
 * **Is latency going to improve in future updates?** Most likely not. Currently several image frames appear to be held in the Broadcom gpu buffer. The Broadcom gpu is closed source and devs feel we are getting the most out of it that is possible.
 
 * **How much transmission power is being output?**
+
 * **What do these numbers mean on the OSD display?**
 
 * **Which rc protocols are supported?** Sumd, ibus, srxl, and Mavlink. Note that Mavlink rc is sending control override messages to send inputs to the flight controller.
@@ -43,3 +44,5 @@ Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable o
 * **What is Dronebridge and how is it different?**
 * **How can I support this project?**
 * **What is an AirPi / GroundPi?** Since EZ-Wifibroadcast is a bi-directional link both Raspberries (on the aircraft and at the ground) transmit and receive. Therefore at times it can be confusing and misleading to talk about TX (Transmitter) and RX (Receiver). Hence new terms were formed "AirPi" = Raspberry on the aircraft; "GroundPi" = "Raspberry on the Ground. 
+
+* **How about Circular vs. Linear polarized antennas?** Whereas circular polarized antennas are the de-facto standard in regular FPV flying they do not give any advantages with digital FPV. Circular polarized antennas are known to be very effective in suppressing signal reflections which degrades the quality of analogue transmissions a lot. Due to their nature circular polarized antennas will give you a penalty of -3dbi compared to a linear polarized antenna. Digital (packet based) transmission however can make use of reflected signals quite easily due to the packet numbering and such can use reflected signals effectively to further reduce packet loss. Hence circular polarized antennas loose their single best property but the overall -3dbi penalty compared to linear antennas remains. Bottom line: It rather hurts more than it helps.
