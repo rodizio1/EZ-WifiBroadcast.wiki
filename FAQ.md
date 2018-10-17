@@ -39,7 +39,7 @@ Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable o
 
 * **What do these numbers mean on the OSD display?** See the "OSD RSSI and packet display" section in [Telemetry and OSD](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-:-Advanced-:-Telemetry-&-OSD) chapter.
 
-* **Which rc protocols are supported?** SUMD (Graupner), IBUS (FlySky), SRXL (Multiplex), and Mavlink. Note that Mavlink is sending RC control override messages directly to the flight controller. Currently this is the most elegant way to have RC control and bi-directional telemetry combined using a single serial port.
+* **Which rc protocols are supported?** The Airpi can output SUMD (Graupner), IBUS (FlySky), or SRXL (Multiplex), and Mavlink. Note that Mavlink is sending RC control override messages directly to the flight controller. Currently this is the most elegant way to have RC control and bi-directional telemetry combined using a single serial port. NOTE: We are referencing the protocol your flight controller understands, your transmitter or joystick will plug into the Groundpi with a usb connection.
 
 * **Which telemetry protocols are supported?**
 * **What is Dronebridge and how is it different?**
