@@ -1,4 +1,4 @@
-* **What is the lowest latency I can achieve?** 110ms. Although most setups are in the 125ms range.
+* **What is the lowest latency I can achieve?** 110ms “glass to glass”. Although most setups are in the 125ms range.
 
 * **What kind of range can I expect?** Depends. Common setups easily achieve 1-3 km. Long range builds have achieved 25 km and more!
 
