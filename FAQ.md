@@ -24,7 +24,8 @@ Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable o
 * **How many WiFi dongles can I use?**
 * **Where are you finding these WiFi dongles?**
 * **Is this legal?**
-* **Can someone else watch my video stream?**
+* **Can someone else watch my video stream?** Yes! This is due to the Broadcast nature (hence the name: WiFi-Broadcast) of the system. You can receive the stream with any GroundPi that is configured to the same frequency as your AirPi. This way you can basically broadcast your signal to an arbitrary amount of viewing devices. The only way to overcome this is to use encryption which has not been implemented yet due to possible drawbacks with latency. Maybe it will be added in a later version.
+
 * **Where did my recorded video go?**
 * **Why is the OSD not on the video recording?**
 
