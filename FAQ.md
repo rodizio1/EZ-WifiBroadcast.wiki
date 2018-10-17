@@ -36,7 +36,7 @@ Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable o
 
 * **How much transmission power is being output?** This depends heavily from the Wifi adapters used [(see supported WiFi adapters)](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-:-Supported-WiFi-adapters) and [Transmit power settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-Transmit-power-settings) configured in software. Generally speaking this can range from 10mW to several Watt.
 
-* **What do these numbers mean on the OSD display?** See the "OSD RSSI and packet display" section in [Telemetry and OSD](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-:-Advanced-:-Telemetry-&-OSD).
+* **What do these numbers mean on the OSD display?** See the "OSD RSSI and packet display" section in [Telemetry and OSD](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-:-Advanced-:-Telemetry-&-OSD) chapter.
 
 * **Which rc protocols are supported?** SUMD (Graupner), IBUS (FlySky), SRXL (Multiplex), and Mavlink. Note that Mavlink is sending RC control override messages directly to the flight controller. Currently this is the most elegant way to have RC control and bi-directional telemetry combined using a single serial port.
 
