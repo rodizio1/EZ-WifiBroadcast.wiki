@@ -33,9 +33,10 @@ Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable o
 
 * **Is this legal?** Yes! WBC fully complies with the IEEE 802.11 standard. However some frequencies such as 2.3ghz and high power settings might not be legal in your geographic area. Do your own research before you power on, as we are not responsible for misuse!
 
-* **Can someone else watch my video stream?** Yes! This is due to the Broadcast nature (hence the name: WiFi-Broadcast) of the system. You can receive the stream with any GroundPi that is configured to the same frequency as your AirPi. This way you can basically broadcast your signal to an arbitrary amount of viewing devices. The only way to overcome this is to use encryption which has not been implemented yet due to possible drawbacks with latency. Maybe it will be added in a later version.
+* **Can someone else watch my video stream?** Yes! This is due to the Broadcast nature (hence the name: WiFi-Broadcast) of the system. You can receive the stream with any GroundPi that is configured to the same frequency as your AirPi. This way you can basically broadcast your signal to an infinite number of viewing devices. The only way to overcome privacy concerns is to use encryption which has not been implemented yet due to possible drawbacks with latency. Maybe it will be added in a later version.
 
 * **Where did my recorded video go?**
+
 * **Why is the OSD not on the video recording?**
 
 * **What is diversity?** A technique to improve the reliability and quality of our WiFi transmission. Multiple antenna and WiFi dongles are used to send and receive signals of slightly different quality which are then combined to get the best result. WBC supports both transmit and receive diversity however in practice most users only add multiple WiFi dongles to the GroundPi. This is perhaps the single biggest improvement you can make for a better experience. Be aware that diversity on digital systems works far more efficiently because digital packet data can be combined whereas analogue diversity just chooses the overall better signal.
