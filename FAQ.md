@@ -7,6 +7,8 @@
 * **How long does WBC take to regain a lost “connection”?** Instantaneous. 
 WBC behaves similarly to analog radio. If the signal is disrupted it will come back almost instantly once the interference is eliminated.
 
+* **When I lose connection will I see a “blue screen”?** WBC does not generate a solid blue screen when interference is encountered. If experiencing a loss of signal you will see progressive artifacts and pixilation, finally the image typically freezes. The telemetry and/or rc link is more robust and will often continue to operate well beyond the loss of the video stream. 
+
 * **What are my WBC frequency options so I don’t conflict with my rc transmitter?** 
 Best solution is use WBC for RC-control as well (All-In-One System, AIO). Besides ease of use it will give you maximum range due to lowest possible HF-interference (even if you consider using other frequencies like e.g. UHF). Otherwise WBC can run on 2.4ghz(most common) or 5.8ghz depending on your WiFi dongles. Some dongles are capable of 2.3ghz, however interference has been reported with 2.4ghz transmitters. You also need to adhere to your local regulations and laws. 2.3ghz is prohibited in most countries.
 
