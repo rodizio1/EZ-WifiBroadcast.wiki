@@ -34,11 +34,11 @@ Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable o
 
 * **Is latency going to improve in future updates?** Most likely not. Currently several image frames appear to be held in the Broadcom gpu buffer. The Broadcom gpu is closed source and devs feel we are getting the most out of it that is possible.
 
-* **How much transmission power is being output?**
+* **How much transmission power is being output?** This depends heavily from the Wifi adapters used [(see supported WiFi adapters)](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-:-Supported-WiFi-adapters) and [Transmit power settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-Transmit-power-settings) configured in software. Generally speaking this can range from 10mW to several Watt.
 
 * **What do these numbers mean on the OSD display?**
 
-* **Which rc protocols are supported?** SUMD (Graupner), IBUS (FlySky), SRXL (Multiplex), and Mavlink. Note that Mavlink specifically is sending RC control override messages directly to the flight controller. Currently this is the most elegant way to have RC control and bi.directional telemetry combined using a single serial port.
+* **Which rc protocols are supported?** SUMD (Graupner), IBUS (FlySky), SRXL (Multiplex), and Mavlink. Note that Mavlink is sending RC control override messages directly to the flight controller. Currently this is the most elegant way to have RC control and bi-directional telemetry combined using a single serial port.
 
 * **Which telemetry protocols are supported?**
 * **What is Dronebridge and how is it different?**
