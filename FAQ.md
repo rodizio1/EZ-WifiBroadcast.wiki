@@ -21,7 +21,8 @@ Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable o
 
 * **Why can’t I just use the pi onboard WiFi for WBC?** Currently the built-in WiFi does not have the driver support in order to achieve monitor mode and packet injection. The Nexmon project has had limited success but testing has revealed low data injection rates with the Pi.
 
-* **Why am I getting so many artifacts in my image?**
+* **Why am I getting artifacts in my video?** There are many possibilities. You might be experiencing interference from other WiFi users- find a better frequency or “quieter” location, AirPi and GroundPi are too close together, RC transmitter interference, poor wiring, low amp/voltage power, bought a fake/wrong/faulty WiFi dongle, incorrectly changed a setting, overheating issues, signal blocked by obstacles. For the best experience use more than one WiFi dongle on GroundPi.
+
 * **Why do I get a low power warning?**
 
 * **How many WiFi dongles can I use?** Maximum of 2 WiFi dongles for the AirPi. For the GroundPi a maximum of 3 Atheros WiFi dongles or 5 Ralink (or combination of 2 Atheros and 2 Ralink)
