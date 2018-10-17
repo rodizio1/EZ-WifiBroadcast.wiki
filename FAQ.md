@@ -23,7 +23,9 @@ Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable o
 
 * **Why am I getting so many artifacts in my image?**
 * **Why do I get a low power warning?**
-* **How many WiFi dongles can I use?**
+
+* **How many WiFi dongles can I use?** Maximum of 2 WiFi dongles for the AirPi. For the GroundPi a maximum of 3 Atheros WiFi dongles or 5 Ralink (or combination of 2 Atheros and 2 Ralink)
+
 * **Where are you finding these WiFi dongles?**
 
 * **Is this legal?** Yes! WBC fully complies with the IEEE 802.11 standard. However some frequencies such as 2.3ghz and high power settings might not be legal in your geographic area. Do your own research before you power on, as we are not responsible for misuse!
