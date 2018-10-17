@@ -25,7 +25,9 @@ Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable o
 * **Why do I get a low power warning?**
 * **How many WiFi dongles can I use?**
 * **Where are you finding these WiFi dongles?**
-* **Is this legal?**
+
+* **Is this legal?** Yes! WBC fully complies with the IEEE 802.11 standard. However some frequencies such as 2.3ghz and high power settings might not be legal in your geographic area. Do your own research before you power on, as we are not responsible for misuse!
+
 * **Can someone else watch my video stream?** Yes! This is due to the Broadcast nature (hence the name: WiFi-Broadcast) of the system. You can receive the stream with any GroundPi that is configured to the same frequency as your AirPi. This way you can basically broadcast your signal to an arbitrary amount of viewing devices. The only way to overcome this is to use encryption which has not been implemented yet due to possible drawbacks with latency. Maybe it will be added in a later version.
 
 * **Where did my recorded video go?**
@@ -37,7 +39,7 @@ Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable o
 
 * **Is latency going to improve in future updates?** Most likely not. Currently several image frames appear to be held in the Broadcom gpu buffer. The Broadcom gpu is closed source and devs feel we are getting the most out of it that is possible.
 
-* **How much transmission power is being output?** This depends heavily from the Wifi adapters used [(see supported WiFi adapters)](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-:-Supported-WiFi-adapters) and [Transmit power settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-Transmit-power-settings) configured in software. Generally speaking this can range from 10mW to several Watt.
+* **How much transmission power is being output?** This depends heavily from the Wifi adapters used [(see supported WiFi adapters)](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-:-Supported-WiFi-adapters) and [Transmit power settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-Transmit-power-settings) configured in software. Generally speaking this can range from 10mW to several Watt. Most cards are set to maximum power by default.
 
 * **What do these numbers mean on the OSD display?** See the "OSD RSSI and packet display" section in [Telemetry and OSD](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-:-Advanced-:-Telemetry-&-OSD) chapter.
 
