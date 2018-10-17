@@ -38,7 +38,7 @@ Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable o
 
 * **What do these numbers mean on the OSD display?**
 
-* **Which rc protocols are supported?** Sumd, ibus, srxl, and Mavlink. Note that Mavlink rc is sending control override messages to send inputs to the flight controller.
+* **Which rc protocols are supported?** SUMD (Graupner), IBUS (FlySky), SRXL (Multiplex), and Mavlink. Note that Mavlink specifically is sending RC control override messages directly to the flight controller. Currently this is the most elegant way to have RC control and bi.directional telemetry combined using a single serial port.
 
 * **Which telemetry protocols are supported?**
 * **What is Dronebridge and how is it different?**
