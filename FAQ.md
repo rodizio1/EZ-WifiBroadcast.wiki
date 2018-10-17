@@ -1,3 +1,5 @@
+* **What is the minimum hardware I need to try this?** Two raspberry pi, two WiFi dongles, one pi cam, and 2 sd cards. Please read the rest of the wiki and do your homework when you make your purchases! Some pi aren’t compatible, most WiFi dongles won’t work, and you need a big enough sd cards.
+
 * **What is the lowest latency I can achieve?** 110ms “glass to glass”. Although most setups are in the 125ms range.
 
 * **What kind of range can I expect?** Depends. Common setups easily achieve 1-3 km. Long range builds have achieved 25 km and more!
