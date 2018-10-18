@@ -2,7 +2,7 @@
 
 * **What is the lowest latency I can achieve?** 110ms “glass to glass”. Although most setups are in the 125ms range.
 
-* **What kind of range can I expect?** Depends. Common setups easily achieve 1-3 km. Long range builds have achieved 25 km and more!
+* **What kind of range can I expect?** Depends. Common setups easily achieve 1-3 km. Long range builds have achieved 30 km and more!
 
 * **How long does WBC take to regain a lost “connection”?** Instantaneous. 
 WBC behaves similarly to analog radio. If the signal is disrupted it will come back almost instantly once the interference is eliminated.
