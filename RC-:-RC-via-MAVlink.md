@@ -65,7 +65,7 @@ The following walks you trough on how to setup MAVlink RC-Control using a Tarani
     `RC=mavlink`
 
 5.  Unplug your regular RC-Receiver from PixHawk and(!) cut power 
-6.  Connect your AirPi serial to Telem1 of your PixHawk (you may also use Telem2, following settings need to modified accordingly)
+6.  Connect your AirPi serial to Telem1 of your PixHawk (you may also use Telem2, following settings need to modified accordingly) **Do not connect the Pi 5V to PixHawk VCC Pin - it is only rated at 3,3V.** 
     ![EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg)
 7.  Connect to your PixHawk via Mission Planner (USB) and open the Full-Parameter-Tree. Configure the following Parameters:
 
@@ -100,7 +100,7 @@ The following walks you trough on how to setup MAVlink RC-Control using a Tarani
 10.  Once up and running connect your Taranis via USB to the GroundPi
      
      You will notice a small "USB icon" showing on the Taranis Display. It is now in USB-Joystick Mode / Depending on 
-     your OpenTX version it might even prompt you to choose the mode) **Do not connect the Pi 5V to PixHawk VCC Pin - it is only rated at 3,3V.** 
+     your OpenTX version it might even prompt you to choose the mode) 
 
      ![Taranis USB Icon](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/TaranisUSB_Joystick.JPG)
 
