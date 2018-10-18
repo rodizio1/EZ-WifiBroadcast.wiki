@@ -1,10 +1,23 @@
 # ArduPilot
-## Serial Port Setup
-The Pixhawk Flight controler has 2 serialports dedicated to telemetry
-* Telem1 (aka Serial1) is for MAVLink communication with flow control support. (high power port up to 1A)
-* Telem2 (aka Serial2) is for MAVLink communication with flow control support. 
+## Setup via Mission Planner
 
-**Setup via Mission Planner:**
+### Serial Port Setup
+The Pixhawk Flight controler has 2 serialports dedicated to telemetry
+* `Telem1` (aka Serial1) is for MAVLink communication with flow control support. (high power port up to 1A)
+* `Telem2` (aka Serial2) is for MAVLink communication with flow control support. 
 
 The telemetry ports can be configured through Mission Planner (GCS) by setting the parameters listed below.  
 Open the `Config/Tuning` | `Full Parameter Tree` page.
+
+Set the baudrate of the respective telemetry port to 57600 baud. For telemetry ports used for MAVLink communication you may select to use MAVLink1 by setting the SERIALx_PROTOCOL to “1” or MAVLink2 by setting SERIALx_PROTOCOL to “2”.
+
+![ArduPilot_Serial_Config_01.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/ArduPilot_Serial_Config_01.JPG)
+
+### Stream Rates Setup
+Arducopter supports so called "telemetry streaming". You can choose from different subsets of telemtry information and how often you want the Flight Controler (FC) to stream that particular set of data per second (defined in Hz). These parameters are the so called `SRx_Parameters` where x respresents the serial port number. In this walkthrough we are using `Telem1` (aka Serial1) - hence X=1.
+
+In order not to transmit unnecessary or unnecessarily often telemetry data over our radio link, we have to select just the nesseary data (the right subsets of information) and at the same time find a good compromise on how often this data should be send and thus be updated.
+The following parameters have to be found working very reliably:
+
+![ArduPilot_Serial_Config_02.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/ArduPilot_Serial_Config_02.JPG)
+
