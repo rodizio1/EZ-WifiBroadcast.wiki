@@ -32,7 +32,7 @@ _**Software Setup**_
     * [Ground Recording](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-:-Advanced-:-Ground-Recording)
 
 _**RC Control**_
-  * [RC via MavLink](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-:-RC-via-MAVlink)
+  * [RC via MAVlink](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-:-RC-via-MAVlink)
   * regular RC protocols
   * RC RSSI
   * FC Parameters
