@@ -110,9 +110,9 @@ The following walks you trough on how to setup MAVlink RC-Control using a Tarani
  
     Arm ArduCopter **- remove Props first!! -** and throttle up. This is essential since FailSafe won't kick-in when not 
     in flight. Test both scenarios:
-    1. Unplug USB-JoyStick  --> FailSafe should be initiated
+    1. **Unplug USB-JoyStick  --> FailSafe should be initiated**
 
-    2. Power-Off GroundPi   --> FailSafe should be initiated
+    2. **Power-Off GroundPi   --> FailSafe should be initiated**
 
 15. Go Flying and have fun!
 
