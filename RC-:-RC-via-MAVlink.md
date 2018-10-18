@@ -34,5 +34,83 @@ Pros:
 Cons:
 * Currently limited to 8Ch (due to legacy MAVLink v1 support only) 
 
+## Input Devices / Joysticks
+In order to allow conveniently controlling the aircraft the user needs some sort of Joystick gimbals to sensitively have control over the aircraft flight maneuvers. For this HID-compatible USB-Joysticks can be used as input device. For the sake of simplicity this input device will referred to as Joystick in the following.
+The Joystick simply connects via USB to the GroundPi and gets recognized automatically by the system. All standard HID-compatible joysticks can be used, however we recommend using a decent quality joystick with good quality gimbals and a narrow stick dead-band. Also regular RC-Transmitters with a USB-port (normaly used for flight simulators) can be used.
+
+The following Joysticks are known to work perfectly with EZ-WifiBroadcast:
+* FrSky Taranis X9D
+* FrSky Taranis X9D+
+* FrSky Taranis X9E
+* [GeeekPi Raspberry Pi USB-Joystick controller](https://www.robotshop.com/en/joystick-controller-board-raspberry-pi.html) 
+
+
+## Setting up MAVlink RC-Control with ArduPilot
+The following walks you trough on how to setup MAVlink RC-Control using a Taranis and ArduCopter (PixHawk)
+
+1.  Duplicate the currently used Model in your Taranis and assign a new name (e.g.: "MyQuad" -> "MyQuad EZ-WBC")
+2.  Switch to the new Model "MyQuad EZ-WBC"
+3.  Enter the "MODEL SETUP" Screen and turn "`Internal RF Mode=OFF`" and "`External RF Mode=OFF`".
+
+    This deactivates the internal and external RF module to not cause any HF-interference.
+    For an external module it is good practice to even remove it physically from the radio. (Some HF-modules do not
+    respect the "OFF"-Setting and will transmit HF anyway)
+
+4.  Edit the wifibroadcast-1.txt in the boot partition (both AirPi & GroundPi) and set:
+
+    `TELEMETRY_TRANSMISSION=wbc`
+
+    `TELEMETRY_UPLINK=mavlink`
+
+    `RC=mavlink`
+
+5.  Unplug your regular RC-Receiver from PixHawk and(!) cut power 
+6.  Connect your AirPi serial to Telem1 of your PixHawk (you may also use Telem2, following settings need to modified accordingly)
+7.  Connect to your PixHawk via Mission Planner (USB) and open the Full-Parameter-Tree. Configure the following Parameters:
+
+    `SERIAL1_BAUD=57`
+
+    `SERIAL1_PROTOCOL=1`
+
+    `SR1_ADSB,0`
+
+    `SR1_EXT_STAT,2`
+
+    `SR1_EXTRA1,10`
+
+    `SR1_EXTRA2,5`
+
+    `SR1_EXTRA3,0`
+
+    `SR1_PARAMS,0`
+
+    `SR1_POSITION,5`
+
+    `SR1_RAW_CTRL,0`
+
+    `SR1_RAW_SENS,0`
+
+    `SR1_RC_CHAN,0`
+
+8.  Save the parameters and power off your Pixhawk (also cut USB connection to PC as it powers your PixHawk as well)
+
+9.  Now power up everything again: Pixhawk + AirPi and your GroundPi
+
+10.  Once up and running connect your Taranis via USB to the GroundPi (you will notice a small "USB icon" showing on the Taranis Display - it is now in USB-Joystick Mode / Depending on your OpenTX version it might even prompt you to choose the mode)
+
+11. Connect your PixHawk via USB to PC and connect via Mission Planner
+12. Go the the RC-Calibration dialog and happily see the RC Channels moving :-)
+13. Perform the RC-Calibration
+14. Check Failsafe Settings 
+ 
+    Arm ArduCopter **- remove Props first!! -** and throttle up. This is essential since FailSafe won't kick-in when not 
+    in flight. Test both scenarios:
+    1. Unplug USB-JoyStick  --> FailSafe should be initiated
+
+    2. Power-Off GroundPi   --> FailSafe should be initiated
+
+15. Go Flying and have fun!
+
+
 
 
