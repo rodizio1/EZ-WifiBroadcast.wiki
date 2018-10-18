@@ -96,7 +96,12 @@ The following walks you trough on how to setup MAVlink RC-Control using a Tarani
 
 9.  Now power up everything again: Pixhawk + AirPi and your GroundPi
 
-10.  Once up and running connect your Taranis via USB to the GroundPi (you will notice a small "USB icon" showing on the Taranis Display - it is now in USB-Joystick Mode / Depending on your OpenTX version it might even prompt you to choose the mode)
+10.  Once up and running connect your Taranis via USB to the GroundPi
+     
+     You will notice a small "USB icon" showing on the Taranis Display. It is now in USB-Joystick Mode / Depending on 
+     your OpenTX version it might even prompt you to choose the mode)
+
+     ![Taranis USB Icon](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/TaranisUSB_Joystick.JPG)
 
 11. Connect your PixHawk via USB to PC and connect via Mission Planner
 12. Go the the RC-Calibration dialog and happily see the RC Channels moving :-)
