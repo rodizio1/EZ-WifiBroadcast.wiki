@@ -38,6 +38,6 @@ The following parameters have to be found working very reliably:
 
 Now we are finished. After saving the parameters to the FC (Save Parameters Button), power cycle your FC and you should see all your OSD elements happily populated with the correct telemetry informations. Also [RC Control via MAVlink](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-:-RC-via-MAVlink) should work now!
 
-Note: If you want to learn more specific details about SRx_Parameters consult this [comprehensive MAVlink documentation at ardupilot.org](http://ardupilot.org/copter/docs/parameters.html#sr1-parameters).
+**Note:** If you want to learn more specific details about SRx_Parameters consult this [comprehensive MAVlink documentation at ardupilot.org](http://ardupilot.org/copter/docs/parameters.html#sr1-parameters).
 
 
