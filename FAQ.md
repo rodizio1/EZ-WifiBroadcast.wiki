@@ -29,7 +29,7 @@ Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable o
 
 * **How many WiFi dongles can I use?** Maximum of 2 WiFi dongles for the AirPi. For the GroundPi a maximum of 3 Atheros WiFi dongles or 5 Ralink (or combination of 2 Atheros and 2 Ralink)
 
-* **Where are you buying this hardware?** All hardware used in this project is readily available standard equipment. It can be found at the commonly knows suspects: ebay, Amazon, banggood.com, AliExpress - you name it! The only challenge is to chose components which are compatible with the project so checkout out the [Supported SOCs](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-:-Supported-SOCs) and [Supported WiFi Adapters](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-:-Supported-WiFi-adapters) section first. 
+* **Where are you buying this hardware?** All hardware used in this project is readily available standard equipment. It can be found at the common suspects: ebay, Amazon, banggood.com, AliExpress, ... - you name it! The only challenge is to chose components which are compatible with the project so checkout out the [Supported SOCs](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-:-Supported-SOCs) and [Supported WiFi Adapters](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-:-Supported-WiFi-adapters) section first. 
 
 * **Is this legal?** Yes! WBC fully complies with the IEEE 802.11 standard. However some frequencies such as 2.3ghz and high power settings might not be legal in your geographic area. Do your own research before you power on, as we are not responsible for misuse!
 
@@ -37,7 +37,7 @@ Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable o
 
 * **Where did my recorded video go?**
 
-* **Why is the OSD not on the video recording?**
+* **Why is the OSD not on the video recording?** EZ-Wifibroadcast uses multiple/separate screen layers to render video and OSD. This is a necessity to keep latency low. The Raspberry camera directly delivers its output to the hardware H.264 encoder where it is compressed in real time and transmitted to the GroundPi. In parallel telemetry data is send alongside this video information. The GroundPi then decodes the video and renders the OSD on top of the video. Including the OSD information would requite additonal frame-buffers and re-encoding the enriched video, hence inducing additional lag and latency.
 
 * **What is diversity?** A technique to improve the reliability and quality of our WiFi transmission. Multiple antenna and WiFi dongles are used to send and receive signals of slightly different quality which are then combined to get the best result. WBC supports both transmit and receive diversity however in practice most users only add multiple WiFi dongles to the GroundPi. This is perhaps the single biggest improvement you can make for a better experience. Be aware that diversity on digital systems works far more efficiently because digital packet data can be combined whereas analogue diversity just chooses the overall better signal.
 
