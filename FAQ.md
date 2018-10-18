@@ -25,7 +25,7 @@ Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable o
 
 * **Why am I getting artifacts in my video?** There are many possibilities. You might be experiencing interference from other WiFi users- find a better frequency or “quieter” location, AirPi and GroundPi are too close together, RC transmitter interference, poor wiring, low amp/voltage power, bought a fake/wrong/faulty WiFi dongle, incorrectly changed a setting, overheating issues, signal blocked by obstacles. For the best experience use more than one WiFi dongle on GroundPi.
 
-* **Why do I get a low power warning?**
+* **Why do I get a low power warning?** Most likely your are using a unsuitable Power Supply that lacks either voltage or amperage or you have deficiencies in your wiring (too thin wire gauge). Please refer to the [Proper Wiring](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-:-Propper-Wiring) and Power Supply (BECs) sections.
 
 * **How many WiFi dongles can I use?** Maximum of 2 WiFi dongles for the AirPi. For the GroundPi a maximum of 3 Atheros WiFi dongles or 5 Ralink (or combination of 2 Atheros and 2 Ralink)
 
