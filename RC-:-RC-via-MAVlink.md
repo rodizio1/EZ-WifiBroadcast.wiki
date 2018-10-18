@@ -67,31 +67,19 @@ The following walks you trough on how to setup MAVlink RC-Control using a Tarani
 5.  Unplug your regular RC-Receiver from PixHawk and(!) cut power 
 6.  Connect your AirPi serial to Telem1 of your PixHawk (you may also use Telem2, following settings need to modified accordingly) **Do not connect the Pi 5V to PixHawk VCC Pin - it is only rated at 3,3V.** 
     ![EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg)
-7.  Connect to your PixHawk via Mission Planner (USB) and open the Full-Parameter-Tree. Configure the following Parameters:
-
-    `SERIAL1_BAUD=57`
-
-    `SERIAL1_PROTOCOL=1`
-
-    `SR1_ADSB,0`
-
-    `SR1_EXT_STAT,2`
-
-    `SR1_EXTRA1,10`
-
-    `SR1_EXTRA2,5`
-
-    `SR1_EXTRA3,0`
-
-    `SR1_PARAMS,0`
-
-    `SR1_POSITION,5`
-
-    `SR1_RAW_CTRL,0`
-
-    `SR1_RAW_SENS,0`
-
-    `SR1_RC_CHAN,0`
+7.  Connect to your PixHawk via Mission Planner (USB) and open the Full-Parameter-Tree. Configure the following Parameters:  
+    `SERIAL1_BAUD=57`  
+    `SERIAL1_PROTOCOL=1`  
+    `SR1_ADSB,0`  
+    `SR1_EXT_STAT,2`  
+    `SR1_EXTRA1,10`  
+    `SR1_EXTRA2,5`  
+    `SR1_EXTRA3,0`  
+    `SR1_PARAMS,0`  
+    `SR1_POSITION,5`  
+    `SR1_RAW_CTRL,0`  
+    `SR1_RAW_SENS,0`  
+    `SR1_RC_CHAN,0`  
 
 8.  Save the parameters and power off your Pixhawk (also cut USB connection to PC as it powers your PixHawk as well)
 
