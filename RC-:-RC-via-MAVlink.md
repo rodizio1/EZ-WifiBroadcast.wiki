@@ -66,6 +66,7 @@ The following walks you trough on how to setup MAVlink RC-Control using a Tarani
 
 5.  Unplug your regular RC-Receiver from PixHawk and(!) cut power 
 6.  Connect your AirPi serial to Telem1 of your PixHawk (you may also use Telem2, following settings need to modified accordingly)
+    ![EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg)
 7.  Connect to your PixHawk via Mission Planner (USB) and open the Full-Parameter-Tree. Configure the following Parameters:
 
     `SERIAL1_BAUD=57`
