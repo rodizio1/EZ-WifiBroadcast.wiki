@@ -15,5 +15,6 @@ This is the reason why EZ-WifiBroadcast only supports RC protocols that are base
 3. SRXL / XBUS Mode B (Multiplex)
 
 **Why is SBUS not supported? It is a serial protocol.**
+
 SBUS indeed is a serial protocol. However it has an inverted signal and a non-standard baudrate of 100.000 baud. The RaspberryPi serial port can not be configured to this non-standard baudrate, neither can the signal be inverted. Therefore SBUS sadly is not possible as of now. There is a slight chance that this could be possible with a software-serial but again the above mentioned limitations apply: complex coding / higher CPU load.
 There is a prototype implementation of SBUS readily available but it is not 100% bugfree. It needs work to do. If you are a skilled coder and want to have a try just open an issue on this repository. We are happy to share the code.
