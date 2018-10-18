@@ -5,7 +5,7 @@ Recommended SRx parameters for MAVlink telemetry ([also see FC Parameters](https
 * `SR1_EXTRA2`: (speed) 5Hz
 * `SR1_POSITION`: (GPS heading, alt, lat, long) 5Hz
 
-Depending on the serialport used, parameters may also be named SR0_xxx or SR2_xxx. Make sure that the flight control sends out the above telemetry data sets on the appropriate serialport.
+Depending on the serial port used, parameters may also be named SR0_xxx or SR2_xxx. Make sure that the flight control sends out the above telemetry data sets on the appropriate serial port.
 
 
 The integrated wifibroadcast_osd supports the following Mavlink message types:
