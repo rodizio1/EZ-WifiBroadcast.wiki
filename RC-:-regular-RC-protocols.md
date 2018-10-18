@@ -1,5 +1,5 @@
 ## Introduction to Standard RC protocols
-There is an immense number of RC protocols out there some of which are universal and some are proprietary to s single vendor. If you are not familiar with the wide variety of RC protocols you might find this [comprehensive Overview on RC protocols ](https://oscarliang.com/pwm-ppm-sbus-dsm2-dsmx-sumd-difference/) helpful.
+There is an immense number of RC protocols out there some of which are universal and some are proprietary to a single vendor. If you are not familiar with the wide variety of RC protocols you might find this [comprehensive Overview on RC protocols ](https://oscarliang.com/pwm-ppm-sbus-dsm2-dsmx-sumd-difference/) helpful.
 
 In order to understand why EZ-Wifibroadcast supports only a rather small subset of protocols the following information is needed as a background: 
 * Some protocols such as PWM, PCM, PPM and CPPM are based upon a technology called "Pulse Width Modulation". In order to render this type of technique possible the hardware generating these signals needs a very precise timing circuit. Often this is achieved with a osculating crystal. One when the timing of the signal is absolutely perfect it can by decoded correctly.
@@ -17,4 +17,4 @@ This is the reason why EZ-WifiBroadcast only supports RC protocols that are base
 **Why is SBUS not supported? It is a serial protocol.**
 
 SBUS indeed is a serial protocol. However it has an inverted signal and a non-standard baudrate of 100.000 baud. The RaspberryPi serial port can not be configured to this non-standard baudrate, neither can the signal be inverted. Therefore SBUS sadly is not possible as of now. There is a slight chance that this could be possible with a software-serial but again the above mentioned limitations apply: complex coding / higher CPU load.
-There is a prototype implementation of SBUS readily available but it is not 100% bugfree. It needs work to do. If you are a skilled coder and want to have a try just open an issue on this repository. We are happy to share the code.
+There is a prototype implementation of SBUS readily available but it is not 100% bug free. It needs work. If you are a skilled coder and want to have a try just open an issue on this repository. We are happy to share the code.
