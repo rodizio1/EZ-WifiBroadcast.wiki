@@ -14,10 +14,10 @@ It has been deployed in a number of versions:
 The MAVLink 2.0 C/C++ and Python libraries are backwards compatible with MAVLink 1.0 (support both protocols).
 
 ## Fundamentals of RC Control cia MAVLink
-MAVLink defines certain message types one of which is the so called "[RC_CHANNELS_OVERRIDE](https://mavlink.io/en/messages/common.html#RC_CHANNELS_OVERRIDE)" message type. These messages are used to command the Flight Controller (FC) to ignore all inputs from the regular RC-Receiver (SBUS, SUMD, CPPM...) and instead overwrite the according RC channles with the information that is send as a payload with the RC_CHANNELS_OVERRIDE messages. Thus this feature can be used to override the RC Transmitter and control the drone from a GCS but it can also be used as a sole way to fly the drone. There is no need to have a actual (regular RC receiver) connected to the FC.
+MAVLink defines certain message types one of which is the so called "[RC_CHANNELS_OVERRIDE](https://mavlink.io/en/messages/common.html#RC_CHANNELS_OVERRIDE)" message type. These messages are used to command the Flight Controller (FC) to ignore all inputs from the regular RC-Receiver (SBUS, SUMD, CPPM...) and instead overwrite the according RC channels with the information that is sent as a payload with the RC_CHANNELS_OVERRIDE messages. Thus this feature can be used to override the RC Transmitter and control the drone from a GCS but it can also be used as the sole way to fly the drone. There is no need to have a actual (regular RC receiver) connected to the FC.
 
 ## Pros and Cons
-Since the RC_CHANNELS_OVERRIDE is an integral part of the bi-directional MAVLink telemetry protocol both Telemetry and RC can happily co-exist on the very same transmission media. WifiBroadcast sends telemetry alongside the HD-video stream that means that only a single HF-Link between GCS and aircraft is required. 
+Since the RC_CHANNELS_OVERRIDE is an integral part of the bi-directional MAVLink telemetry protocol both Telemetry and RC can happily co-exist on the very same transmission medium. WifiBroadcast sends telemetry alongside the HD-video stream that means that only a single HF-Link between GCS and aircraft is required. 
 
 **One HF-Link to rule all aspects of modern UAV operations: Video + Telemetry + Control**
 
@@ -94,7 +94,7 @@ The following walks you trough on how to setup MAVlink RC-Control using a Tarani
 
 8.  Save the parameters and power off your Pixhawk (also cut USB connection to PC as it powers your PixHawk as well)
 
-9.  Now power up everything again: Pixhawk + AirPi and your GroundPi
+9.  Now power everything up again: Pixhawk + AirPi and your GroundPi
 
 10.  Once up and running connect your Taranis via USB to the GroundPi
      
