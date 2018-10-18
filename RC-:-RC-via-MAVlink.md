@@ -103,7 +103,7 @@ The following walks you trough on how to setup MAVlink RC-Control using a Tarani
 
     2. **Power-Off GroundPi   --> FailSafe should be initiated**
 
-15. Go Flying and have fun!
+15. Go Flying and have fun! 
 
 
 
