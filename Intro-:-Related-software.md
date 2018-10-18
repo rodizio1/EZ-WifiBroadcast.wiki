@@ -23,5 +23,6 @@ The EZ-Wifibraodcast image consists of the following software components:
 
 * mmormota's hello_video.bin
 * eosbandi's atheros txpower patch
-* Paeryn's OpenVG Library
 * Code snippets taken from Anemostec's all-in-one rx and tx
+* Paeryn's OpenVG Library
+* Dino.de's MAVLink RC Implementation (MAVLink v1 + MALlink v2)
