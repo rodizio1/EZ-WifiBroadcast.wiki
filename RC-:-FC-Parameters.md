@@ -2,7 +2,7 @@
 ## Setup via Mission Planner
 
 ### Serial Port Setup
-The Pixhawk Flight controler has 2 serialports dedicated to telemetry
+The Pixhawk Flight controller has 2 serial ports dedicated to telemetry
 * `Telem1` (aka Serial1) is for MAVLink communication with flow control support. (high power port up to 1A)
 * `Telem2` (aka Serial2) is for MAVLink communication with flow control support. 
 
@@ -18,9 +18,9 @@ Go ahead and set:
 ![ArduPilot_Serial_Config_01.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/ArduPilot_Serial_Config_01.JPG)
 
 ### Stream Rates Setup
-Arducopter supports so called "telemetry streaming". You can choose from different subsets of telemtry information and how often you want the Flight Controler (FC) to stream that particular set of data per second (defined in Hz). These parameters are the so called `SRx_Parameters` where x respresents the serial port number. In this walkthrough we are using `Telem1` (aka Serial1) - hence X=1.
+Arducopter supports so called "telemetry streaming". You can choose from different subsets of telemetry information and how often you want the Flight Controller (FC) to stream that particular set of data per second (defined in Hz). These parameters are the so called `SRx_Parameters` where x represents the serial port number. In this walk-through we are using `Telem1` (aka Serial1) - hence X=1.
 
-In order not to transmit unnecessary or unnecessarily often telemetry data over our radio link, we have to select just the nesseary data (the right subsets of information) and at the same time find a good compromise on how often this data should be send and thus be updated.
+In order not to transmit telemetry data too often over our radio link, we have to select just the necessary data (the right subsets of information) and at the same time find a good compromise on how often this data should be send and thus be updated.
 The following parameters have to be found working very reliably:
 
 `SR1_ADSB,0`  
