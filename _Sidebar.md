@@ -34,7 +34,7 @@ _**Software Setup**_
 _**RC Control**_
   * [RC via MAVlink](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-:-RC-via-MAVlink)
   * [regular RC protocols](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-:-regular-RC-protocols)
-  * FC Parameters
+  * [FC Parameters](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-:-FC-Parameters)
   * Reliable Setups
 
 _**Ground Stations**_
