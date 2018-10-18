@@ -11,6 +11,10 @@ Open the `Config/Tuning` | `Full Parameter Tree` page.
 
 Set the baudrate of the respective telemetry port to 57600 baud. For telemetry ports used for MAVLink communication you may select to use MAVLink1 by setting the SERIALx_PROTOCOL to “1” or MAVLink2 by setting SERIALx_PROTOCOL to “2”.
 
+Go ahead and set:  
+`SERIAL1_BAUD=57`  
+`SERIAL1_PROTOCOL=1`
+
 ![ArduPilot_Serial_Config_01.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/ArduPilot_Serial_Config_01.JPG)
 
 ### Stream Rates Setup
@@ -18,6 +22,17 @@ Arducopter supports so called "telemetry streaming". You can choose from differe
 
 In order not to transmit unnecessary or unnecessarily often telemetry data over our radio link, we have to select just the nesseary data (the right subsets of information) and at the same time find a good compromise on how often this data should be send and thus be updated.
 The following parameters have to be found working very reliably:
+
+`SR1_ADSB,0`  
+`SR1_EXT_STAT,2`  
+`SR1_EXTRA1,10`  
+`SR1_EXTRA2,5`  
+`SR1_EXTRA3,0`  
+`SR1_PARAMS,0`  
+`SR1_POSITION,5`  
+`SR1_RAW_CTRL,0`  
+`SR1_RAW_SENS,0`  
+`SR1_RC_CHAN,0`  
 
 ![ArduPilot_Serial_Config_02.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/ArduPilot_Serial_Config_02.JPG)
 
