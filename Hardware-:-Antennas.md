@@ -8,6 +8,6 @@ https://www.youtube.com/watch?v=T78JRAELjec
 
 # 5.8 Ghz antennas
 
-## omni directional
+## - omni directional
 
-## directional
+## - directional
