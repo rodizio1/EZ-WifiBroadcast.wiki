@@ -16,8 +16,18 @@ Hardware used:
 * 25650 LiIon Cells (2x)
 * lots of small parts (SMA and JST connectors, etc...)
 
-Pictures:
+Pictures:  
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_01_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_01_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_02_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_02_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_03_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_03_sm.JPG)
 
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_04_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_04_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_05_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_05_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_06_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_06_sm.JPG)
+
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_07_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_07_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_08_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_08_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_09_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_09_sm.JPG)
 
 
 
@@ -27,6 +37,7 @@ Further more the new experiences in relation to suitable high power WiFi adapter
 
 Hardware used: 
 * Raspberry Pi3B
+* [Raspberry Pi 7" Touchscreen Display](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I/ref=sr_1_3?ie=UTF8&qid=1539970662&sr=8-3&keywords=raspberry+pi+7+touchscreen+display&dpID=41k7os7jrdL&preST=_SY300_QL70_&dpSrc=srch)
 * Ubiquiti Networks WifiStation EXT
 * TP-Link TL-WN722N (v1.10) (2x)
 * [GeeekPi Raspberry Pi USB-Joystick controller](https://www.robotshop.com/en/joystick-controller-board-raspberry-pi.html)
@@ -36,6 +47,21 @@ Hardware used:
 * 25650 LiIon Cells (2x)
 * lots of small parts (SMA and JST connectors, etc...)
 
-Pictures:
+Pictures:  
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_02_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_02_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_01_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_01_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_03_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_03_sm.JPG)
+
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_07_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_07_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_05_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_05_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_06_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_06_sm.JPG)
+
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_04_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_04_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_08_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_08_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_09_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_09_sm.JPG)
+
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_10_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_10_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_11_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_11_sm.JPG)
+
 
 ***
