@@ -14,7 +14,7 @@ Hardware used:
 * TP-Link TL-WN722N v1.10 (2x)
 * [3A UBEC Module Low Ripple Bluesky Mini Switch-Mode DC BEC 5V 12V 2-6S Supply](https://www.banggood.com/3A-UBEC-Module-Low-Ripple-Bluesky-Mini-Switch-Mode-DC-BEC-5V-12V-2-6S-Supply-p-993056.html?rmmds=myorder&ID=49553&cur_warehouse=CN)
 * 25650 LiIon Cells (2x)
-* Variety of small parts (SMA and JST connectors, etc...)
+* lots of small parts (SMA and JST connectors, etc...)
 
 Pictures:
 
@@ -23,6 +23,7 @@ Pictures:
 
 ### EZ-WifiBroadcast RC-Control system based on GeeekPi Raspberry Pi USB-Joystick controller
 This build was meant to address the Cons of the build above. The idea was to build a dedicated EZ-WifiBroadcast transmitter that would rule all aspects of a modern & sophisticated GCS. Basically it should be an All-In-One (AIO) solution that would display the HD-Video right away on an integrated display, show telemetry data in a way the user is used to it and allow for RC-Control over MAVlink. Furthermore it should offer a variety of expansion ports such as HMDI and USB. Also the Micro-SD card should easily be accessible. 
+Further more the new experiences in relation to suitable high power WiFi adapters should be taken into account to allow for mind boggling long range flights. Last but not least ergonomics and clean and stylish design were added to the requirements list.
 
 Hardware used: 
 * Raspberry Pi3B
@@ -33,7 +34,7 @@ Hardware used:
 * [Logilink UA0139 4 Port USB 2.0-Hub](https://www.amazon.de/USB-2-0-Hub-Smile-4-Port/dp/B0063UWJ4G)
 * [MINI DCDC UBEC BEC 2-6s DC 4.5-24V Step Down Module](https://www.banggood.com/MINI-DCDC-UBEC-BEC-2-6s-DC-4_5-24V-Step-Down-Module-for-FPV-Multicopters-p-1106869.html?rmmds=myorder&cur_warehouse=CN) (2x)
 * 25650 LiIon Cells (2x)
-* Variety of small parts (SMA and JST connectors, etc...)
+* lots of small parts (SMA and JST connectors, etc...)
 
 Pictures:
 
