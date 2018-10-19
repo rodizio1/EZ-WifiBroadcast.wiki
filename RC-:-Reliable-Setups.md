@@ -33,9 +33,9 @@ Pictures:
 
 
 
-### AIO EZ-WifiBroadcast RC-Control system 
-This build was meant to address the Cons of the build above. The idea was to build a dedicated EZ-WifiBroadcast transmitter that would rule all aspects of a modern & sophisticated GCS. Basically it should be an All-In-One (AIO) solution that would display the HD-Video right away on an integrated display, show telemetry data in a way the user is used to it and allow for RC-Control over MAVlink. Additionally, it should offer a variety of expansion ports such as HDMI and USB. Also the Micro-SD card should easily be accessible. 
-Further more, the new experiences in relation to suitable high power WiFi adapters should be taken into account to allow for mind boggling long range flights. Last but not least ergonomics and clean and stylish design were added to the requirements list.
+### All-In-One (AIO) EZ-WifiBroadcast RC-Control system 
+This build was meant to address the Cons of the build above. The idea was to build a dedicated EZ-WifiBroadcast transmitter that would rule all aspects of a modern & sophisticated GCS. Basically it should be an AIO solution that would display the HD-Video right away on an integrated display, show telemetry data in a way the user is used to it and allow for RC-Control over MAVlink. Additionally, it should offer a variety of expansion ports such as HDMI and USB. Also the Micro-SD card should easily be accessible. 
+Furthermore, the new experiences in relation to suitable high power WiFi adapters should be taken into account to allow for mind boggling long range flights. Last but not least ergonomics and clean and stylish design were added to the requirements list.
 
 Hardware used: 
 * Raspberry Pi3B
@@ -43,7 +43,7 @@ Hardware used:
 * Ubiquiti Networks WifiStation EXT
 * TP-Link TL-WN722N (v1.10) (2x)
 * [GeeekPi Raspberry Pi USB-Joystick controller](https://www.robotshop.com/en/joystick-controller-board-raspberry-pi.html)
-* [FrSky X9E Replavement Gimbals](https://de.aliexpress.com/item/FrSky-X9E-Taranis-Spare-Part-Throttle-Gimbal-Replacement-Part/32823582308.html) (2x)
+* [FrSky X9E Replacspement Gimbals](https://de.aliexpress.com/item/FrSky-X9E-Taranis-Spare-Part-Throttle-Gimbal-Replacement-Part/32823582308.html) (2x)
 * [Logilink UA0139 4 Port USB 2.0-Hub](https://www.amazon.de/USB-2-0-Hub-Smile-4-Port/dp/B0063UWJ4G)
 * [MINI DCDC UBEC BEC 2-6s DC 4.5-24V Step Down Module](https://www.banggood.com/MINI-DCDC-UBEC-BEC-2-6s-DC-4_5-24V-Step-Down-Module-for-FPV-Multicopters-p-1106869.html?rmmds=myorder&cur_warehouse=CN) (2x)
 * 25650 LiIon Cells (2x)
