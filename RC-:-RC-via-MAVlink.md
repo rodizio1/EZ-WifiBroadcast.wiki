@@ -70,16 +70,16 @@ The following walks you trough on how to setup MAVlink RC-Control using a Tarani
 7.  Connect to your PixHawk via Mission Planner (USB) and open the Full-Parameter-Tree. Configure the following Parameters:  
     `SERIAL1_BAUD=57`  
     `SERIAL1_PROTOCOL=1`  
-    `SR1_ADSB,5`  
-    `SR1_EXT_STAT,2`  
-    `SR1_EXTRA1,4`  
-    `SR1_EXTRA2,4`  
-    `SR1_EXTRA3,2`  
-    `SR1_PARAMS,10`  
-    `SR1_POSITION,2`  
-    `SR1_RAW_CTRL,0`  
-    `SR1_RAW_SENS,2`  
-    `SR1_RC_CHAN,2`  
+    `SR1_ADSB=5`  
+    `SR1_EXT_STAT=2`  
+    `SR1_EXTRA1=4`  
+    `SR1_EXTRA2=4`  
+    `SR1_EXTRA3=2`  
+    `SR1_PARAMS=10`  
+    `SR1_POSITION=2`  
+    `SR1_RAW_CTRL=0`  
+    `SR1_RAW_SENS=2`  
+    `SR1_RC_CHAN=2`  
 
 8.  Save the parameters and power off your Pixhawk (also cut USB connection to PC as it powers your PixHawk as well)
 
