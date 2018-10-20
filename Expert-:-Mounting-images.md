@@ -38,4 +38,13 @@ Copy or edit files as needed. You can now unmount the partitions
 # umount /mnt2/loop2
 ```
 
-You should now be able write .img to SDcard and boot into it.
+You should now be able to write .img to SDcard and boot into it.
+```bash
+# sudo dd if=/dev/"your SDcard" of=FILE.img
+```
+You can find the name of "your SDcard" with :
+```bash
+# lsblk
+```
+**don't use sda**, it's your main harddisk and it would be totally erased !!
+"your SDcard" should named sdb or sdc or mmcblk0. Try the lsblk command with and without our SDcard to identify its label.
