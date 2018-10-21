@@ -10,9 +10,9 @@ Connect your device either via USB Tethering, Wifi-Hotspot or Ethernet-Hotspot t
 Set `FORWARD_STREAM=rtp` in wifibroadcast-1.txt to send use a RTP encapsulated h264 video stream to the app.
 
 ### QGroundControl App Settings
-![QgroundControl-settings-2](https://github.com/bortek/EZ-WifiBroadcast/blob/master/wiki-content/QGroundControl-Settings-2-small.png)
-![QgroundControl-settings-3](https://github.com/bortek/EZ-WifiBroadcast/blob/master/wiki-content/QGroundControl-Settings-3-small.png)
-![QgroundControl-settings-1](https://github.com/bortek/EZ-WifiBroadcast/blob/master/wiki-content/QGroundControl-Settings-1-small.png)
+![QGroundControl_Settings_Android_2_sm.png](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/GCS_QGroundControl/QGroundControl_Settings_Android_2_sm.png)
+![QGroundControl_Settings_Android_3_sm.png](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/GCS_QGroundControl/QGroundControl_Settings_Android_3_sm.png)
+![QGroundControl_Settings_Android_1_sm.png](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/GCS_QGroundControl/QGroundControl_Settings_Android_1_sm.png)
 
 ## iOS
 ...tbd
