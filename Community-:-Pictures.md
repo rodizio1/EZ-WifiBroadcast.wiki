@@ -17,7 +17,9 @@ These are images of different hardware modules (Submitted by @Rodizio)
 
 ![wifibroadcast-hardware-baloon.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Community_Pictures/wifibroadcast-hardware-baloon.jpg)
 
-![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/baloon.jpg)
+![wifibroadcast-hardware-CS300_front.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Community_Pictures/wifibroadcast-hardware-CS300_front.jpg)
+![wifibroadcast-hardware-CS300_back.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Community_Pictures/wifibroadcast-hardware-CS300_back.jpg)
+
 ![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/stick-back.jpg)
 ![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/stick-front.jpg)
 ![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/tracker-test1.jpg)
