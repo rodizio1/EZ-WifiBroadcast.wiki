@@ -6,7 +6,7 @@ In the world of micro FPV sensible power consumption is important. Below measure
 #### Setup / Test environment 
 * Setup: Raspberry Cam v2, M08-50 RT5370N Wifi adapter  
 * Lipo battery wired directly into header pins 2->3.8 VDC, 6->GND  
-* Very likely TX power adjustment had no effect on this particular setup  
+* Very likely transmitter power adjustment had no effect on this particular setup  
 * Setting over_voltage less than -4 causes reboots  
 * Reducing cpu arm_freq below 600 has very minimal effect power consumption < 10ma
 * Measured with Vici VC99 multimeter
