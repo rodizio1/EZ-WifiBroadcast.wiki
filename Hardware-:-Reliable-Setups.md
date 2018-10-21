@@ -1,4 +1,13 @@
-![](https://github.com/bortek/EZ-WifiBroadcast/blob/master/wiki-content/7km-setup/Foto%2021-03-18%2017%2002%2018.jpg)
+![7km_Setup_01.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Reliable%20Setups/7km_Setup_01.jpg)
+![7km_Setup_02.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Reliable%20Setups/7km_Setup_02.jpg)
+![7km_Setup_03.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Reliable%20Setups/7km_Setup_03.jpg)
+![7km_Setup_04.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Reliable%20Setups/7km_Setup_04.jpg)
+![7km_Setup_05.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Reliable%20Setups/7km_Setup_05.jpg)
+![7km_Setup_06.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Reliable%20Setups/7km_Setup_06.jpg)
+![7km_Setup_07.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Reliable%20Setups/7km_Setup_07.jpg)
+![7km_Setup_08.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Reliable%20Setups/7km_Setup_08.jpg)
+
+
 ![](https://github.com/bortek/EZ-WifiBroadcast/blob/master/wiki-content/7km-setup/DC7674C4-29D4-4468-8FF1-71452167D17A.jpg)
 ![](https://github.com/bortek/EZ-WifiBroadcast/blob/master/wiki-content/7km-setup/6B37583E-188E-4DF2-A729-FB993FD4F0BB.jpeg)
 ![](https://github.com/bortek/EZ-WifiBroadcast/blob/master/wiki-content/7km-setup/BC6D2858-F3FC-4CB7-83A0-1703D4294D67.jpeg)
