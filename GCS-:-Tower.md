@@ -1,6 +1,6 @@
 ## Displaying the video stream via _**Tower**_
 
-Connect your device either via USB Tethering, Wifi-Hotspot or Ethernet-Hotspot to the Wifibroadcast RX.
+Connect your device either via USB Tethering, Wifi-Hotspot or Ethernet-Hotspot to the GroundPi.
 
 ## Android
 [Tower app](https://play.google.com/store/apps/details?id=org.droidplanner.android)
