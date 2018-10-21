@@ -17,7 +17,7 @@ YOU NEED TO SUPPLY BOTH THE RASPBERRY PI AND THE WIFI CARDS WITH STABLE 5 VOLTS!
 - The Raspberry (and/or maybe the cam and it's cable, needs to be further investigated) seem to affect both 433Mhz,868Mhz LRS and also GPS reception, consider some seperation or shielding of the components
 
 ![Wiring-Pi0_sm.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Propper%20Wiring/Wiring-Pi0_sm.jpg)
-![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/Pi3-Wiring-small.jpg)
+![Wiring-Pi3_sm.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Propper%20Wiring/Wiring-Pi3_sm.jpg)
 ![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/052nh-wiring.jpg)
 ![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/Pi1B-wiring.jpg)
 
