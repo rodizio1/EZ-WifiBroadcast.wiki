@@ -18,6 +18,6 @@ YOU NEED TO SUPPLY BOTH THE RASPBERRY PI AND THE WIFI CARDS WITH STABLE 5 VOLTS!
 
 ![Wiring-Pi0_sm.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Propper%20Wiring/Wiring-Pi0_sm.jpg)
 ![Wiring-Pi3_sm.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Propper%20Wiring/Wiring-Pi3_sm.jpg)
-![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/052nh-wiring.jpg)
+![Wiring-052nh.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Propper%20Wiring/Wiring-052nh.jpg)
 ![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/Pi1B-wiring.jpg)
 
