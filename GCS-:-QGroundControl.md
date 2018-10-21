@@ -1,6 +1,6 @@
 ## Displaying the video stream via _**QGroundControl**_
 
-Connect your device either via USB Tethering, Wifi-Hotspot or Ethernet-Hotspot to the Wifibroadcast RX.
+Connect your device either via USB Tethering, Wifi-Hotspot or Ethernet-Hotspot to the GroundPi.
 
 ## Windows:
 ...tbd
