@@ -14,6 +14,5 @@
 ![7km_Setup_14.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Reliable%20Setups/7km_Setup_14.jpg)
 ![7km_Setup_15.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Reliable%20Setups/7km_Setup_15.jpg)
 ![7km_Setup_16.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Reliable%20Setups/7km_Setup_16.jpg)
-
-![](https://github.com/bortek/EZ-WifiBroadcast/blob/master/wiki-content/7km-setup/P1110269.jpg)
-![](https://github.com/bortek/EZ-WifiBroadcast/blob/master/wiki-content/7km-setup/P1110270.jpg)
+![7km_Setup_17.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Reliable%20Setups/7km_Setup_17.jpg)
+![7km_Setup_18.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Reliable%20Setups/7km_Setup_18.jpg)
