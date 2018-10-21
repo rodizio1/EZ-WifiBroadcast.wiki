@@ -15,6 +15,8 @@ These are images of different hardware modules (Submitted by @Rodizio)
 ![TP-Link_722N-mod.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Supported%20WiFi%20adapters/TP-Link_722N-mod.jpg)
 ![TP-Link_722N-mod2.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Supported%20WiFi%20adapters/TP-Link_722N-mod2.jpg)
 
+![wifibroadcast-hardware-baloon.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Community_Pictures/wifibroadcast-hardware-baloon.jpg)
+
 ![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/baloon.jpg)
 ![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/stick-back.jpg)
 ![](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/stick-front.jpg)
