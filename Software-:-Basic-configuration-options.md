@@ -1,8 +1,8 @@
 The wifibroadcast.txt configuration file is split-up into three sections:
 
-1. Common settings: These settings must be kept in-sync for both TX and RX
-2. RX Settings: These settings only affect the RX
-3. TX Settings: These settings only affect the TX
+1. Common settings: These settings must be kept in-sync for both AirPi and GroundPi
+2. RX Settings: These settings only affect the GroundPi
+3. TX Settings: These settings only affect the AirPi
 
 
 
