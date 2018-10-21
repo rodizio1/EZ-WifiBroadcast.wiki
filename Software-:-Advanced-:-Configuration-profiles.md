@@ -9,4 +9,4 @@ The GPIO pins are being checked during boot-up, to select a different configurat
 
 ### Wiring:
 
-![DIP-switch wiring](https://github.com/bortek/EZ-WifiBroadcast/blob/master/wiki-content/Dipswitch.JPG)
+![DIP-switch wiring](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Software_Advanced_Configuration%20profiles/Dipswitch.JPG)
