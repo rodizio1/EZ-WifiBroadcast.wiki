@@ -35,7 +35,7 @@ For Cleanflight/Betaflight/Inav/etc.: Do not send an inverted serial signal, the
 
 # OSD RSSI and packet display
 
-![OSD](https://github.com/bortek/EZ-WifiBroadcast/blob/master/wiki-content/OSD-1.6RC3.png)
+![OSD](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Software_Advanced_Telemetry%20and%20OSD/OSD-1.6RC3.png)
 
 - The large dbm display in the upper left corner is the best signal strength received from all cards (in the example above, card Rx1 has the best signal strength)
 
