@@ -43,8 +43,7 @@ For Cleanflight/Betaflight/Inav/etc.: Do not send an inverted serial signal, the
 
 3. Number of received packets. 
 
-Below that, you find signal strength and number of received packets for the individual RX cards.
-
+28. Signal strength and number of received packets for each individual RX cards.
 
 4.
 5.
