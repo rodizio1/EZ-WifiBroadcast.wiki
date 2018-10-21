@@ -1,6 +1,6 @@
 ## Displaying the video stream via _**Fishing Fan Cam App**_
 
-Connect your device either via USB Tethering, Wifi-Hotspot or Ethernet-Hotspot to the Wifibroadcast RX.
+Connect your device either via USB Tethering, Wifi-Hotspot or Ethernet-Hotspot to the GroundPi.
 
 ## iPhone/iPad:
 [Fishing FanCam app](https://itunes.apple.com/us/app/fishing-fancam/id1187600031)
