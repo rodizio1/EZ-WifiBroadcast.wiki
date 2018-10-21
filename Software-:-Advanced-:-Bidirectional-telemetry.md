@@ -5,4 +5,4 @@
 - Connect the serial port RX pin of your flight control to the serial port TX pin on the Raspberry. The Pi uses 3.3V logic level on the serial ports, make sure your flight control also uses 3.3V. Flightcontrols which need 5V logic may not be able to detect the 3.3V signal level (See https://pinout.xyz/ for Raspberry pinout).
 
 **Wiring diagram for bi-directional telemetry:**
-![EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Software_Adavacned_Bidirectional%20telemetry/EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg) 
+![EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Software_Advanced_Bidirectional%20telemetry/EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg) 
