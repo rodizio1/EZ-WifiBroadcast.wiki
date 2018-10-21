@@ -37,9 +37,11 @@ For Cleanflight/Betaflight/Inav/etc.: Do not send an inverted serial signal, the
 
 ![OSD](https://github.com/bortek/EZ-WifiBroadcast/blob/develop/wiki-content/Software_Advanced_Telemetry%20and%20OSD/WBC_OSD.png)
 
-1. 
-2.
-3.
+1. Best signal strength received from all cards (in the example above, card Rx3 has the best signal strength).
+
+2. Lost packets. Too many lost packets will lead to badblocks and thus visible glitches. If this number is constantly counting up you have either interference, bad wiring or (only with Ralink RX cards) have the transmitter too near to the receiver.
+
+3. Number of received packets. 
 4.
 5.
 6.
@@ -63,9 +65,8 @@ For Cleanflight/Betaflight/Inav/etc.: Do not send an inverted serial signal, the
 24.
 25.
 
-- The large dbm display in the upper left corner is the best signal strength received from all cards (in the example above, card Rx1 has the best signal strength)
 
-- Below that you find packet statistics. First number is badblocks, i.e. errors that could not be corrected by the FEC, these lead to visible glitches. Obviously, you want to keep that number as low as possible. Second number is lost packets. Too many lost packets will lead to badblocks and thus visible glitches. If this number is constantly counting up you have either interference, bad wiring or (only with Ralink RX cards) have the transmitter too near to the receiver. Third number is number of received packets. The two numbers in parenthes show received and decoded telemetry packets.
+- Below that you find packet statistics. First number is badblocks, i.e. errors that could not be corrected by the FEC, these lead to visible glitches. Obviously, you want to keep that number as low as possible. Second number is  Third number is . The two numbers in parenthes show received and decoded telemetry packets.
 
 
 - Below that, you find signal strength and number of received packets for the individual RX cards.
