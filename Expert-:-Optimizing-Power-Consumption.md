@@ -34,4 +34,4 @@ In the world of micro FPV sensible power consumption is important. Below measure
   
 
 ##### TODO
-* Find wifi card obeying tx power settings hopefully allowing sub 200ma@5v setup.
+* Find wifi card obeying transmission power settings hopefully allowing sub 200ma@5v setup.
