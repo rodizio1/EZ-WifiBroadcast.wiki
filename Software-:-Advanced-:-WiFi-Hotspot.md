@@ -1,4 +1,4 @@
-## Using the Wifi-Hotspot functionality
+## Using the Wifi-Hotspot Functionality
 
 - Set `WIFI_HOTSPOT=Y`in wifibroadcast-1.txt to enable the Wifi hotspot
 - Leave `WIFI_HOTSPOT_NIC=internal` if you want to use the internal onboard Wifi adapter of the Pi3 or set it to the MAC address (all lower case, no spaces, dashes or colons) of the wifi adapter you want to use for the Hotspot.
