@@ -31,7 +31,8 @@ _**IMPORTANT:**_ There have been reports that the TL-WN722N V1 seems to be repla
 
 _**IMPORTANT:**_ Under certain circumstances, the second antenna on the PCB causes bad reception. Please disconnect the antenna by removing the white PCB component on the back of the PCB like shown below (in the picture, the component was soldered to the upper pad to be able to reverse the mod if needed)
 
-![722N](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/master/wiki-content/722n-mod.jpg)
+![TP-Link_722N-mod.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Supported%20WiFi%20adapters/TP-Link_722N-mod.jpg)
+![TP-Link_722N-mod2.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Supported%20WiFi%20adapters/TP-Link_722N-mod2.jpg)
 
 
 
