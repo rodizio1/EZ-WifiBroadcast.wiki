@@ -1,18 +1,18 @@
 ## Setting up telemetry and OSD
 
-### 1. configure general OSD and telemetry parameters in wifibroadcast-1.txt (both on TX and RX)
+### 1. configure general OSD and telemetry parameters in wifibroadcast-1.txt (both on AirPi and GroundPi)
 
 - Set the Pi's serial port baudrate to the same baudrate as the serial telemetry data stream coming from the flight control. E.g. `FC_TELEMETRY_BAUDRATE=57600` if your flightcontrol sends it's telemetry data using 57600 baud.
 
 - For the onboard Pi serial port leave default `FC_TELEMETRY_SERIALPORT=/dev/serial0`, if using an external USB2Serial adapter, set `FC_TELEMETRY_SERIALPORT=/dev/ttyUSB0`
 
-- If you want to connect your flight control to the TX Pi and use wifibroadcast for telemetry transmission, leave `TELEMETRY_TRANSMISSION=wbc`
+- If you want to connect your flight controller to the AirPi and use wifibroadcast for telemetry transmission, leave `TELEMETRY_TRANSMISSION=wbc`
 
 - If you have some other means of transmitting the telemetry to the ground (e.g. an LRS with serial downlink or 3DR dongles) choose `TELEMETRY_TRANSMISSION=external` to receive the telemetry stream on the ground Pi serial port. If using external telemetry transmission, also configure `EXTERNAL_TELEMETRY_SERIALPORT_GROUND=` and `EXTERNAL_TELEMETRY_SERIALPORT_GROUND_BAUDRATE=`
 
 NOTE: Before Release 1.6 there is a bug and a workaround that can (but not necessarily will) cause telemetry data corruption. Read [this](https://github.com/bortek/EZ-WifiBroadcast/issues/31) for details.
 
-### 2. Configure telemetry protocol and OSD options in osdconfig.txt (only on the RX)
+### 2. Configure telemetry protocol and OSD options in osdconfig.txt (only on the GroundPi)
 
 - Choose the telemetry protocol used, Mavlink is default, other options supported are Frsky and Lightweight telemetry (LTM). E.g.: `#define LTM`
 
@@ -24,7 +24,7 @@ The received telemetry data stream will also be saved in text and raw form to an
 
 
 ### 3. Wiring
-- Connect the serial port TX pin of your flight control to the serial port RX pin on the Raspberry. _**WARNING:**_ The Pi uses 3.3V logic level on the serial ports, make sure your flight control also uses 3.3V. 5V might destroy the Pi serial port! (See https://pinout.xyz/ for pinout).
+- Connect the serial port TX pin of your flight controller to the serial port RX pin on the Pi. _**WARNING:**_ The Pi uses 3.3V logic level on the serial ports, make sure your flight control also uses 3.3V. 5V might destroy the Pi serial port! (See https://pinout.xyz/ for pinout).
 
 For Cleanflight/Betaflight/Inav/etc.: Do not send an inverted serial signal, the Pi doesn't support this. When using a Naze32 clone with softserial, disable this on the CLI with e.g. `set telemetry_inversion = OFF` (may differ depending on firmware used)
 
@@ -75,4 +75,4 @@ For Cleanflight/Betaflight/Inav/etc.: Do not send an inverted serial signal, the
 - The two dbm and "Lost" displays in the upper right corner show signalstrength and packetloss for R/C and telemetry uplink.
 
 
-- The upper bitrate display shows the bitrate that raspivid has been set to. Number in parentheses is the maximum available bitrate that was measured. With default settings, this should show something around 6000 (9500) kbit. The lower bitrate display is the actual (live) measured bitrate at the RX.
+- The upper bitrate display shows the bitrate that raspivid has been set to. Number in parentheses is the maximum available bitrate that was measured. With default settings, this should show something around 6000 (9500) kbit. The lower bitrate display is the actual (live) measured bitrate at the GroundPi.
