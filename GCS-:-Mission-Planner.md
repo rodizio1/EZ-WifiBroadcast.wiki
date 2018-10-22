@@ -1,7 +1,3 @@
-## Displaying the video stream via _**Mission Planner**_
-
-Connect your device either via USB Tethering, Wifi-Hotspot or Ethernet-Hotspot to the GroundPi.
-
 ### Introduction
 Mission Planner is a Ground Control Station (GCS) software for all types of vehicles based upon the [ArduPilot](http://ardupilot.org/) open source autopilot system, e.g. [ArduPlane](http://ardupilot.org/plane/index.html), [ArduCopter](http://ardupilot.org/copter/index.html), [ArduRover](http://ardupilot.org/rover/index.html) or newest to the family [ArduSub](https://www.ardusub.com/). It is compatible with Windows only. It can be used as a configuration utility or as a dynamic control supplement for your autonomous vehicle. Here are just a few things you can do with Mission Planner:
   * Flash firmware (the software) into the autopilot board (i.e. Pixhawk series) that controls your vehicle.
@@ -15,7 +11,9 @@ Mission Planner is a Ground Control Station (GCS) software for all types of vehi
   * Operate your vehicle in FPV (first person view)
 
 ### Setting up bi-directional telemetry with EZ-WifiBroadcast.
-In order to use Mission Planner in conjunction with EZ-WifiBroadcast it is necessary to forward all telemetry to the PC. In the course of this walk-through we will choose to do it the most convenient way, namely using the Wifi-Hotspot feature running off the EZ-WifiBroadcast GroundPi. Before we start make sure you have read and followed the section on how to setup [RC via MAVlink](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-:-RC-via-MAVlink) and setting [FC Parameters](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-:-FC-Parameters). Those things are prerequisites for the following to work properly.
+In order to use Mission Planner in conjunction with EZ-WifiBroadcast it is necessary to forward all telemetry to the PC. In the course of this walk-through we will choose to do it the most convenient way, namely using the Wifi-Hotspot feature running off the EZ-WifiBroadcast GroundPi (of course you can alternatively connect your PC also via USB Tethering, or Ethernet-Hotspot).
+
+**!!! Before we start make sure you have read and followed the section on how to setup [RC via MAVlink](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-:-RC-via-MAVlink) and setting [FC Parameters](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-:-FC-Parameters). Those things are prerequisites for the following to work properly !!!**
 
 Now, Let's gets get started:
 1. Enable the WiFi-Hotspot on your GroundPi by editing the wifibroadcast_1.txt. Set the following parameters:  
