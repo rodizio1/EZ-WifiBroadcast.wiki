@@ -5,18 +5,19 @@ In general, the following chipsets should work:
 - MediaTek MT7601
 
 
-| Name                     | 2.4g | 5.8g | Power | Chip | Diversity | Notes          |
-|:--- |:---:|:---:|:---:|:---:|:---:|:---:|
-| CSL 300Mbit              | X    | X   | 30mw  | RT5572 | X  | low range on 5g due to stock antenna |
-| ALFA AWUS036NHA          | X    |     | 280mw | AR9271 | X  | 2.3ghz capable  |
-| ALFA AWUS051NH v2        | X    | X   | 330mw | RT3572 |    | stock antenna 5db gain, pattern too flat |
-| ALFA AWUS052NH v2        | X    | X   | 330mw | RT3572 | X  | stock antenna 5db gain, pattern too flat |
-| ALFA AWUS1900            | X    | X   | ?     | RT8814 | ?  | support coming soon |
-| Ubiquiti Wifistation USB | X    |     | High? | AR9271 |    | 2.3ghz capable  |
-| TPLink TL-WN722N V1      | X    |     | 60mw  | AR9271 |    | 2.3ghz capable  |
-| TPLink-TL-WDN3200        | X    | X   |       | RT5572 | X  |                 |
-| Rosewill RNX-N600UBE     | X    | X   |       | RT5572 | X  |                 |
-| AW-NU138                 | X    |     | 50mw  | AR9271 |    | 2.3ghz capable, needs good cooling |
+| Name                     | 2.4g | 5.8g | Power | Chip | Diversity | RC | Notes          |
+|:--- |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| CSL 300Mbit              | X    | X   | 30mw  | RT5572 | X  |    | low range on 5g due to stock antenna |
+| ALFA AWUS036NHA          | X    |     | 280mw | AR9271 | X  | X  | 2.3ghz capable  |
+| ALFA AWUS051NH v2        | X    | X   | 330mw | RT3572 |    |    | stock antenna 5db gain, pattern too flat |
+| ALFA AWUS052NH v2        | X    | X   | 330mw | RT3572 | X  |    | stock antenna 5db gain, pattern too flat |
+| ALFA AWUS1900            | X    | X   | ?     | RT8814 | ?  |    | support coming soon |
+| Ubiquiti Wifistation     | X    |     | High? | AR9271 |    | X  | 2.3ghz capable  |
+| Ubiquiti Wifistation EXT | X    |     | High? | AR9271 |    | X  | 2.3ghz capable  |
+| TPLink TL-WN722N V1      | X    |     | 60mw  | AR9271 |    | X  | 2.3ghz capable  |
+| TPLink-TL-WDN3200        | X    | X   |       | RT5572 | X  |    |             |
+| Rosewill RNX-N600UBE     | X    | X   |       | RT5572 | X  |    |             |
+| AW-NU138                 | X    |     | 50mw  | AR9271 |    | X  | 2.3ghz capable, needs good cooling |
  
 Examples:
 - CSL 300Mbit Stick (2.4/5Ghz, Diversity, RT5572 chipset)
