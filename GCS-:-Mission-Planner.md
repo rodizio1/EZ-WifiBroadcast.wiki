@@ -39,7 +39,7 @@ Now, Let's gets get started:
 7. Now! Here we are! - Your MP should now happily connect to your Flight Controller (FC) through the EZ-WifiBroadcast radio link. Once the initial parameter set has been transferred you can either enjoy your fancy real time telemetry or go ahead and configure your autonomous vehicle in-style.  
    ![MissionPlanner_BiTelem_07.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/GCS_Mission%20Planner/MissionPlanner_BiTelem_07.JPG)
 
-### Setting up HD-Video for the MP Heads Up Display (HUD)
+### Injecting HD-Video into Mission Planner Heads Up Display (HUD)
 Forwarding the HD-Video stream to MP is a little bit tricky and does not work right out of the box (other than e.g. for QGroundControl). However once you succeed you will have some neat benefits such as stacking the MP HUD on top of your live video. 
 
 Now, Let's do it:
