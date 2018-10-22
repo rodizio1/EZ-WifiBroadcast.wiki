@@ -13,7 +13,7 @@ Set the baudrate of the respective telemetry port to 57600 baud. For telemetry p
 
 Go ahead and set:  
 `SERIAL1_BAUD=57`  
-`SERIAL1_PROTOCOL=1`
+`SERIAL1_PROTOCOL=1` (for EZ-WifiBroacast >= v1.6 final choose `=2` for MAVlink 2)
 
 ![ArduPilot_Serial_Config_01.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_FC%20Parameters/ArduPilot_Serial_Config_01.JPG)
 
