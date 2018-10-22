@@ -17,7 +17,7 @@ Mission Planner is a Ground Control Station (GCS) for all types of vehicles base
 
 ### Setting up Mission Planner with EZ-WifiBroadcast.
 In order to use Mission Planner in conjunction with EZ-WifiBroadcast it is necessary to forward all telemetry to the PC. In this walk through I will choose to do it the most convenient way, namely using the Wifi-Hotspot feature running off the GroundPi. So let's gets get started.
-1. Enable the WiFi-Hotspot on your GroundPi by editing the wifibroadcast_1.txt. Set the following parameters  
+1. Enable the WiFi-Hotspot on your GroundPi by editing the wifibroadcast_1.txt. Set the following parameters:  
    `TELEMETRY_UPLINK=mavlink`  
    `ENABLE_RC=mavlink`  
    `WIFI_HOTSPOT=Y`
