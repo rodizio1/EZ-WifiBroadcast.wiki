@@ -15,6 +15,6 @@ Mission Planner is a Ground Control Station (GCS) for all types of vehicles base
   * View and analyze the telemetry logs.
   * Operate your vehicle in FPV (first person view)
 
-### Setup Mission Planner with EZ-WifiBroadcast.
+### Setting up Mission Planner with EZ-WifiBroadcast.
 In order to use Mission Planner in conjunction with EZ-WifiBroadcast it is somehow ...nessesary to 
 
