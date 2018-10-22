@@ -11,6 +11,7 @@ In general, the following chipsets should work:
 | ALFA AWUS036NHA          | X    |     | 280mw | AR9271 | X  | 2.3ghz capable  |
 | ALFA AWUS051NH v2        | X    | X   | 330mw | RT3572 |    | stock antenna 5db gain, pattern too flat |
 | ALFA AWUS052NH v2        | X    | X   | 330mw | RT3572 | X  | stock antenna 5db gain, pattern too flat |
+| ALFA AWUS1900            | X    | X   | ?     | RT8814 | ?  | support coming soon |
 | Ubiquiti Wifistation USB | X    |     | High? | AR9271 |    | 2.3ghz capable  |
 | TPLink TL-WN722N V1      | X    |     | 60mw  | AR9271 |    | 2.3ghz capable  |
 | TPLink-TL-WDN3200        | X    | X   |       | RT5572 | X  |                 |
