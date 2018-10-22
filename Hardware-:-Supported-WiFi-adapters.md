@@ -5,17 +5,17 @@ In general, the following chipsets should work:
 - MediaTek MT7601
 
 
-| Name                     | 2.4g | 5g  | Power | Range | Diversity | Notes          |
+| Name                     | 2.4g | 5.8g | Power | Chip | Diversity | Notes          |
 |:--- |:---:|:---:|:---:|:---:|:---:|:---:|
-| CSL 300Mbit              | X    | X   |       |       | X         |                |
-| ALFA AWUS036NHA          | X    |     | High  |       | X         | 2.3ghz capable |
-| ALFA AWUS051NH v2        | X    | X   | High  |       |           |                |
-| ALFA AWUS052NH v2.       | X    | X   | High  |       | X         |                |
-| Ubiquiti Wifistation USB | X    |     | High  |       |           | 2.3ghz capable |
-| TPLink TL-WN722N V1      | X    |     |       |       |           | 2.3ghz capable |
-| TPLink-TL-WDN3200        | X    | X   |       |       | X         |                |
-| Rosewill RNX-N600UBE     | X    | X   |       |       | X         |                |
-| AW-NU138                 | X    |     |       |       |           | 2.3ghz capable |
+| CSL 300Mbit              | X    | X   | 30mw  | RT5572 | X        | low range on 5g |
+| ALFA AWUS036NHA          | X    |     | 280mw | AR9271 | X        | 2.3ghz capable  |
+| ALFA AWUS051NH v2        | X    | X   | 330mw | RT3572 |          |                 |
+| ALFA AWUS052NH v2        | X    | X   | 330mw | Ralink | X        |                 |
+| Ubiquiti Wifistation USB | X    |     | High? | AR9271 |          | 2.3ghz capable  |
+| TPLink TL-WN722N V1      | X    |     | 60mw  | AR9271 |          | 2.3ghz capable  |
+| TPLink-TL-WDN3200        | X    | X   |       | RT5572 | X        |                 |
+| Rosewill RNX-N600UBE     | X    | X   |       | RT5572 | X        |                 |
+| AW-NU138                 | X    |     | 50mw  | AR9271 |          | 2.3ghz capable  |
  
 Examples:
 - CSL 300Mbit Stick (2.4/5Ghz, Diversity, RT5572 chipset)
