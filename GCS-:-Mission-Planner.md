@@ -46,7 +46,8 @@ Now, Let's do it:
 1. In order to display the HD-video we need a third party software named [Gstreamer](https://gstreamer.freedesktop.org/). (Download the 32bit version, since the 64bit version is known to cause issues). You can download it [here](link)
 2. Now install Gstreamer by choosing the "Complete Install" option. Most preferably install it to `C:\gstreamer` since it is the default path and some programs depend on the binaries to be found exactly there.
 3. Now edit your GroundPi's wifibroadcast_1.txt and alter the following parameter:
-   `VIDEO_UDP_PORT=5600`--> `VIDEO_UDP_PORT=5500`
+   `VIDEO_UDP_PORT=5600` --> `VIDEO_UDP_PORT=5500`  
+   `FORWARD_STREAM=raw`
 4. Put the MicroSD card back into GroundPi and power it on.
 5. Connect to the "EZ-Wifibroadcast" Hotspot.
 6. Once connected, open up a Command Prompt (press **Win+R** -> type: `cmd.exe` -> Press **Enter**)
