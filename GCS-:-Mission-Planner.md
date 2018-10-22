@@ -2,7 +2,6 @@
 
 Connect your device either via USB Tethering, Wifi-Hotspot or Ethernet-Hotspot to the GroundPi.
 
-## Windows:
 ### Introduction
 Mission Planner is a Ground Control Station (GCS) software for all types of vehicles based upon the [ArduPilot](http://ardupilot.org/) open source autopilot system, e.g. [ArduPlane](http://ardupilot.org/plane/index.html), [ArduCopter](http://ardupilot.org/copter/index.html), [ArduRover](http://ardupilot.org/rover/index.html) or newest to the family [ArduSub](https://www.ardusub.com/). It is compatible with Windows only. It can be used as a configuration utility or as a dynamic control supplement for your autonomous vehicle. Here are just a few things you can do with Mission Planner:
   * Flash firmware (the software) into the autopilot board (i.e. Pixhawk series) that controls your vehicle.
@@ -33,5 +32,20 @@ Now, Let's gets get started:
 6. Now start Mission Planner and choose `TCP`as the method to connect. Press the **Connect Button** and enter the IP of your GroundPi: `192.168.2.1`. Next select the port to connect to (nothing needs to be changed - the default is `5670`)
 7. Now! Here we are! - Your Mission Planner should now happily connect to your Flight Controller (FC) through the EZ-WifiBroadcast radio link. Once the initial parameter set has been transferred you can either enjoy your fancy real time telemetry or go ahead and configure your autonomous vehicle in-style.
 
-### Setting up HD-Video forwarding to Mission Planner Heads Up Display (HUD)
+### Setting up HD-Video for the Mission Planner Heads Up Display (HUD)
+Forwarding the HD-Video stream to Mission Planner is a little bit tricky and does not work right out of the box (other than e.g. for QGroundControl). However once you succeed you will have some neat benefits such as stacking the neat Mission Planner HUD on top of your live video. 
 
+Now, Let's do it:
+1. In order to display the HD-video we need a third party software named [Gstreamer](https://gstreamer.freedesktop.org/). (Download the 32bit version, since the 64bit version is known to cause issues). You can download it [here](link)
+2. Now install Gstreamer by choosing the "Complete Install" option. Most preferably install it to `C:\GStreamer` since it is the default path and some programs depend on the binaries to be found exactly there.
+3. Now edit your GroundPi's wifibroadcast_1.txt and alter the following parameter:
+   `VIDEO_UDP_PORT=5600`--> `VIDEO_UDP_PORT=5500`
+4. Enter the MicroSD card back into GroundPi and power it up
+5. Connect to the "EZ-Wifibroadcast" Hotspot.
+6. Once connected, open up a Command Prompt (press **Win+R** -> type: `cmd.exe` -> Press **Enter**)
+7. Change to the `C:\GStreamer\1.0\bin` directory and type the following command (you can put this in a *.bat batch-file later on):  
+   `gst_launch_1.0.exe videotestsrc ...`
+8. Now start Mission Planner. Upon first start it should notify you that a video-stream was detected and advice you to install a missing Addon. Please follow the dialog and install the component. After the install Mission Planner will automatically restart.
+9. After the restart your live HD-video stream should show in the HUD window.
+10. Go ahead and connect the telemetry link by choosing the `TCP` connect option and proceed as described above. 
+   
