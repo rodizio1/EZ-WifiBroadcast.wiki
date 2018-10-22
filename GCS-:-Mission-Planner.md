@@ -43,7 +43,7 @@ Now, Let's gets get started:
 Forwarding the HD-Video stream to MP is a little bit tricky and does not work right out of the box (other than e.g. for QGroundControl). However once you succeed you will have some neat benefits such as stacking the MP HUD on top of your live video. 
 
 Now, Let's do it:
-1. In order to display the HD-video we need a third party software named [Gstreamer](https://gstreamer.freedesktop.org/). (Download the 32bit version, since the 64bit version is known to cause issues). You can download it [here](link)
+1. In order to display the HD-video we need a third party software named [Gstreamer](https://gstreamer.freedesktop.org/). (Download the 32bit version, since the 64bit version is known to cause issues). You can download it [here](https://gstreamer.freedesktop.org/data/pkg/windows/1.9.1/gstreamer-1.0-x86-1.9.1.msi)
 2. Now install Gstreamer by choosing the "Complete Install" option. Most preferably install it to `C:\gstreamer` since it is the default path and some programs depend on the binaries to be found exactly there.
 3. Now edit your GroundPi's wifibroadcast_1.txt and alter the following parameter:
    `VIDEO_UDP_PORT=5600` --> `VIDEO_UDP_PORT=5500`  
