@@ -51,6 +51,7 @@ _**Expert Settings**_
   * [OSD MAVLink message types](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-OSD-MAVLink-message-types)
   * [Transmit power settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-Transmit-power-settings)
   * [SSH shell](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-SSH-shell)
+  * WinSCP (copying files)
   * [Mounting Images](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-Mounting-images)
   * [Raspivid camera settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-Raspivid-camera-settings)
   * [Optimizing-Power-Consumption](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-Optimizing-Power-Consumption)
