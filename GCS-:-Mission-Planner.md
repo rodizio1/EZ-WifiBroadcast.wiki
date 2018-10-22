@@ -44,7 +44,7 @@ Forwarding the HD-Video stream to MP is a little bit tricky and does not work ri
 
 Now, Let's do it:
 1. In order to display the HD-video we need a third party software named [Gstreamer](https://gstreamer.freedesktop.org/). (Download the 32bit version, since the 64bit version is known to cause issues). You can download it [here](link)
-2. Now install Gstreamer by choosing the "Complete Install" option. Most preferably install it to `C:\GStreamer` since it is the default path and some programs depend on the binaries to be found exactly there.
+2. Now install Gstreamer by choosing the "Complete Install" option. Most preferably install it to `C:\gstreamer` since it is the default path and some programs depend on the binaries to be found exactly there.
 3. Now edit your GroundPi's wifibroadcast_1.txt and alter the following parameter:
    `VIDEO_UDP_PORT=5600`--> `VIDEO_UDP_PORT=5500`
 4. Put the MicroSD card back into GroundPi and power it on.
@@ -52,9 +52,10 @@ Now, Let's do it:
 6. Once connected, open up a Command Prompt (press **Win+R** -> type: `cmd.exe` -> Press **Enter**)
 7. Change to the `C:\gstreamer\1.0\x86\bin` directory and type the following command (you can put this in a *.bat batch-file later on):  
    `gst-launch-1.0.exe udpsrc port=5500 ! h264parse ! rtph264pay ! udpsink host=127.0.0.1 port=5600`
+    ![MissionPlanner_VideoHUD_01.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/GCS_Mission%20Planner/MissionPlanner_VideoHUD_01.JPG)
 8. Now start MP. Upon first start it should notify you that a video-stream was detected and advice you to install a missing Addon. Please follow the dialog and install the component. After the install MP will automatically restart.
 9. After the restart your live HD-video stream should show in the HUD window.   
-   _[pic7]_
+    ![MissionPlanner_VideoHUD_03.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/GCS_Mission%20Planner/MissionPlanner_VideoHUD_03.JPG)
 10. Go ahead and connect the telemetry link by choosing the `TCP` connect option and proceed as described above. 
 
 Have fun! - Fly safe!
