@@ -22,20 +22,22 @@ Now, Let's gets get started:
    `WIFI_HOTSPOT=Y`
 2. Next power on your Air- and GroundPi
 3. With your PC connect to the Wifi-Hotspot named "EZ-Wifibroadcast" (password = wifibroadcast)  
-   _[pic1]_
+   ![MissionPlanner_BiTelem_01.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/GCS_Mission%20Planner/MissionPlanner_BiTelem_01.JPG)
 4. Next open up a Command Prompt (press **Win+R** -> type: `cmd.exe` -> Press **Enter**)
 5. Next we are going to find out the IP of our GroundPi. Type `ipconfig` -> press **Ente**r
-   Watch out for the Standardgateway of your Wifi.  
-   It should read something like: `Standardgateway .....: 192.168.2.1` - Awesome! This is the IP address of your GroundPi.  
-   _[pic2]_ 
+   Watch out for the IP-v4 address of your PC's Wifi adapter.  
+   It should read something like: `IPv4 address.....: 192.168.2.2` - Awesome! This address -1 on the last address block is the IP address of your GroundPi: i.e. `192.168.2.1`  
+   ![MissionPlanner_BiTelem_02.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/GCS_Mission%20Planner/MissionPlanner_BiTelem_02.JPG) 
 6. Let's see if we can Ping that thing. Type `ping 192.168.2.1` -> **Press Enter**. Are you getting a reply? Perfect!  
-   _[pic3]_
+   ![MissionPlanner_BiTelem_03.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/GCS_Mission%20Planner/MissionPlanner_BiTelem_03.JPG) 
 6. Now start MP and choose `TCP`as the method to connect. Press the **Connect Button**  
-   _[pic4]_  
-  and enter the IP of your GroundPi: `192.168.2.1`. Next select the port (nothing needs to be changed - the default is `5670`)  
-   _[pic5]_
+   ![MissionPlanner_BiTelem_04.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/GCS_Mission%20Planner/MissionPlanner_BiTelem_04.JPG)   
+  and enter the IP of your GroundPi in the upcomming dialogue window: `192.168.2.1`.
+![MissionPlanner_BiTelem_05.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/GCS_Mission%20Planner/MissionPlanner_BiTelem_05.JPG) 
+ Next select the port (nothing needs to be changed - the default is: `5760`)  
+  ![MissionPlanner_BiTelem_06.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/GCS_Mission%20Planner/MissionPlanner_BiTelem_06.JPG) 
 7. Now! Here we are! - Your MP should now happily connect to your Flight Controller (FC) through the EZ-WifiBroadcast radio link. Once the initial parameter set has been transferred you can either enjoy your fancy real time telemetry or go ahead and configure your autonomous vehicle in-style.  
-   _[pic6]_
+   ![MissionPlanner_BiTelem_07.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/GCS_Mission%20Planner/MissionPlanner_BiTelem_07.JPG)
 
 ### Setting up HD-Video for the MP Heads Up Display (HUD)
 Forwarding the HD-Video stream to MP is a little bit tricky and does not work right out of the box (other than e.g. for QGroundControl). However once you succeed you will have some neat benefits such as stacking the MP HUD on top of your live video. 
