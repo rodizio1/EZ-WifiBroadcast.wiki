@@ -5,18 +5,18 @@ In general, the following chipsets should work:
 - MediaTek MT7601
 
 
-|Name                    |2.4g |5.8g |Power|Range|Diversity|Notes         |
-|:————————————————————--:|:---:|:---:|:——-:|:——-:|:————-—-:|:—————————-—-:|
-|CSL 300Mbit             |X    |X    |     |     |X        |              |
-|ALFA AWUS036NHA         |X    |     |High |     |X        |2.3ghz capable|
-|ALFA AWUS051NH v2       |X    |X    |High |     |         |              |
-|ALFA AWUS052NH v2.      |X    |X    |High |     |X        |              |
-|Ubiquiti Wifistation USB|X    |     |High |     |         |2.3ghz capable|
-|TPLink TL-WN722N V1     |X    |     |     |     |         |2.3ghz capable|
-|TPLink-TL-WDN3200       |X    |X    |     |     |X        |              |
-|Rosewill RNX-N600UBE    |X    |X    |     |     |X        |              |
-|AW-NU138                |X    |     |     |     |         |2.3ghz capable|
-
+| Name                     | 2.4g | 5g  | Power | Range | Diversity | Notes         |
+|:——————————————————————--:|:-——-:|:---:|:——-—-:|:—-—--:|:————-—-—-:|:—————————-—-—-:|
+| CSL 300Mbit              | X    | X   |       |       | X         |                |
+| ALFA AWUS036NHA          | X    |     | High  |       | X         | 2.3ghz capable |
+| ALFA AWUS051NH v2        | X    | X   | High  |       |           |                |
+| ALFA AWUS052NH v2.       | X    | X   | High  |       | X         |                |
+| Ubiquiti Wifistation USB | X    |     | High  |       |           | 2.3ghz capable |
+| TPLink TL-WN722N V1      | X    |     |       |       |           | 2.3ghz capable |
+| TPLink-TL-WDN3200        | X    | X   |       |       | X         |                |
+| Rosewill RNX-N600UBE     | X    | X   |       |       | X         |                |
+| AW-NU138                 | X    |     |       |       |           | 2.3ghz capable |
+ 
 Examples:
 - CSL 300Mbit Stick (2.4/5Ghz, Diversity, RT5572 chipset)
 - Alfa AWUS036NHA (2.3/2.4Ghz, high power, Atheros AR9271 chipset)
