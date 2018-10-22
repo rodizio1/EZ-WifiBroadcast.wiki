@@ -69,7 +69,7 @@ The following walks you trough on how to setup MAVlink RC-Control using a Tarani
     ![EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_RC%20via%20MAVlink/EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg)
 7.  Connect to your PixHawk via Mission Planner (USB) and open the Full-Parameter-Tree. Configure the following Parameters:  
     `SERIAL1_BAUD=57`  
-    `SERIAL1_PROTOCOL=1` (for EZ-Wifibroacast >= v1.6 final choose `=2`)  
+    `SERIAL1_PROTOCOL=1` (for EZ-WifiBroacast >= v1.6 final choose `=2` for MAVlink 2)
     `SR1_ADSB=5`  
     `SR1_EXT_STAT=2`  
     `SR1_EXTRA1=4`  
