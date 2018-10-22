@@ -5,7 +5,7 @@ In general, the following chipsets should work:
 - MediaTek MT7601
 
 
-| Name                     | 2.4GHz | 5.8GHz | TX Power | Chip |Diversity| RC | Notes          |
+| Name                     | 2.4G | 5.8G | TX Power | Chip | Diversity | RC | Notes          |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | CSL 300Mbit              | X    | X   | 30mW   | RT5572 | X  |    | low range on 5g due to stock antenna     |
 | ALFA AWUS036NHA          | X    |     | 280mW  | AR9271 |    | X  | 2.3ghz capable                           |
