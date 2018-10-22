@@ -48,4 +48,5 @@ Now, Let's do it:
 8. Now start Mission Planner. Upon first start it should notify you that a video-stream was detected and advice you to install a missing Addon. Please follow the dialog and install the component. After the install Mission Planner will automatically restart.
 9. After the restart your live HD-video stream should show in the HUD window.
 10. Go ahead and connect the telemetry link by choosing the `TCP` connect option and proceed as described above. 
-   
+
+Have fun! - Fly safe!
