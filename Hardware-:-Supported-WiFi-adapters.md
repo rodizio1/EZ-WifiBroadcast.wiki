@@ -5,7 +5,7 @@ In general, the following chipsets should work:
 - MediaTek MT7601
 
 
-| Name                     | 2.4g | 5g  | Power | Range | Diversity | Notes         |
+| Name                     | 2.4g | 5g  | Power | Range | Diversity | Notes          |
 |:——————————————————————--:|:-——-:|:---:|:——-—-:|:—-—--:|:————-—-—-:|:—————————-—-—-:|
 | CSL 300Mbit              | X    | X   |       |       | X         |                |
 | ALFA AWUS036NHA          | X    |     | High  |       | X         | 2.3ghz capable |
