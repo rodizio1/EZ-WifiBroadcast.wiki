@@ -8,7 +8,7 @@ In general, the following chipsets should work:
 | Name                     | 2.4GHz | 5.8GHz | TX Power | Chip | Diversity | RC | Notes          |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | CSL 300Mbit              | X    | X   | 30mW   | RT5572 | X  |    | low range on 5g due to stock antenna     |
-| ALFA AWUS036NHA          | X    |     | 280mW  | AR9271 | X  | X  | 2.3ghz capable                           |
+| ALFA AWUS036NHA          | X    |     | 280mW  | AR9271 |    | X  | 2.3ghz capable                           |
 | ALFA AWUS051NH v2        | X    | X   | 330mW  | RT3572 |    |    | stock antenna 5db gain, pattern too flat |
 | ALFA AWUS052NH v2        | X    | X   | 330mW  | RT3572 | X  |    | stock antenna 5db gain, pattern too flat |
 | ALFA AWUS1900            | X    | X   |        | RT8814 | ?  |    | support coming soon                      |
