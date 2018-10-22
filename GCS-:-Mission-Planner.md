@@ -21,14 +21,21 @@ Now, Let's gets get started:
    `ENABLE_RC=mavlink`  
    `WIFI_HOTSPOT=Y`
 2. Next power on your Air- and GroundPi
-3. With your PC connect to the Wifi-Hotspot named "EZ-Wifibroadcast" (password = wifibroadcast)
+3. With your PC connect to the Wifi-Hotspot named "EZ-Wifibroadcast" (password = wifibroadcast)  
+   _[pic1]_
 4. Next open up a Command Prompt (press **Win+R** -> type: `cmd.exe` -> Press **Enter**)
 5. Next we are going to find out the IP of our GroundPi. Type `ipconfig` -> press **Ente**r
    Watch out for the Standardgateway of your Wifi.  
-   It should read something like: `Standardgateway .....: 192.168.2.1` - Awesome! This is the IP address of your GroundPi. 
-6. Let's see if we can Ping that thing. Type `ping 192.168.2.1` -> **Press Enter**. Are you getting a reply? Perfect!
-6. Now start MP and choose `TCP`as the method to connect. Press the **Connect Button** and enter the IP of your GroundPi: `192.168.2.1`. Next select the port to connect to (nothing needs to be changed - the default is `5670`)
-7. Now! Here we are! - Your MP should now happily connect to your Flight Controller (FC) through the EZ-WifiBroadcast radio link. Once the initial parameter set has been transferred you can either enjoy your fancy real time telemetry or go ahead and configure your autonomous vehicle in-style.
+   It should read something like: `Standardgateway .....: 192.168.2.1` - Awesome! This is the IP address of your GroundPi.  
+   _[pic2]_ 
+6. Let's see if we can Ping that thing. Type `ping 192.168.2.1` -> **Press Enter**. Are you getting a reply? Perfect!  
+   _[pic3]_
+6. Now start MP and choose `TCP`as the method to connect. Press the **Connect Button**  
+   _[pic4]_  
+  and enter the IP of your GroundPi: `192.168.2.1`. Next select the port (nothing needs to be changed - the default is `5670`)  
+   _[pic5]_
+7. Now! Here we are! - Your MP should now happily connect to your Flight Controller (FC) through the EZ-WifiBroadcast radio link. Once the initial parameter set has been transferred you can either enjoy your fancy real time telemetry or go ahead and configure your autonomous vehicle in-style.  
+   _[pic6]_
 
 ### Setting up HD-Video for the MP Heads Up Display (HUD)
 Forwarding the HD-Video stream to MP is a little bit tricky and does not work right out of the box (other than e.g. for QGroundControl). However once you succeed you will have some neat benefits such as stacking the MP HUD on top of your live video. 
@@ -38,13 +45,14 @@ Now, Let's do it:
 2. Now install Gstreamer by choosing the "Complete Install" option. Most preferably install it to `C:\GStreamer` since it is the default path and some programs depend on the binaries to be found exactly there.
 3. Now edit your GroundPi's wifibroadcast_1.txt and alter the following parameter:
    `VIDEO_UDP_PORT=5600`--> `VIDEO_UDP_PORT=5500`
-4. Enter the MicroSD card back into GroundPi and power it up
+4. Put the MicroSD card back into GroundPi and power it on.
 5. Connect to the "EZ-Wifibroadcast" Hotspot.
 6. Once connected, open up a Command Prompt (press **Win+R** -> type: `cmd.exe` -> Press **Enter**)
 7. Change to the `C:\GStreamer\1.0\bin` directory and type the following command (you can put this in a *.bat batch-file later on):  
    `gst_launch_1.0.exe videotestsrc ...`
 8. Now start MP. Upon first start it should notify you that a video-stream was detected and advice you to install a missing Addon. Please follow the dialog and install the component. After the install MP will automatically restart.
-9. After the restart your live HD-video stream should show in the HUD window.
+9. After the restart your live HD-video stream should show in the HUD window.   
+   _[pic7]_
 10. Go ahead and connect the telemetry link by choosing the `TCP` connect option and proceed as described above. 
 
 Have fun! - Fly safe!
