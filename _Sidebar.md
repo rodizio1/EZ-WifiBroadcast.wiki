@@ -21,15 +21,15 @@ _**Hardware Setup**_
 
 _**Software Setup**_
   * Quick Start Guide
-  * [Basic configuration options](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-:-Basic-configuration-options)
+  * [Basic configuration options](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Basic-configuration-options)
   * Advanced Options
-    * [Telemetry & OSD](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-:-Advanced-:-Telemetry-&-OSD)
-    * [Bi-directional Telemetry](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-:-Advanced-:-Bidirectional-telemetry)
-    * [Configuration Profiles](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-:-Advanced-:-Configuration-profiles)
-    * [USB Tethering](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-:-Advanced-:-USB-Tethering)
-    * [WiFi Hotspot](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-:-Advanced-:-WiFi-Hotspot)
-    * [Ethernet Tethering](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-:-Advanced-:-Ethernet-Tethering)
-    * [Ground Recording](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-:-Advanced-:-Ground-Recording)
+    * [Telemetry & OSD](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-Telemetry-&-OSD)
+    * [Bi-directional Telemetry](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-Bidirectional-telemetry)
+    * [Configuration Profiles](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-Configuration-profiles)
+    * [USB Tethering](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-USB-Tethering)
+    * [WiFi Hotspot](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-WiFi-Hotspot)
+    * [Ethernet Tethering](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-Ethernet-Tethering)
+    * [Ground Recording](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-Ground-Recording)
 
 _**RC Control**_
   * [RC via MAVlink](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-:-RC-via-MAVlink)
