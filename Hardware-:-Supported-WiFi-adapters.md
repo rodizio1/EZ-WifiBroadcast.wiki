@@ -6,7 +6,7 @@ In general, the following chipsets should work:
 
 
 | Name                     | 2.4g | 5g  | Power | Range | Diversity | Notes          |
-| ---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|:--- |:---:|:---:|:---:|:---:|:---:|:---:|
 | CSL 300Mbit              | X    | X   |       |       | X         |                |
 | ALFA AWUS036NHA          | X    |     | High  |       | X         | 2.3ghz capable |
 | ALFA AWUS051NH v2        | X    | X   | High  |       |           |                |
