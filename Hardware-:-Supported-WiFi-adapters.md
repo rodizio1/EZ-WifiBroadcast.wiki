@@ -10,7 +10,7 @@ In general, the following chipsets should work:
 | CSL 300Mbit              | X    | X   | 30mw  | RT5572 | X  | low range on 5g due to stock antenna |
 | ALFA AWUS036NHA          | X    |     | 280mw | AR9271 | X  | 2.3ghz capable  |
 | ALFA AWUS051NH v2        | X    | X   | 330mw | RT3572 |    | stock antenna 5db gain, pattern too flat |
-| ALFA AWUS052NH v2        | X    | X   | 330mw | Ralink | X  | stock antenna 5db gain, pattern too flat |
+| ALFA AWUS052NH v2        | X    | X   | 330mw | RT3572 | X  | stock antenna 5db gain, pattern too flat |
 | Ubiquiti Wifistation USB | X    |     | High? | AR9271 |    | 2.3ghz capable  |
 | TPLink TL-WN722N V1      | X    |     | 60mw  | AR9271 |    | 2.3ghz capable  |
 | TPLink-TL-WDN3200        | X    | X   |       | RT5572 | X  |                 |
