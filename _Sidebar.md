@@ -50,7 +50,7 @@ _**Ground Stations**_
 _**Expert Settings**_
   * [OSD MAVLink message types](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-OSD-MAVLink-message-types)
   * [Transmit power settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-Transmit-power-settings)
-  * [Linux console](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-Linux-console)
+  * [SSH shell](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-SSH-shell)
   * [Mounting Images](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-Mounting-images)
   * [Raspivid camera settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-Raspivid-camera-settings)
   * [Optimizing-Power-Consumption](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-:-Optimizing-Power-Consumption)
