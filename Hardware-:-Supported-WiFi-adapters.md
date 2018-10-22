@@ -5,6 +5,18 @@ In general, the following chipsets should work:
 - MediaTek MT7601
 
 
+|Name|2.4ghz|5.8ghz|Power|Range|Diversity|Notes|
+|:---:|:---:|:---:|:——-:|:——-:|:——-:|:——-:|
+|CSL 300Mbit |X |X | | |X | |
+|ALFA AWUS036NHA |X | |High | |X |2.3ghz capable|
+|ALFA AWUS051NH v2 |X |X |High | | | |
+|ALFA AWUS052NH v2|X |X |High | |X | |
+|Ubiquiti Wifistation USB |X | |High | | |2.3ghz capable|
+|TPLink TL-WN722N V1 |X | | | | |2.3ghz capable |
+|TPLink-TL-WDN3200 |X |X | | |X | |
+|Rosewill RNX-N600UBE |X |X | | |X | |
+|AW-NU138 |X | | | | |2.3ghz capable |
+
 Examples:
 - CSL 300Mbit Stick (2.4/5Ghz, Diversity, RT5572 chipset)
 - Alfa AWUS036NHA (2.3/2.4Ghz, high power, Atheros AR9271 chipset)
@@ -13,7 +25,7 @@ Examples:
 - ALFA AWUS051NH v2 (2.4Ghz/5Ghz, high power, Ralink RT3572 chipset)
 - ALFA AWUS052NH v2 (2.4Ghz/5Ghz, Diversity, high power, Ralink chipset)
 - TP-Link-TL-WDN3200 (2.4/5Ghz, Diversity, RT5572 chipset) 
-- Rosewill RNX-N600UBE (2.4/5Ghz, Diversity, RT5572 chipset, txpower unknown currently, RT5572 chipset)
+- Rosewill RNX-N600UBE (2.4/5Ghz, Diversity, txpower unknown currently, RT5572 chipset)
 - AW-NU138 (2.3/2.4Ghz, Atheros AR9271 chipset)
 
 Pay attention to the version number of the wifi adapter, manufacturers often use a completely different chipset with a different version number!
