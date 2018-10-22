@@ -1,4 +1,4 @@
-Recommended SRx parameters for MAVlink telemetry ([also see FC Parameters](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-:-FC-Parameters)) are:
+Recommended SRx parameters for MAVlink telemetry ([also see FC Parameters](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-FC-Parameters)) are:
 
 * `SR1_EXT_STAT`: (voltage, ampere, satfix, sats) 2Hz
 * `SR1_EXTRA1`: (roll, pitch) 10Hz
