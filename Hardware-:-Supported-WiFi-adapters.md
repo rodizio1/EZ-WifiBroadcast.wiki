@@ -18,6 +18,7 @@ In general, the following chipsets should work:
 | TPLink-TL-WDN3200        | X    | X   |       | RT5572 | X  |    |             |
 | Rosewill RNX-N600UBE     | X    | X   |       | RT5572 | X  |    |             |
 | AW-NU138                 | X    |     | 50mw  | AR9271 |    | X  | 2.3ghz capable, needs good cooling |
+| AW-NU137                 |      |     | 70mw  | AR9271 |    |    | reported to work, need details |
  
 Examples:
 - CSL 300Mbit Stick (2.4/5Ghz, Diversity, RT5572 chipset)
