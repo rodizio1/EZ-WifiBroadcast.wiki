@@ -1,5 +1,5 @@
 ### Introduction
-Mission Planner is a Ground Control Station (GCS) software for all types of vehicles based upon the [ArduPilot](http://ardupilot.org/) open source autopilot system, e.g. [ArduPlane](http://ardupilot.org/plane/index.html), [ArduCopter](http://ardupilot.org/copter/index.html), [ArduRover](http://ardupilot.org/rover/index.html) or newest to the family [ArduSub](https://www.ardusub.com/). It is compatible with Windows only. It can be used as a configuration utility or as a dynamic control supplement for your autonomous vehicle. Here are just a few things you can do with Mission Planner:
+Mission Planner (MP) is a Ground Control Station (GCS) software for all types of vehicles based upon the [ArduPilot](http://ardupilot.org/) open source autopilot system, e.g. [ArduPlane](http://ardupilot.org/plane/index.html), [ArduCopter](http://ardupilot.org/copter/index.html), [ArduRover](http://ardupilot.org/rover/index.html) or newest to the family [ArduSub](https://www.ardusub.com/). It is compatible with Windows only. It can be used as a configuration utility or as a dynamic control supplement for your autonomous vehicle. Here are just a few things you can do with MP:
   * Flash firmware (the software) into the autopilot board (i.e. Pixhawk series) that controls your vehicle.
   * Setup, configure, and tune your vehicle for optimum performance.
   * Plan, save and load autonomous missions into the autopilot with simple point-and-click way-point entry on Google or other maps.
@@ -11,7 +11,7 @@ Mission Planner is a Ground Control Station (GCS) software for all types of vehi
   * Operate your vehicle in FPV (first person view)
 
 ### Setting up bi-directional telemetry with EZ-WifiBroadcast.
-In order to use Mission Planner in conjunction with EZ-WifiBroadcast it is necessary to forward all telemetry to the PC. In the course of this walk-through we will choose to do it the most convenient way, namely using the Wifi-Hotspot feature running off the EZ-WifiBroadcast GroundPi (of course you can alternatively connect your PC also via USB Tethering, or Ethernet-Hotspot).
+In order to use MP in conjunction with EZ-WifiBroadcast it is necessary to forward all telemetry to the PC. In the course of this walk-through we will choose to do it the most convenient way, namely using the Wifi-Hotspot feature running off the EZ-WifiBroadcast GroundPi (of course you can alternatively connect your PC also via USB Tethering, or Ethernet-Hotspot).
 
 **!!! Before we start make sure you have read and followed the section on how to setup [RC via MAVlink](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-:-RC-via-MAVlink) and setting [FC Parameters](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-:-FC-Parameters). Those things are prerequisites for the following to work properly !!!**
 
@@ -27,11 +27,11 @@ Now, Let's gets get started:
    Watch out for the Standardgateway of your Wifi.  
    It should read something like: `Standardgateway .....: 192.168.2.1` - Awesome! This is the IP address of your GroundPi. 
 6. Let's see if we can Ping that thing. Type `ping 192.168.2.1` -> **Press Enter**. Are you getting a reply? Perfect!
-6. Now start Mission Planner and choose `TCP`as the method to connect. Press the **Connect Button** and enter the IP of your GroundPi: `192.168.2.1`. Next select the port to connect to (nothing needs to be changed - the default is `5670`)
-7. Now! Here we are! - Your Mission Planner should now happily connect to your Flight Controller (FC) through the EZ-WifiBroadcast radio link. Once the initial parameter set has been transferred you can either enjoy your fancy real time telemetry or go ahead and configure your autonomous vehicle in-style.
+6. Now start MP and choose `TCP`as the method to connect. Press the **Connect Button** and enter the IP of your GroundPi: `192.168.2.1`. Next select the port to connect to (nothing needs to be changed - the default is `5670`)
+7. Now! Here we are! - Your MP should now happily connect to your Flight Controller (FC) through the EZ-WifiBroadcast radio link. Once the initial parameter set has been transferred you can either enjoy your fancy real time telemetry or go ahead and configure your autonomous vehicle in-style.
 
-### Setting up HD-Video for the Mission Planner Heads Up Display (HUD)
-Forwarding the HD-Video stream to Mission Planner is a little bit tricky and does not work right out of the box (other than e.g. for QGroundControl). However once you succeed you will have some neat benefits such as stacking the neat Mission Planner HUD on top of your live video. 
+### Setting up HD-Video for the MP Heads Up Display (HUD)
+Forwarding the HD-Video stream to MP is a little bit tricky and does not work right out of the box (other than e.g. for QGroundControl). However once you succeed you will have some neat benefits such as stacking the MP HUD on top of your live video. 
 
 Now, Let's do it:
 1. In order to display the HD-video we need a third party software named [Gstreamer](https://gstreamer.freedesktop.org/). (Download the 32bit version, since the 64bit version is known to cause issues). You can download it [here](link)
@@ -43,7 +43,7 @@ Now, Let's do it:
 6. Once connected, open up a Command Prompt (press **Win+R** -> type: `cmd.exe` -> Press **Enter**)
 7. Change to the `C:\GStreamer\1.0\bin` directory and type the following command (you can put this in a *.bat batch-file later on):  
    `gst_launch_1.0.exe videotestsrc ...`
-8. Now start Mission Planner. Upon first start it should notify you that a video-stream was detected and advice you to install a missing Addon. Please follow the dialog and install the component. After the install Mission Planner will automatically restart.
+8. Now start MP. Upon first start it should notify you that a video-stream was detected and advice you to install a missing Addon. Please follow the dialog and install the component. After the install MP will automatically restart.
 9. After the restart your live HD-video stream should show in the HUD window.
 10. Go ahead and connect the telemetry link by choosing the `TCP` connect option and proceed as described above. 
 
