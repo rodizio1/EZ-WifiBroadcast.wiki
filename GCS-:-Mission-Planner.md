@@ -50,8 +50,8 @@ Now, Let's do it:
 4. Put the MicroSD card back into GroundPi and power it on.
 5. Connect to the "EZ-Wifibroadcast" Hotspot.
 6. Once connected, open up a Command Prompt (press **Win+R** -> type: `cmd.exe` -> Press **Enter**)
-7. Change to the `C:\GStreamer\1.0\bin` directory and type the following command (you can put this in a *.bat batch-file later on):  
-   `gst_launch_1.0.exe videotestsrc ...`
+7. Change to the `C:\gstreamer\1.0\x86\bin` directory and type the following command (you can put this in a *.bat batch-file later on):  
+   `gst-launch-1.0.exe udpsrc port=5500 ! h264parse ! rtph264pay ! udpsink host=127.0.0.1 port=5600`
 8. Now start MP. Upon first start it should notify you that a video-stream was detected and advice you to install a missing Addon. Please follow the dialog and install the component. After the install MP will automatically restart.
 9. After the restart your live HD-video stream should show in the HUD window.   
    _[pic7]_
