@@ -10,7 +10,7 @@ Pay attention to the version number of the wifi adapter, manufacturers often use
 | Ubiquiti Wifistation     | X    |     | >800mW | AR9271 |    | X  | 2.3ghz capable                           |
 | Ubiquiti Wifistation EXT | X    |     | >800mW | AR9271 |    | X  | 2.3ghz capable                           |
 | TPLink TL-WN722N V1      | X    |     | 60mW   | AR9271 |    | X  | 2.3ghz capable                           |
-| TPLink-TL-WDN3200        | X    | X   |        | RT5572 | X  |    |                                          |
+| TPLink TL-WDN3200        | X    | X   |        | RT5572 | X  |    |                                          |
 | Rosewill RNX-N600UBE     | X    | X   |        | RT5572 | X  |    |                                          |
 | AW-NU138                 | X    |     | 50mW   | AR9271 |    | X  | 2.3ghz capable, needs good cooling       |
 | AW-NU137                 | X    |     | 70mW   | AR9271 |    | X  | I-PEX antenna connection                 |
@@ -30,13 +30,12 @@ _**NOTE:**_ Under certain circumstances, the second antenna on the PCB causes ba
 
 ![TP-Link_722N-mod.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Supported%20WiFi%20adapters/TP-Link_722N-mod.jpg)
 
-
-
-
 ### AW-NU138
 This adapter is very small, output power about 50mW. The internal antenna can be de-soldered and replaced with an external antenna. Since it's very small it runs quite warm, good cooling is needed.
 
-
+### AW-NU137
+Very similar to the NU138. Reported power is 70mW. I-PEX antenna connector allows for light weight build.
+* https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=Y&application_id=jytSwagyYGHU0hdXERQMgw%3D%3D&fcc_id=TLZ-NU137
 
 ### **CSL 300Mbit stick**
 This adapter provides around 30mw output power. Range on 5Ghz is not very high, around 200-300m. Stock antennas are not usable on 5Ghz, as they are simple 2.4Ghz 2.1dbi sleeved-dipole antennas.
