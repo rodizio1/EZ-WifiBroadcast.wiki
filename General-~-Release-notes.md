@@ -1,6 +1,7 @@
 ## Release notes
 
 ### 2018-04-02 EZ-Wifibroadcast 1.6 RC6 (release candidate)
+Release candidate: v1.6RC6 [EZ-Wifibroadcast-1.6RC6.zip on Google Drive](https://drive.google.com/open?id=1OgKU4dQoQWsV4T4tVOjq_XM0VrXMXaxs) or [from mirror on Freehoster (beware of ads)](https://www.file-upload.net/en/download-13063079/EZ-Wifibroadcast-1.6RC6.zip.html)
 - Added warning message when using unsupported or experimental wifi chipsets
 - Uplink RSSI info transmission robustness improved
 - Bugfix: Wrong size for memcpy in rx_rc_telemetry (thanks dino_de)
