@@ -2,8 +2,7 @@
 **Please read through this page and other sub-pages before you start asking questions on the forum.**
 
 ### Download
-These are direct download links to images.
-
+This is the download link to the latest stable image of EZ-WifiBroadcast. 
 Release candidate: v1.6RC6 [EZ-Wifibroadcast-1.6RC6.zip on Google Drive](https://drive.google.com/open?id=1OgKU4dQoQWsV4T4tVOjq_XM0VrXMXaxs) or [from mirror on Freehoster (beware of ads)](https://www.file-upload.net/en/download-13063079/EZ-Wifibroadcast-1.6RC6.zip.html)
 
 ### Installation / Setup
@@ -14,7 +13,6 @@ Release candidate: v1.6RC6 [EZ-Wifibroadcast-1.6RC6.zip on Google Drive](https:/
 - _**AGAIN: Read and follow the [wiring instructions](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Propper-Wiring)**_
 
 ### Configuration
-- Put SD Card in Windows computer or anything that has a text editor (Tablet, Smartphone), edit wifibroadcast-1.txt and change frequency (`FREQ=`) to your needs.
-- Do not change anything else for first tests
-- If everything runs as intended, change configuration options in wifibroadcast-1.txt, osdconfig.txt and apconfig.txt
+- Do not change anything else for first tests. The system will default to 2.4GHz
+- If everything runs as intended, put SD Card in Windows computer or anything that has a text editor (Tablet, Smartphone),and edit wifibroadcast-1.txt configuration options. Other options are available osdconfig.txt and apconfig.txt
 - See under [configuration options](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Basic-configuration-options) and the "Setup Sections" in the sidebar for more info
