@@ -17,6 +17,7 @@ Pay attention to the version number of the wifi adapter, manufacturers often use
 
 ### **AWUS036NHA**
 This adapter will provide around 280mW output power. Ranges of several kilometers have been reported (with directional antennas though).
+*FCC info https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=Y&application_id=G%2Bnb%2FcnfLEByfpIAnz2OrQ%3D%3D&fcc_id=UQ23668
 
 ### **Ubiquit Wifistation USB**
 This adapter is quite large, but seems to have a good quality amp on it. Useable TXPower is not yet determined, but should be slightly higher than the AWUSH036NHA.
@@ -35,7 +36,7 @@ This adapter is very small, output power about 50mW. The internal antenna can be
 
 ### AW-NU137
 Very similar to the NU138. Reported power is 70mW. I-PEX antenna connector allows for light weight build.
-* https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=Y&application_id=jytSwagyYGHU0hdXERQMgw%3D%3D&fcc_id=TLZ-NU137
+* FCC info https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=Y&application_id=jytSwagyYGHU0hdXERQMgw%3D%3D&fcc_id=TLZ-NU137
 
 ### **CSL 300Mbit stick**
 This adapter provides around 30mw output power. Range on 5Ghz is not very high, around 200-300m. Stock antennas are not usable on 5Ghz, as they are simple 2.4Ghz 2.1dbi sleeved-dipole antennas.
