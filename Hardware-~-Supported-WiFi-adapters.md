@@ -1,9 +1,4 @@
-In general, the following chipsets should work:
-
-- Atheros AR9271
-- Ralink RT2070, RT2770, RT2870, RT3070, RT3071, RT3072, RT3370, RT3572, RT5370, RT5372, RT3573, RT5572
-- MediaTek MT7601
-
+Pay attention to the version number of the wifi adapter, manufacturers often use a completely different chipset with a different version number!
 
 | Name                     | 2.4G | 5.8G | TX Power | Chip | Diversity | RC | Notes          |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -20,8 +15,6 @@ In general, the following chipsets should work:
 | AW-NU138                 | X    |     | 50mW   | AR9271 |    | X  | 2.3ghz capable, needs good cooling       |
 | AW-NU137                 |      |     | 70mW   | AR9271 |    | X  | reported to work, need details           |
 
-Pay attention to the version number of the wifi adapter, manufacturers often use a completely different chipset with a different version number!
-
 ### **AWUS036NHA**
 This adapter will provide around 280mW output power. Ranges of several kilometers have been reported (with directional antennas though).
 
@@ -36,7 +29,7 @@ _**IMPORTANT:**_ There have been reports that the TL-WN722N V1 seems to be repla
 _**IMPORTANT:**_ Under certain circumstances, the second antenna on the PCB causes bad reception. Please disconnect the antenna by removing the white PCB component on the back of the PCB like shown below (in the picture, the component was soldered to the upper pad to be able to reverse the mod if needed)
 
 ![TP-Link_722N-mod.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Supported%20WiFi%20adapters/TP-Link_722N-mod.jpg)
-![TP-Link_722N-mod2.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Supported%20WiFi%20adapters/TP-Link_722N-mod2.jpg)
+
 
 
 
@@ -62,6 +55,11 @@ This adapter will provide around 330mw output power. This is the same adapter as
 
 
 ## Finding alternatives
+
+In general the WiFi dongles with the following chipsets work:
+* Atheros AR9271
+* Ralink RT2070, RT2770, RT2870, RT3070, RT3071, RT3072, RT3370, RT3572, RT5370, RT5372, RT3573, RT5572
+* MediaTek MT7601
 
 For cheap alternatives check out the usual computer stores and maybe consider Aliexpress. Be a little careful, some cards are of questionable quality. However, often, brandname wifi modules or USB sticks originally made for applications like Smart-TVs etc. are offered for a very good price.
 
