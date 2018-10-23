@@ -31,6 +31,7 @@
 
 
 ### 2018-02-12 EZ-Wifibroadcast 1.6 RC5 (release candidate)
+Release candidate: v1.6RC5 [EZ-Wifibroadcast-1.6RC5.zip on Google Drive](https://drive.google.com/file/d/18Q9vlwughGxd8plWHXzevAyhqgZdQ7SA/view?usp=sharing) or [from mirror on Freehoster (beware of ads)](https://www.file-upload.net/en/en/download-12976556/EZ-WifiBroadcast-1.6RC5.zip.html)
 - Bugfix: Telemetry TX/RX in 1.6RC4 stopped after 65535 packets
 - Bugfix OSD: Home arrow pointing in wrong direction
 - OSD: Position of all OSD elements can be configured
@@ -45,6 +46,7 @@
 
 
 ### 2018-02-11 EZ-Wifibroadcast 1.6 RC4 (release candidate)
+Release candidate: v1.6RC4 [EZ-Wifibroadcast-1.6RC4.zip on Google Drive](https://drive.google.com/open?id=1jg-V4uSFQtPljdrRjgkrIdidkTj8kHjm) or [from mirror on Freehoster (beware of ads)](https://en.file-upload.net/en/en/download-12976560/EZ-Wifibroadcast-1.6RC4.zip.html)
 - Live CPU load and temperature display for both TX and RX Pi
 - Live display of injection time and errors
 - Telemetry rx efficiency and robustnuss improvements
@@ -62,6 +64,7 @@
 - Various smaller code and script cleanups
 
 ### 2017-12-27 EZ-Wifibroadcast 1.6 RC3 (release candidate)
+Release candidate: v1.6RC3 [EZ-Wifibroadcast-1.6RC3.zip on Google Drive](https://drive.google.com/open?id=1gcVUFHVF88LHg6KTvCBZtw5CV_btmbFg) or [from mirror on Freehoster (beware of ads)](https://www.file-upload.net/en/download-12889765/EZ-Wifibroadcast-1.6RC3.zip.html)
 - New feature: RSSI/packetloss graphing and logging
 - New feature: integrated airodump-ng wifi scanner
 - Increased wifibroadcast-1.txt GPIO config combinations from 8 to 16
@@ -82,6 +85,7 @@
 
 
 ### EZ-Wifibroadcast 1.6 RC2 (release candidate)
+Release candidate: v1.6RC2 [EZ-Wifibroadcast-1.6RC2.zip on Google Drive](https://drive.google.com/uc?id=0B8ke2EKPqvORa1dhdGJQM3pfR28&export=download) or [from mirror on Freehoster (beware of ads)](https://en.file-upload.net/download-12774875/EZ-Wifibroadcast-1.6RC2.zip.html)
 - telemetry downlink fixes
 - replaced cmavnode with mavlink-routerd (supports UDP and TCP)
 - more debug logging
@@ -90,6 +94,7 @@
 
 
 ### EZ-Wifibroadcast 1.6 RC1 (release candidate)
+Release candidate: v1.6RC1 [ez16rc1.zip on Freehoster](https://en.file-upload.net/download-12769426/ez16rc1.zip.html)
 - Kernel, Pi firmware and Pi userland updated (Kernel 4.9.35, Raspbian 2017-07-05, Pi0W should work out-of-the-box)
 - Latency lowered slightly (Kernel 4.9.35 improves scheduling and jitter, wbc rx -d 1 works again)
 - Mavlink R/C support (thanks dino_de!)
@@ -123,6 +128,7 @@
 
 
 ### EZ-Wifibroadcast 1.5
+Stable version: v1.5 [EZ-Wifibroadcast-1.5.zip on Gdrive](https://drive.google.com/uc?id=0B8ke2EKPqvORdDNkSTdwNDZQZnc&export=download)
 - New feature: Bi-directional Mavlink telemetry support (both over wbc and external devices e.g. 3DR dongles or LRS with telemetry) (untested!)
 - New feature: Telemetry output on Rx Pi serialport for antenna tracker etc.
 - New feature: RSSI forwarding to FP_VR android app
@@ -143,6 +149,7 @@
 
 
 ### EZ-Wifibroadcast 1.4
+Stable version: v1.4 [EZ-Wifibroadcast-1.4.zip](https://drive.google.com/open?id=0BxyIDQpjwq9YWk9mLWR1b0JENDg) or [from mirror](https://drive.google.com/uc?id=0B8ke2EKPqvORR0lXVGptSEhwOU0&export=download)
 - Display of good/lost packets to OSD for easier identification of interference
 - dbm display now grows/shrinks depending on signal strength
 - Default wifi bitrate reduced to 18mbit for ~3db higher sensitivity
@@ -165,6 +172,7 @@
 - Cosmetic fixes and quiet mode
 
 ### EZ-Wifibroadcast 1.3 beta
+BETA version: v1.3 [EZ-Wifibroadcast-1.3beta.zip](https://docs.google.com/uc?id=0B8ke2EKPqvORazlSb3hxS0hOOTA&export=download)
 - Startup scripts completely rewritten. They run on TTY1-TTY10 now and show if transmission/reception of video and telemetry is running, status info on wifi cards, memory sticks and android device, etc. etc. (not perfect yet, but should work)
 - 2.5-2.7Ghz support for Atheros cards (Untested. Check which frequencies are allowed in your country and use some common-sense!)
 - New raspberry firmware which fixes OSD freeze-up
@@ -190,6 +198,7 @@ lowest supported channel (to make sure users don't accidently use an undesired f
 - Check_alive function added which automatically restarts hello_video.bin in case it should crash
 
 ### EZ-Wifibroadcast 1.2
+Stable version: v1.2 [EZ-wifibroadcast-1.2.zip](https://drive.google.com/uc?id=0B8ke2EKPqvORRmdUenJ0WmtFc1U&export=download)
 - Befi's and Rangarid's OSD integrated
 - Raspbian Update to Kernel 4.11 and latest Raspberry Firmware / Userland (Pi Zero/V2 Cam)
 - Display of configured Frequency and FEC-Parameters at the bottom of the screen
@@ -225,3 +234,5 @@ lowest supported channel (to make sure users don't accidently use an undesired f
  - For all serial communication, we have to use the new wifibroadcast library instead of the old tx and rx utility, an exemple has been provided with the joystick_send_command.c file. The pipe communication has been removed in order to further reduce the latency.
  - The PPM frame generation is made by an external arduino connected by usb to the raspeberry pi, the source code of it is available in the rc_landing directory
  - The default password of this new distribution is anemos
+
+Stable version: v1.0 [ez-wifibroadcast-1.0.zip](https://docs.google.com/uc?id=0B8ke2EKPqvORQU5RYi1EbEpQMUE&export=download)
