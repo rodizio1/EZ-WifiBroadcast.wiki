@@ -4,29 +4,7 @@
 ### Download
 These are direct download links to images.
 
-
 Release candidate: v1.6RC6 [EZ-Wifibroadcast-1.6RC6.zip on Google Drive](https://drive.google.com/open?id=1OgKU4dQoQWsV4T4tVOjq_XM0VrXMXaxs) or [from mirror on Freehoster (beware of ads)](https://www.file-upload.net/en/download-13063079/EZ-Wifibroadcast-1.6RC6.zip.html)
-
-Release candidate: v1.6RC5 [EZ-Wifibroadcast-1.6RC5.zip on Google Drive](https://drive.google.com/file/d/18Q9vlwughGxd8plWHXzevAyhqgZdQ7SA/view?usp=sharing) or [from mirror on Freehoster (beware of ads)](https://www.file-upload.net/en/en/download-12976556/EZ-WifiBroadcast-1.6RC5.zip.html)
-
-Release candidate: v1.6RC4 [EZ-Wifibroadcast-1.6RC4.zip on Google Drive](https://drive.google.com/open?id=1jg-V4uSFQtPljdrRjgkrIdidkTj8kHjm) or [from mirror on Freehoster (beware of ads)](https://en.file-upload.net/en/en/download-12976560/EZ-Wifibroadcast-1.6RC4.zip.html)
-
-Release candidate: v1.6RC3 [EZ-Wifibroadcast-1.6RC3.zip on Google Drive](https://drive.google.com/open?id=1gcVUFHVF88LHg6KTvCBZtw5CV_btmbFg) or [from mirror on Freehoster (beware of ads)](https://www.file-upload.net/en/download-12889765/EZ-Wifibroadcast-1.6RC3.zip.html)
-
-Release candidate: v1.6RC2 [EZ-Wifibroadcast-1.6RC2.zip on Google Drive](https://drive.google.com/uc?id=0B8ke2EKPqvORa1dhdGJQM3pfR28&export=download) or [from mirror on Freehoster (beware of ads)](https://en.file-upload.net/download-12774875/EZ-Wifibroadcast-1.6RC2.zip.html)
-
-Release candidate: v1.6RC1 [ez16rc1.zip on Freehoster](https://en.file-upload.net/download-12769426/ez16rc1.zip.html)
-
-Stable version: v1.5 [EZ-Wifibroadcast-1.5.zip on Gdrive](https://drive.google.com/uc?id=0B8ke2EKPqvORdDNkSTdwNDZQZnc&export=download)
-
-Stable version: v1.4 [EZ-Wifibroadcast-1.4.zip](https://drive.google.com/open?id=0BxyIDQpjwq9YWk9mLWR1b0JENDg) or [from mirror](https://drive.google.com/uc?id=0B8ke2EKPqvORR0lXVGptSEhwOU0&export=download)
-
-BETA version: v1.3 [EZ-Wifibroadcast-1.3beta.zip](https://docs.google.com/uc?id=0B8ke2EKPqvORazlSb3hxS0hOOTA&export=download)
-
-Stable version: v1.2 [EZ-wifibroadcast-1.2.zip](https://drive.google.com/uc?id=0B8ke2EKPqvORRmdUenJ0WmtFc1U&export=download)
-
-Stable version: v1.0 [ez-wifibroadcast-1.0.zip](https://docs.google.com/uc?id=0B8ke2EKPqvORQU5RYi1EbEpQMUE&export=download)
-
 
 ### Installation / Setup
 - _**IMPORTANT: Read and follow the [wiring instructions](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Propper-Wiring)**_
