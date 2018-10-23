@@ -54,14 +54,16 @@ When used as an Rx dongle, bad blocks can occur when the received signal strengt
 
 
 
-### **AWUS051NH**
+### **AWUS051NH V2**
 This adapter will provide around 330mw output power. Range on 5Ghz is around 800-1000m. Stock antenna is not recommended because they have 5dbi gain, which will give a too-flat radiation pattern.
-
+* [FCC info](https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=Y&application_id=Zt%2FSNy554HdjzOSrRCsXWA%3D%3D&fcc_id=UQ205)
+* [WikiDevi](https://wikidevi.com/wiki/ALFA_Network_AWUS051NH_v2)
 
 
 ### **AWUS052NH**
 This adapter will provide around 330mw output power. This is the same adapter as the 051NH, but with two TX chains. Stock antennas are not recommended because they have 5dbi gain, which will give a too-flat radiation pattern.
-
+* [FCC info](https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=Y&application_id=%2Bu5qotWPb%2Bs2uhh6%2B1t9RA%3D%3D&fcc_id=2AB87572)
+* [WikiDevi](https://wikidevi.com/wiki/Awus052nh)
 
 ## Finding alternatives
 
