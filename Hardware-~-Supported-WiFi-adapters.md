@@ -17,7 +17,7 @@ Pay attention to the version number of the wifi adapter, manufacturers often use
 
 ### **AWUS036NHA**
 This adapter will provide around 280mW output power. Ranges of several kilometers have been reported (with directional antennas though).
-*FCC info https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=Y&application_id=G%2Bnb%2FcnfLEByfpIAnz2OrQ%3D%3D&fcc_id=UQ23668
+* FCC info https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=Y&application_id=G%2Bnb%2FcnfLEByfpIAnz2OrQ%3D%3D&fcc_id=UQ23668
 
 ### **Ubiquit Wifistation USB**
 This adapter is quite large, but seems to have a good quality amp on it. Useable TXPower is not yet determined, but should be slightly higher than the AWUSH036NHA.
