@@ -20,8 +20,10 @@ This adapter will provide around 280mW output power. Ranges of several kilometer
 * [FCC info](https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=Y&application_id=G%2Bnb%2FcnfLEByfpIAnz2OrQ%3D%3D&fcc_id=UQ23668)
 * [WikiDevi](https://wikidevi.com/wiki/ALFA_Network_AWUS036NHA)
 
-### **Ubiquit Wifistation USB**
+### **Ubiquit Wifistations**
 This adapter is quite large, but seems to have a good quality amp on it. Useable TXPower is not yet determined, but should be slightly higher than the AWUSH036NHA.
+* [FCC info](https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=Y&application_id=KhauP%2FSwGKHZGHiW1vSYvA%3D%3D&fcc_id=SWX-M2USB)
+* [WikiDevi](https://wikidevi.com/wiki/Ubiquiti_Networks_WiFiStation_EXT)
 
 ### **TL-WN722N V1**
 This adapter will provide around 60mW output power. Range should be roughly around 800-1000m with 2.1dbi stock antennas.
