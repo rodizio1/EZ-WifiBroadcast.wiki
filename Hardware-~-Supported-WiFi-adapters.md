@@ -19,17 +19,6 @@ In general, the following chipsets should work:
 | Rosewill RNX-N600UBE     | X    | X   |        | RT5572 | X  |    |                                          |
 | AW-NU138                 | X    |     | 50mW   | AR9271 |    | X  | 2.3ghz capable, needs good cooling       |
 | AW-NU137                 |      |     | 70mW   | AR9271 |    | X  | reported to work, need details           |
- 
-Examples:
-- CSL 300Mbit Stick (2.4/5Ghz, Diversity, RT5572 chipset)
-- Alfa AWUS036NHA (2.3/2.4Ghz, high power, Atheros AR9271 chipset)
-- Ubiquiti Wifistation USB (2.3/2.4Ghz, high power, Atheros AR9271 chipset)
-- TPLink TL-WN722N V1 (2.3/2.4Ghz, Atheros AR9271 chipset)
-- ALFA AWUS051NH v2 (2.4Ghz/5Ghz, high power, Ralink RT3572 chipset)
-- ALFA AWUS052NH v2 (2.4Ghz/5Ghz, Diversity, high power, Ralink chipset)
-- TP-Link-TL-WDN3200 (2.4/5Ghz, Diversity, RT5572 chipset) 
-- Rosewill RNX-N600UBE (2.4/5Ghz, Diversity, txpower unknown currently, RT5572 chipset)
-- AW-NU138 (2.3/2.4Ghz, Atheros AR9271 chipset)
 
 Pay attention to the version number of the wifi adapter, manufacturers often use a completely different chipset with a different version number!
 
