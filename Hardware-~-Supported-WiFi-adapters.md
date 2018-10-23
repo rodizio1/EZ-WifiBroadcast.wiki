@@ -13,7 +13,7 @@ Pay attention to the version number of the wifi adapter, manufacturers often use
 | TPLink-TL-WDN3200        | X    | X   |        | RT5572 | X  |    |                                          |
 | Rosewill RNX-N600UBE     | X    | X   |        | RT5572 | X  |    |                                          |
 | AW-NU138                 | X    |     | 50mW   | AR9271 |    | X  | 2.3ghz capable, needs good cooling       |
-| AW-NU137                 |      |     | 70mW   | AR9271 |    | X  | reported to work, need details           |
+| AW-NU137                 | X    |     | 70mW   | AR9271 |    | X  | I-PEX antenna connection                 |
 
 ### **AWUS036NHA**
 This adapter will provide around 280mW output power. Ranges of several kilometers have been reported (with directional antennas though).
