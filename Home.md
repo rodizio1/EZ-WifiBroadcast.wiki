@@ -1,3 +1,6 @@
+
+EZ-WifiBroadcast/logo115.svg
+
 ## Welcome to the EZ-WifiBroadcast wiki!  
 **Please read through this page and other sub-pages before you start asking questions on the forum.**
 
