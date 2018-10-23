@@ -4,8 +4,11 @@
 **Please read through this page and other sub-pages before you start asking questions on the forum.**
 
 ### Download
-This is the download link to the latest stable image of EZ-WifiBroadcast. 
+This is the download link to the latest release candidate of EZ-WifiBroadcast. 
 Release candidate: v1.6RC6 [EZ-Wifibroadcast-1.6RC6.zip on Google Drive](https://drive.google.com/open?id=1OgKU4dQoQWsV4T4tVOjq_XM0VrXMXaxs) or [from mirror on Freehoster (beware of ads)](https://www.file-upload.net/en/download-13063079/EZ-Wifibroadcast-1.6RC6.zip.html)
+
+Last stable version. Does not support radio control.
+Stable version: v1.5 [EZ-Wifibroadcast-1.5.zip on Gdrive](https://drive.google.com/uc?id=0B8ke2EKPqvORdDNkSTdwNDZQZnc&export=download)
 
 ### Installation / Setup
 - _**IMPORTANT: Read and follow the [wiring instructions](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Propper-Wiring)**_
