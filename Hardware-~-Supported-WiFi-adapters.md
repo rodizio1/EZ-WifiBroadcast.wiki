@@ -39,10 +39,13 @@ _**NOTE:**_ Under certain circumstances, the second antenna on the PCB causes ba
 
 ### AW-NU138
 This adapter is very small, output power about 50mW. The internal antenna can be de-soldered and replaced with an external antenna. Since it's very small it runs quite warm, good cooling is needed.
+* [FCC info](https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=Y&application_id=ykivyt9MWET01uFkCm0wFQ%3D%3D&fcc_id=TLZ-NU138)
+* [WikiDevi](https://wikidevi.com/wiki/AzureWave_AW-NU138)
 
 ### AW-NU137
 Very similar to the NU138. Reported power is 70mW. I-PEX antenna connector allows for light weight build.
 * [FCC info](https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=Y&application_id=jytSwagyYGHU0hdXERQMgw%3D%3D&fcc_id=TLZ-NU137)
+* [WikiDevi](https://wikidevi.com/wiki/AzureWave_AW-NU137)
 
 ### **CSL 300Mbit stick**
 This adapter provides around 30mw output power. Range on 5Ghz is not very high, around 200-300m. Stock antennas are not usable on 5Ghz, as they are simple 2.4Ghz 2.1dbi sleeved-dipole antennas.
