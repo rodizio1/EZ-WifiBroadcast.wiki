@@ -12,6 +12,9 @@ WBC behaves similarly to analog radio. If the signal is disrupted it will come b
 * **What are my WBC frequency options so I don’t conflict with my rc transmitter?** 
 Best solution is use WBC for RC-control as well (All-In-One System, AIO). Besides ease of use it will give you maximum range due to lowest possible HF-interference (even if you consider using other frequencies like e.g. UHF). Otherwise WBC can run on 2.4ghz(most common) or 5.8ghz depending on your WiFi dongles. Some dongles are capable of 2.3ghz, however interference has been reported with 2.4ghz transmitters. You also need to adhere to your local regulations and laws. 2.3ghz is prohibited in most countries.
 
+* **What is a Raspberry Pi?**
+A computer on a single circuit board. In this case running a derivative of Linux. Don't worry you do not need to know anything about the software side, we have that covered!
+
 * **Do I need a WiFi dongle for video, another for telemetry, and another for rc control?** 
 No. At a minimum one WiFi dongle per pi is all that is needed. You can use more than one transmitter dongle however to achieve what is referred to as diversity.
 
