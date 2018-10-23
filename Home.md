@@ -1,7 +1,7 @@
 ![img](https://github.com/richardbmx/EZ-WifiBroadcast/blob/develop/logo115.png?raw=true)
 
 
-## Welcome to the EZ-WifiBroadcast wiki!  
+## Welcome to the wiki!  
 **Please read through this page and other sub-pages before you start asking questions on the forum.**
 
 
