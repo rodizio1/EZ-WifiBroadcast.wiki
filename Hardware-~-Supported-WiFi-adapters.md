@@ -6,7 +6,9 @@ Pay attention to the version number of the wifi adapter, manufacturers often use
 | ALFA AWUS036NHA          | X    |     | 280mW  | AR9271 |    | X  | 2.3ghz capable                           |
 | ALFA AWUS051NH v2        | X    | X   | 330mW  | RT3572 |    |    | stock antenna 5db gain, pattern too flat |
 | ALFA AWUS052NH v2        | X    | X   | 330mW  | RT3572 | X  |    | stock antenna 5db gain, pattern too flat |
-| ALFA AWUS1900            | X    | X   |        | RT8814 | ?  |    | support coming soon                      |
+| ALFA AWUS1900            | X    | X   |        | RTL8814 | ?  |    | 4 antennas, support coming soon          |
+| ALFA AWUS036ACH          | X    | X   |        | RTL8812 | ?  |    | 2 antennas, support coming soon          |
+| ALFA AWUS036AC           | X    | X   |        | RTL8812 | ?  |    | 2 antennas, support coming soon          |
 | Ubiquiti Wifistation     | X    |     | >800mW | AR9271 |    | X  | 2.3ghz capable                           |
 | Ubiquiti Wifistation EXT | X    |     | >800mW | AR9271 |    | X  | 2.3ghz capable                           |
 | TPLink TL-WN722N V1      | X    |     | 60mW   | AR9271 |    | X  | 2.3ghz capable                           |
