@@ -25,6 +25,9 @@ This adapter is quite large, but seems to have a good quality amp on it. Useable
 
 ### **TL-WN722N V1**
 This adapter will provide around 60mW output power. Range should be roughly around 800-1000m with 2.1dbi stock antennas.
+* [FCC info](https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=Y&application_id=%2BnZ3HSATHmzb0LSclLcZxA%3D%3D&fcc_id=TE7WN722NV2)
+* [WikiDevi](https://wikidevi.com/wiki/TP-LINK_TL-WN722N_v1.x)
+
 
 _**NOTE:**_ There have been reports that the TL-WN722N V1 seems to be replaced by V2 versions. These V2 versions use a completely different chipset and are _not_ compatible. Consider asking the seller for the version, if it says "V2" on the back of the dongle it's the wrong chipset!
 
