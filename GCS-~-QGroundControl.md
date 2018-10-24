@@ -14,5 +14,7 @@ Set `FORWARD_STREAM=rtp` in wifibroadcast-1.txt to send use a RTP encapsulated h
 ![QGroundControl_Settings_Android_3_sm.png](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/GCS_QGroundControl/QGroundControl_Settings_Android_3_sm.png)
 ![QGroundControl_Settings_Android_1_sm.png](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/GCS_QGroundControl/QGroundControl_Settings_Android_1_sm.png)
 
+Now it's 5600 !
+
 ## iOS
 ...tbd
