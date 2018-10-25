@@ -45,28 +45,44 @@ For Cleanflight/Betaflight/Inav/etc.: Do not send an inverted serial signal, the
 
 28. Signal strength and number of received packets for each individual RX cards.
 
-4.
-5.
+4. Graphical best signal strength.
+
+5. RSSI signal ?
+
 6.
 7.
 8.
-9.
-10.
+9. Video bitrate.
+
+10. CTS mode.
+
 11.
 12.
 13.
 14.
-15.
-16.
-17.
-18.
+15. GPS Direction in degrees.
+
+16. GPS Speed.
+
+17. GPS height (AMSL)
+
+18. GPS height (MSL).
+
 19.
 20.
-21.
-22.
-23.
-24.
-25.
+21. Distance to Home/Starting point.
+
+22. Latitude.
+
+23. Longitude.
+
+24. Flight mode.
+
+25. Aircraft's Batt voltage.
+
+26. Aircraft's Batt consumption.
+
+27. Number of GPS satellites acquired.
 
 
 - Below that you find packet statistics. First number is badblocks, i.e. errors that could not be corrected by the FEC, these lead to visible glitches. Obviously, you want to keep that number as low as possible. Second number is  Third number is . The two numbers in parenthes show received and decoded telemetry packets.
