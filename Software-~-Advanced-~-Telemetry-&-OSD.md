@@ -68,6 +68,6 @@ For Cleanflight/Betaflight/Inav/etc.: Do not send an inverted serial signal, the
 |27      | Number of GPS satellites acquired. |
 |28      | Signal strength and number of received packets for each individual RX cards. |
 
-
+Where does this info belong to? I think this is for the old RC5 OSD, right?
 - _Below that you find packet statistics. First number is badblocks, i.e. errors that could not be corrected by the FEC, these lead to visible glitches. Obviously, you want to keep that number as low as possible. Second number is  Third number is . The two numbers in parenthes show received and decoded telemetry packets._
 
