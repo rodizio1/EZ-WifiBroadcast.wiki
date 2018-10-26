@@ -55,8 +55,8 @@ For Cleanflight/Betaflight/Inav/etc.: Do not send an inverted serial signal, the
 |14      | CPU use/temperature of GroundPi. |
 |15      | GPS Heading in degrees. |
 |16      | GPS Speed. |
-|17      | GPS height (AMSL). |
-|18      | GPS height (MSL). |
+|17      | GPS height (MSL). |
+|18      | Climb/Fall rate in m/s. |
 |19      | - |
 |20      | - |
 |21      | Distance to Home/Starting point. |
