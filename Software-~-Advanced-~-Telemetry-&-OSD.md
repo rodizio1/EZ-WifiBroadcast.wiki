@@ -37,60 +37,36 @@ For Cleanflight/Betaflight/Inav/etc.: Do not send an inverted serial signal, the
 
 ![OSD](https://github.com/bortek/EZ-WifiBroadcast/blob/develop/wiki-content/Software_Advanced_Telemetry%20and%20OSD/WBC_OSD.png)
 
-1- Best signal strength received from all cards (in the example above, card Rx3 has the best signal strength).
-
-2- Lost packets. 
-- (Too many lost packets will lead to badblocks and thus visible glitches. If this number is constantly counting up you have either interference, bad wiring or (only with Ralink RX cards) have the transmitter too near to the receiver.)
-
-
-3- Number of received packets. 
-
-28- Signal strength and number of received packets for each individual RX cards.
-
-4- Graphical best signal strength.
-
-5- RSSI signal ?
-
-6- Live video bitrate. Number in parentheses is the maximum available bitrate that was measured.
-
-7-
-8- 
-
-9- Video bitrate (the bitrate that raspivid has been set to).
-
-10- CTS mode.
-
-11- sent/lost packets for R/C and telemetry uplink.
-
-12- signal strength for R/C and telemetry uplink.
-
-13- CPU use/temperature of airPi.
-
-14- CPU use/temperature of groundPi.
-
-15- GPS Direction in degrees.
-
-16- GPS Speed.
-
-17- GPS height (AMSL)
-
-18- GPS height (MSL).
-
-19-
-20-
-21- Distance to Home/Starting point.
-
-22- Latitude.
-
-23- Longitude.
-
-24- Flight mode.
-
-25- Aircraft's Batt voltage.
-
-26- Aircraft's Batt consumption.
-
-27- Number of GPS satellites acquired.
+| Number | Desciption|
+|:------:|:----------|
+|1       | Best signal strength received from all cards (in the example above, card Rx3 has the best signal strength).|
+|2       | Lost packets. (Too many lost packets will lead to badblocks and thus visible glitches. If this number is constantly counting up you have either interference, bad wiring or (only with Ralink RX cards) have the transmitter too near to the receiver.) |
+|3       | Number of received packets. |
+|4       | Graphical best signal strength.|
+|5       | RSSI signal ?|
+|6       | Live video bitrate. Number in parentheses is the maximum available bitrate that was measured.|
+|7       | - |
+|8       | - | 
+|9       | Video bitrate (the bitrate that raspivid has been set to). |
+|10      | CTS mode.|
+|11      | sent/lost packets for R/C and telemetry uplink. |
+|12      | signal strength for R/C and telemetry uplink. |
+|13      | CPU use/temperature of AirPi. |
+|14      | CPU use/temperature of GroundPi. |
+|15      | GPS Heading in degrees. |
+|16      | GPS Speed. |
+|17      | GPS height (AMSL). |
+|18      | GPS height (MSL). |
+|19      | - |
+|20      | - |
+|21      | Distance to Home/Starting point. |
+|22      | GPS Latitude. |
+|23      | GPS Longitude. |
+|24      | Flight mode. |
+|25      | Aircraft's Battery voltage. |
+|26      | Aircraft's Battery consumption. |
+|27      | Number of GPS satellites acquired. |
+|28      | Signal strength and number of received packets for each individual RX cards. |
 
 
 - _Below that you find packet statistics. First number is badblocks, i.e. errors that could not be corrected by the FEC, these lead to visible glitches. Obviously, you want to keep that number as low as possible. Second number is  Third number is . The two numbers in parenthes show received and decoded telemetry packets._
