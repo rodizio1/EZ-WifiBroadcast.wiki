@@ -39,9 +39,7 @@ For Cleanflight/Betaflight/Inav/etc.: Do not send an inverted serial signal, the
 
 1. Best signal strength received from all cards (in the example above, card Rx3 has the best signal strength).
 
-2. Lost packets. 
-- Too many lost packets will lead to badblocks and thus visible glitches. If this number is constantly counting up you have either interference, bad wiring or (only with Ralink RX cards) have the transmitter too near to the receiver.
-
+2. Lost packets. (Too many lost packets will lead to badblocks and thus visible glitches. If this number is constantly counting up you have either interference, bad wiring or (only with Ralink RX cards) have the transmitter too near to the receiver.)
 
 3. Number of received packets. 
 
@@ -93,5 +91,5 @@ For Cleanflight/Betaflight/Inav/etc.: Do not send an inverted serial signal, the
 27. Number of GPS satellites acquired.
 
 
-- Below that you find packet statistics. First number is badblocks, i.e. errors that could not be corrected by the FEC, these lead to visible glitches. Obviously, you want to keep that number as low as possible. Second number is  Third number is . The two numbers in parenthes show received and decoded telemetry packets.
+- _Below that you find packet statistics. First number is badblocks, i.e. errors that could not be corrected by the FEC, these lead to visible glitches. Obviously, you want to keep that number as low as possible. Second number is  Third number is . The two numbers in parenthes show received and decoded telemetry packets._
 
