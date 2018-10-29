@@ -1,6 +1,6 @@
 # Community builds for RC-control systems
 
-## careyer's builds
+## careyer's/sepa's builds
 
 ### EZ-WifiBroadcast RC-Control system based on FrSky Taranis X9D
 This build was meant as a solution to mount everything that is needed for EZ-WifiBroadcast to the handheld Taranis X9D Transmitter. All hardware is neatly contained in a custom milled aluminum enclose which also acts as a heat sink for the Raspberry's CPU. The system still fits snugly into the Taranis transport case. The stock Taranis battery (NiMh) was replaced with two 25650 LiIon cells. Battery lasts for about 6h non-stop operation.  
