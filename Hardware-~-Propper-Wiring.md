@@ -21,3 +21,9 @@ YOU NEED TO SUPPLY BOTH THE RASPBERRY PI AND THE WIFI CARDS WITH STABLE 5 VOLTS!
 ![Wiring-052nh.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Propper%20Wiring/Wiring-052nh.jpg)
 ![Wiring-Pi1B.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Propper%20Wiring/Wiring-Pi1B.jpg)
 
+Example of a groundPi powered through GPIO (+ 5V -> pin 4 / ground -> pin 6) :
+
+![groundPi_power_wiring.jpg](https://github.com/bortek/EZ-WifiBroadcast/blob/develop/wiki-content/Hardware_Propper%20Wiring/Yes21_groundPi_power_wiring.jpg)
+
+The 3A BEC can also power a 7" HDMI screen with a micro USB connector.
+
