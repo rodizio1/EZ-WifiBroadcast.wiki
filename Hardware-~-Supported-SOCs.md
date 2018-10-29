@@ -5,7 +5,7 @@ EZ-WiFiBraodcast as of now supports the follwing SOCs:
 * Raspberry Pi Pi3B (NOT the new Pi3B+)
 * Raspberry Pi Zero *
 * Raspberry Pi Zero W *
-* Odroid-W
+* Odroid-W (not available anymore ...)
 
 ### *Notes 
 AirPi: The CPUs are around 75% maxxed out with standard settings (6Mbit bitrate, 8/4/1024 FEC). Two AirPi WiFi dongles and bitrates above about 9Mbit/s (depending on FEC settings etc.) will not be possible.
