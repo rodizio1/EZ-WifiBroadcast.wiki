@@ -53,8 +53,8 @@ Example of a Pi zero W H (H for already soldered hat) connected with a PixHawk 3
 |4       | Graphical best signal strength.|
 |5       | RSSI signal ?|
 |6       | Live video bitrate. Number in parentheses is the maximum available bitrate that was measured.|
-|7       | - |
-|8       | - | 
+|7       | _?_|
+|8       | _?_| 
 |9       | Video bitrate (the bitrate that raspivid has been set to). |
 |10      | CTS mode.|
 |11      | sent/lost packets for R/C and telemetry uplink. |
@@ -65,8 +65,8 @@ Example of a Pi zero W H (H for already soldered hat) connected with a PixHawk 3
 |16      | GPS Speed. |
 |17      | GPS height (MSL). |
 |18      | Climb/Fall rate in m/s. |
-|19      | - |
-|20      | - |
+|19      | _don't understand difference with 16 ..._|
+|20      | _don't understand difference with 17 ..._|
 |21      | Distance to Home/Starting point. |
 |22      | GPS Latitude. |
 |23      | GPS Longitude. |
@@ -75,7 +75,4 @@ Example of a Pi zero W H (H for already soldered hat) connected with a PixHawk 3
 |26      | Aircraft's Battery consumption. |
 |27      | Number of GPS satellites acquired. |
 |28      | Signal strength and number of received packets for each individual RX cards. |
-
-Where does this info belong to? I think this is for the old RC5 OSD, right?
-- _Below that you find packet statistics. First number is badblocks, i.e. errors that could not be corrected by the FEC, these lead to visible glitches. Obviously, you want to keep that number as low as possible. Second number is  Third number is . The two numbers in parenthes show received and decoded telemetry packets._
 
