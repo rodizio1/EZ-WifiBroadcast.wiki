@@ -24,11 +24,11 @@ The received telemetry data stream will also be saved in text and raw form to an
 
 
 ### 3. Wiring
-- Connect the serial port TX pin of your flight controller to the serial port RX pin on the Pi. _**WARNING:**_ The Pi uses 3.3V logic level on the serial ports, make sure your flight control also uses 3.3V. 5V might destroy the Pi serial port! (See [https://pinout.xyz/](https://pinout.xyz/) for pinout).
+- Connect the serial port TX pin of your flight controller to the serial port RX pin on the Pi. _**WARNING:**_ The Pi uses 3.3V logic level on the serial ports, make sure your flight control also uses 3.3V. 5V might destroy the Pi serial port! So don't connect the + 5V ! (See [https://pinout.xyz/](https://pinout.xyz/) for pinout).
 
-- For a Pixhawk follow this link ([http://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html](http://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html)), but don't connect the red + 5V.
+- For a Pixhawk follow this link ([http://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html](http://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html)).
 
-![RaspberryPi_Pixhawk_wiring1.jpg](http://ardupilot.org/dev/_images/RaspberryPi_Pixhawk_wiring1.jpg)
+![RaspberryPi_Pixhawk_wiring1.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_RC%20via%20MAVlink/EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg)
 
 Example of a Pi zero W H (H for already soldered hat) connected with a PixHawk 3 Pro :
 
