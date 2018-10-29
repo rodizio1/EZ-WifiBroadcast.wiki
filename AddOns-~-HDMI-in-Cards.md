@@ -15,7 +15,7 @@ This card is very similar to B101. I have tested it with Pi Zero. It connects di
 ## Auvidea B101 (not for Pi zero)
 This is a HDMI to CSI-2 Bridge (15 pin FPC) adapter. The output from this card plug in directly into camera slot on Pi. 
 
-Here is the response (via email) from Auvidea about the supported resolution. "the B101 only supports 1080p25, because this is a limitation of the Toshiba driver in the RPi. However there will be the V20, which has SDI input and it fully emulates the Pi camera. Here 1080p at any frame rate up to 30 Hz is supported. The Pi seems to max out at 47Hz. We are looking at new versions which will have LVDS and HDMI input. The B101 rev 3 supports all Pi A/1/2/3 models, not Pi zero."
+Here is the response (via email) from Auvidea about the supported resolution. "the B101 only supports 1080p25, because this is a limitation of the Toshiba driver in the RPi. However there will be the V20, which has SDI input and it fully emulates the Pi camera. Here 1080p at any frame rate up to 30 Hz is supported. The Pi seems to max out at 47Hz. We are looking at new versions which will have LVDS and HDMI input. The B101 rev 3 supports all Pi A/1/2/3 models, not Pi zero.
 
 Technical details are here http://www.auvidea.eu/download/manual/B10x_technical_reference_1.3.pdf
 
