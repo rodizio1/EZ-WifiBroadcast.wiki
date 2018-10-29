@@ -65,8 +65,8 @@ Example of a Pi zero W H (H for already soldered hat) connected with a PixHawk 3
 |16      | GPS Speed. |
 |17      | GPS height (MSL). |
 |18      | Climb/Fall rate in m/s. |
-|19      | _don't understand difference with 16 ..._|
-|20      | _don't understand difference with 17 ..._|
+|19      | Airspeed|
+|20      | Barometric altitude|
 |21      | Distance to Home/Starting point. |
 |22      | GPS Latitude. |
 |23      | GPS Longitude. |
