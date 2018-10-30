@@ -35,8 +35,7 @@ This adapter will provide around 60mW output power. Range should be roughly arou
 
 _**NOTE:**_ There have been reports that the TL-WN722N V1 seems to be replaced by V2 versions. These V2 versions use a completely different chipset and are _not_ compatible. Consider asking the seller for the version, if it says "V2" on the back of the dongle it's the wrong chipset!
 
-_**NOTE:**_ Under certain circumstances, the second antenna on the PCB causes bad reception. Please disconnect the antenna by removing the white PCB component on the back of the PCB like shown below (in the picture, the component was soldered to the upper pad to be able to reverse the mod if needed)
-
+_**NOTE:**_ The PCB/chip has got a second antenna port. Soldering a second antenna to it might increase the robustness of the link.
 ![TP-Link_722N-mod.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Hardware_Supported%20WiFi%20adapters/TP-Link_722N-mod.jpg)
 
 ### AW-NU138
