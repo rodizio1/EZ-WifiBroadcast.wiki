@@ -28,7 +28,7 @@ The received telemetry data stream will also be saved in text and raw form to an
 
 - For a Pixhawk follow this link ([http://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html](http://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html)).
 
-![RaspberryPi_Pixhawk_wiring1.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_RC%20via%20MAVlink/EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg)
+
 
 Example of a Pi zero W H (H for already soldered hat) connected with a PixHawk 3 Pro :
 
