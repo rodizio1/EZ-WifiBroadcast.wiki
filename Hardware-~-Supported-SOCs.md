@@ -1,8 +1,8 @@
-EZ-WiFiBraodcast as of now supports the follwing SOCs:
+EZ-WiFiBroadcast as of now supports the follwing SOCs:
 * Raspberry Pi A+ *
 * Raspberry Pi 1B+ *
 * Raspberry Pi 2B
-* Raspberry Pi Pi3B (NOT the new Pi3B+)
+* Raspberry Pi Pi3B (**NOT** the new Pi3B+)
 * Raspberry Pi Zero *
 * Raspberry Pi Zero W *
 * Odroid-W (not available anymore ...)
