@@ -1,4 +1,4 @@
-EZ-WiFiBroadcast as of now supports the follwing SOCs:
+EZ-WiFiBroadcast as of now supports the follwing Pi models:
 * Raspberry Pi A+ *
 * Raspberry Pi 1B+ *
 * Raspberry Pi 2B
