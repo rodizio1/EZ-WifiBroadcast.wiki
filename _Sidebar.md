@@ -12,7 +12,7 @@ _**General**_
 _**Hardware Setup**_
   * [Proper Wiring](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Propper-Wiring)
   * Power Supply (BECs)
-  * [Supported SOCs](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Supported-SOCs)
+  * [Supported Pi models](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Supported-SOCs)
   * [Supported Cameras](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Supported-Cameras)
   * [Supported WiFi Adapters](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Supported-WiFi-adapters)
   * [Supported Displays](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Supported-Displays) 
