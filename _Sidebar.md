@@ -38,12 +38,12 @@ _**RC Control**_
   * [Reliable Setups](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-Reliable-Setups)
 
 _**Ground Stations**_
-  * [Mission Planner](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-Mission-Planner) (PC)
-  * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-QGroundControl) (PC / Mac / Android /iOS)
-  * APM Planner (Linux)
+  * [Mission Planner](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-Mission-Planner) (Windows)
+  * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-QGroundControl) (Windows / Linux / Mac / Android /iOS)
+  * APM Planner (Windows / Mac / Linux)
   * [Tower](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-Tower) (Android)
   * [FPV_VR](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-FPV_VR) (Android)
-  * [GStreamer](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-GStreamer) (PC / Mac / Linux)
+  * [GStreamer](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-GStreamer) (Windows / Mac / Linux)
   * [Fishing FanCam](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-FishingFanCam) (iOS)
 
 
