@@ -64,7 +64,7 @@ The following walks you trough on how to setup MAVlink RC-Control using a Tarani
 
     `RC=mavlink`
 
-    `CTS_PROTECTION=Y`
+    `CTS_PROTECTION=auto`
 
 5.  Unplug your regular RC-Receiver from PixHawk and(!) cut power 
 6.  Connect your AirPi serial to Telem1 of your PixHawk (you may also use Telem2, following settings need to modified accordingly) 
