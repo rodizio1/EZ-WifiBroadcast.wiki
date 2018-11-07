@@ -68,11 +68,11 @@ _**Community-HUB**_
   * [3D Printed accessories](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-~-3D-Printed-accessories)
   * [Tips and tricks](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-~-Tips-and-tricks)
 
+
+_**Developer's Corner**_
+* [Room for Improvement](https://github.com/bortek/EZ-WifiBroadcast/wiki/Room-for-Improvement)
+
 ***
 [_**Links**_](https://github.com/bortek/EZ-WifiBroadcast/wiki/Links)
 
 [_**Known Issues**_](https://github.com/bortek/EZ-WifiBroadcast/wiki/Known-Issues)
-
-
-_**Developer's Corner**_
-* [Pictures](https://github.com/bortek/EZ-WifiBroadcast/wiki/Room-for-Improvement)
