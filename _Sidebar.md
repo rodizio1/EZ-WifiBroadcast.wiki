@@ -73,4 +73,4 @@ _**Community-HUB**_
 
 [_**Known Issues**_](https://github.com/bortek/EZ-WifiBroadcast/wiki/Known-Issues)
 
-[_**Developer's corner**_](https://github.com/bortek/EZ-WifiBroadcast/wiki/developer)
+[_**Developer's corner**_](https://github.com/bortek/EZ-WifiBroadcast/wiki/Developer's-corner)
