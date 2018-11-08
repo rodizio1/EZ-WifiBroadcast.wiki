@@ -1,21 +1,21 @@
 Pay attention to the version number of the wifi adapter, manufacturers often use a completely different chipset with a different version number!
 
-| Name                     | 2.4G | 5.8G | TX Power | Chip | Diversity | RC | Notes          |
+| Name                     | Dual bands 2.4/5.8 | TX Power | Chip | Diversity | RC |Notes| Available in 2018           |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| CSL 300Mbit              | X    | X   | 30mW   | RT5572 | X  |    | low range on 5g due to stock antenna     |
-| ALFA AWUS036NHA          | X    |     | 280mW  | AR9271 |    | X  | 2.3ghz capable                           |
-| ALFA AWUS051NH v2        | X    | X   | 330mW  | RT3572 |    |    | stock antenna 5db gain, pattern too flat |
-| ALFA AWUS052NH v2        | X    | X   | 330mW  | RT3572 | X  |    | stock antenna 5db gain, pattern too flat |
-| ALFA AWUS1900            | X    | X   |        | RTL8814 | ?  |    | 4 antennas, support coming soon          |
-| ALFA AWUS036ACH          | X    | X   |        | RTL8812 | ?  |    | 2 antennas, support coming soon          |
-| ALFA AWUS036AC           | X    | X   |        | RTL8812 | ?  |    | 2 antennas, support coming soon          |
-| Ubiquiti Wifistation     | X    |     | >800mW | AR9271 |    | X  | 2.3ghz capable                           |
-| Ubiquiti Wifistation EXT | X    |     | >800mW | AR9271 |    | X  | 2.3ghz capable                           |
-| TPLink TL-WN722N V1      | X    |     | 60mW   | AR9271 |    | X  | 2.3ghz capable                           |
-| TPLink TL-WDN3200        | X    | X   |        | RT5572 | X  |    |                                          |
-| Rosewill RNX-N600UBE     | X    | X   |        | RT5572 | X  |    |                                          |
-| AW-NU138                 | X    |     | 50mW   | AR9271 |    | X  | 2.3ghz capable, needs good cooling       |
-| AW-NU137                 | X    |     | 70mW   | AR9271 |    | X  | I-PEX antenna connection                 |
+| CSL 300Mbit              | X   | 30mW   | RT5572 | X  |    | low range on 5g due to stock antenna     |X|
+| ALFA AWUS036NHA          |2.4 | 280mW  | AR9271 |    | X  | 2.3ghz capable                           |X|
+| ALFA AWUS051NH v2        | X   | 330mW  | RT3572 |    |    | stock antenna 5db gain, pattern too flat |?|
+| ALFA AWUS052NH v2        | X   | 330mW  | RT3572 | X  |    | stock antenna 5db gain, pattern too flat |?|
+| ALFA AWUS1900            | X   |    ?    | RTL8814 | X  |    | 4 antennas, support coming soon          |X|
+| ALFA AWUS036ACH          | X   |   ?     | RTL8812 | X  |    | 2 antennas, support coming soon          |X|
+| ALFA AWUS036AC           | X   |    ?    | RTL8812 | X  |    | 2 antennas, support coming soon          |X|
+| Ubiquiti Wifistation     |  2.4   | >800mW | AR9271 |    | X  | 2.3ghz capable                           |?|
+| Ubiquiti Wifistation EXT | 2.4    | >800mW | AR9271 |    | X  | 2.3ghz capable                           |?|
+| TPLink TL-WN722N V1      |  2.4   | 60mW   | AR9271 |    | X  | 2.3ghz capable                           |?|
+| TPLink TL-WDN3200        | X   |        | RT5572 | X  |    |                                          |?|
+| Rosewill RNX-N600UBE     | X   |        | RT5572 | X  |    |                                          |?|
+| AW-NU138                 |  2.4   | 50mW   | AR9271 |    | X  | 2.3ghz capable, needs good cooling       |?|
+| AW-NU137                 |   2.4  | 70mW   | AR9271 |    | X  | I-PEX antenna connection                 |?|
 
 ### **AWUS036NHA**
 This adapter will provide around 280mW output power. Ranges of several kilometers have been reported (with directional antennas though).
