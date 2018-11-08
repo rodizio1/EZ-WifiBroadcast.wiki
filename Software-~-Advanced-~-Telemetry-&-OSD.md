@@ -49,31 +49,31 @@ Example of a Pi zero W H (H for already soldered hat) connected with a PixHawk 3
 | Number | Desciption|
 |:------:|:----------|
 |1       | Best signal strength received from all cards (in the example above, card Rx3 has the best signal strength).|
-|2       | Lost packets. (Too many lost packets will lead to badblocks and thus visible glitches. If this number is constantly counting up you have either interference, bad wiring or (only with Ralink RX cards) have the transmitter too near to the receiver.) |
-|3       | Number of received packets. |
-|4       | Graphical best signal strength.|
-|5       | RSSI signal ?|
-|6       | Live video bitrate. Number in parentheses is the maximum available bitrate that was measured.|
-|7       | _?_|
-|8       | _?_| 
-|9       | Video bitrate (the bitrate that raspivid has been set to). |
-|10      | CTS mode.|
-|11      | sent/lost packets for R/C and telemetry uplink. |
-|12      | signal strength for R/C and telemetry uplink. |
-|13      | CPU use/temperature of AirPi. |
-|14      | CPU use/temperature of GroundPi. |
-|15      | GPS Heading in degrees. |
-|16      | GPS Speed. |
-|17      | GPS height (MSL). |
-|18      | Climb/Fall rate in m/s. |
-|19      | Airspeed|
-|20      | Barometric altitude|
-|21      | Distance to Home/Starting point. |
-|22      | GPS Latitude. |
-|23      | GPS Longitude. |
-|24      | Flight mode. |
-|25      | Aircraft's Battery voltage. |
-|26      | Aircraft's Battery consumption. |
-|27      | Number of GPS satellites acquired. |
-|28      | Signal strength and number of received packets for each individual RX cards. |
+|2       | Bad blocks/visible glitches counter. With stock settings, one "block" consists of 8 data and 4 FEC packets, thus allowing for a maximum of 4 lost packets without the badblock counter increasing (and visible glitches appearing) |
+|3       | Lost packet counter |
+|4       | "FEC/packetloss display". Green (or low): no packetloss. Yellow (or medium): packetloss is occuring, but still being corrected by the FEC (i.e. not enough to lead to visible glitches yet). Red (or high): heavy packetloss with visible glitches |
+|5       | RSSI value from Mavlink telemetry data, i.e. non-WBC R/C RSSI |
+|6       | Video bitrate (the bitrate that raspivid has been set to). Number in parentheses is the maximum available bitrate that was measured |
+|7       | Injection fail count. Increased whenever the TX card could not inject data because the channel was already occupied |
+|8       | FEC packets skipped count. Increases whenever the TX had to skip FEC packets because the channel was already occupied | 
+|9       | Live video bitrate, i.e. the amount of video data per second that is currently being received |
+|10      | CTS mode |
+|11      | lost packets for R/C and telemetry uplink |
+|12      | signal strength for uplink |
+|13      | CPU load/temperature of AirPi |
+|14      | CPU load/temperature of GroundPi |
+|15      | GPS Heading in degrees |
+|16      | GPS Speed |
+|17      | GPS height (MSL) |
+|18      | Climb/Fall rate in m/s |
+|19      | Airspeed |
+|20      | Barometric altitude |
+|21      | Distance to Home/Starting point |
+|22      | GPS Latitude |
+|23      | GPS Longitude |
+|24      | Flight mode |
+|25      | Aircraft's Battery voltage |
+|26      | Aircraft's Battery consumption |
+|27      | Number of GPS satellites acquired |
+|28      | Signal strength and number of lost packets for each individual RX cards |
 
