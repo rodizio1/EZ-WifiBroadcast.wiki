@@ -58,10 +58,11 @@ Perhaps but most likely not. We welcome testing but WBC relies on WiFi capable o
 
 * **What is an AirPi / GroundPi?** Since EZ-Wifibroadcast is a bi-directional link both Raspberries (on the aircraft and at the ground) transmit and receive. Therefore at times it can be confusing and misleading to talk about TX (Transmitter) and RX (Receiver). Hence new terms were formed "AirPi" = Raspberry on the aircraft; "GroundPi" = "Raspberry on the Ground. 
 
-* **How about Circular vs. Linear polarized antennas?** 
-
-Whereas circular polarized antennas are the de-facto standard in regular FPV flying they do not give any advantages with digital FPV. Circular polarized antennas are known to be very effective in suppressing signal reflections which degrade quality of analogue transmissions a lot. Every circular polarized antenna has a penalty of -3dbi compared to a linear polarized antenna. Digital (packet based) transmission however can make use of reflected signals quite easily due to the packet numbering and such can use reflected signals effectively to further reduce packet loss. Hence circular polarized antennas loose their single best property but the overall -3dbi penalty compared to linear antennas remains. Bottom line: It rather hurts more than it helps.
-(this faq entry needs to be corrected, it's bullshit)
+* **How about Circular vs. Linear polarized antennas?** Circular antennas are known to be very effective in suppressing signal reflections (multipathing) which degrade quality of analogue transmissions a lot. Digital systems are not affected by multipathing though (and often can even make use of it), so circular antennas are not as important like it is the case with analog video systems.
+However, circular antennas still have some advantages compared to linear antennas:
+  - Work independent of angle to each other, almost no polarization losses
+  - Typical transmitter antennas have a lower gain and thus higher opening angle than linear antennas
+  - Less susceptible to signal blocking from nearby solid objects
 
 
 * **How can I support this project?** Spread the word! WBC is relatively young and unknown, the more users we can attract, the more contributors can potentially work to improve WBC. You can also contribute by suggesting bug fixes, enhancements, perform testing, and get involved right here on github. 
