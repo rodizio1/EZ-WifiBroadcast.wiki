@@ -1,50 +1,39 @@
 # Quick guide on how to shrink an .img file to the least possible size. 
 
-Inside the .img file there are usually two partitions: /boot partition and the main partition holding operating system , home directory etc. The first one  /boot is possible to mount using different tools in Windows and get to the files. But the second partition will be much more difficult to mount on Windows as it a type of a Linux partition. Therefore in this guide we will show to do it on a Linux box. I did this on CentOS but it can be done on any other.
+[PiShrink](https://github.com/Drewsif/PiShrink) is a bash script that automatically shrinks a pi image that will then resize to the max size of the SD card on first boot. This will make putting the image back onto the SD card faster and the shrunk images will compress better.
 
-Get .img file into your linux box. Run this to examine it's contents
+## Usage
+    sudo pishrink.sh [-s] imagefile.img [newimagefile.img]
 
-```bash
-# kpartx -l FILE.img
-```
+If the -s option is given the script will skip the autoexpanding part of the process. If you specify the newimagefile.img parameter, the script will make a copy of imagefile.img and work off that. You will need enough space to make a full copy of the image to use that option.
+Prerequisites
 
-Output will be something like this
+## Prerequisites 
+If using Ubuntu, you will likely see an error about `e2fsck` being out of date and `metadata_csum`. The simplest fix for this is to use Ubuntu 16.10 and up, as it will save you a lot of hassle in the long run.
 
-loop3p1 : 0 65536 /dev/loop1 8192
-loop3p2 : 0 8388608 /dev/loop2 81920
+## Installation
+    wget https://raw.githubusercontent.com/Drewsif/PiShrink/master/pishrink.sh
+    chmod +x pishrink.sh
+    sudo mv pishrink.sh /usr/local/bin
 
-This shows two partitions without creating any loop devices. Now create two loop devices. 
-
-```bash
-# kpartx -a FILE.img`
-```
-
-They will end up as /dev/mapper/loop0p1 and /dev/mapper/loop0p2. 
-
-The final step is to mount them. Create mount dirs before mounting.
-
-```bash
-# mkdir /mnt2/loop1 /mnt2/loop2
-# mount -o loop /dev/mapper/loop0p1 /mnt2/loop1/
-# mount -o loop /dev/mapper/loop0p2 /mnt2/loop2/
-```
-
-Done. You partitions are now accessible under /mnt2/loop1 and /mnt2/loop2
-
-Copy or edit files as needed. You can now unmount the partitions
-
-```bash
-# umount /mnt2/loop1
-# umount /mnt2/loop2
-```
-
-You should now be able to write .img to SDcard and boot into it.
-```bash
-# sudo dd if=/dev/"your SDcard" of=FILE.img
-```
-You can find the name of "your SDcard" with :
-```bash
-# lsblk
-```
-**don't use sda**, it's your main harddisk and it would be totally erased !!
-"your SDcard" should named sdb or sdc or mmcblk0. Try the lsblk command with and without our SDcard to identify its label.
+## Example
+    user@localhost PiShrink]$ sudo pishrink.sh pi.img
+    e2fsck 1.42.9 (28-Dec-2013)
+    Pass 1: Checking inodes, blocks, and sizes
+    Pass 2: Checking directory structure
+    Pass 3: Checking directory connectivity
+    Pass 4: Checking reference counts
+    Pass 5: Checking group summary information
+    /dev/loop1: 88262/1929536 files (0.2% non-contiguous), 842728/7717632 blocks
+    resize2fs 1.42.9 (28-Dec-2013)
+    resize2fs 1.42.9 (28-Dec-2013)
+    Resizing the filesystem on /dev/loop1 to 773603 (4k) blocks.
+    Begin pass 2 (max = 100387)
+    Relocating blocks             XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+    Begin pass 3 (max = 236)
+    Scanning inode table          XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+    Begin pass 4 (max = 7348)
+    Updating inode references     XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+    The filesystem on /dev/loop1 is now 773603 blocks long.
+    
+    Shrunk pi.img from 30G to 3.1G
