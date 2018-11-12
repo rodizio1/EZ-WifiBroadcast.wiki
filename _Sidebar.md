@@ -28,7 +28,7 @@ _**Software Setup**_
     * [Configuration Profiles](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-Configuration-profiles)
     * [USB Tethering](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-USB-Tethering)
     * [WiFi Hotspot](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-WiFi-Hotspot)
-    * [Ethernet Tethering](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-Ethernet-Tethering)
+    * [Ethernet Hotspot](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-Ethernet-Hotspot)
     * [Ground Recording](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-Ground-Recording)
 
 _**RC Control**_
