@@ -16,11 +16,11 @@ What could be improved about that:
 
 1. Since the two clocks (that is, at the transmitter end, the camera frame clock generating frames with, let's say 60fps and, on the receiving end, the HDMI display which also usually runs with 60Hz) are not synchronized, we see latency increasing and decreasing in a sawtooth pattern, best case would be 0ms of additional latency waiting for vsync on the receiving side, worst case would be 16.6ms of waiting. If we had a way of synchronizing the display on the receiving end, we could always keep the latency added near 0ms (maybe 1-2ms in practice), which would reduce average latency by about 7ms as well as reduce jitter from 16ms to around 1-2ms.
 
-2. Use of the GPU for parsing the h264 stream and looking for delimiters
+2. Use of the GPU for parsing the h264 stream and looking for delimiters, see the links about the gst-mmal project below for more information and code examples.
 
  
 ### Frame buffering
-Several frames are buffered inside the GPU when decoding. According to different postings on the Raspberry forum, this can be reduced to one frame by setting some parameter (max_dec_frame_buffering=1).
+Several frames are buffered inside the GPU when decoding. According to different postings on the Raspberry forum, this can be reduced to one frame by setting some parameter (max_dec_frame_buffering=1). If we can reduce the buffering by only one frame, we would already save about 16ms of latency, two frames would be 32ms!
 
 
 
