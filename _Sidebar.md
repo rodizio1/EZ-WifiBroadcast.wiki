@@ -69,7 +69,7 @@ _**Community-HUB**_
 
 
 _**Developer's Corner**_
-* [Room for Improvement](https://github.com/bortek/EZ-WifiBroadcast/wiki/Room-for-Improvement)
+* [Room for Improvement](https://github.com/bortek/EZ-WifiBroadcast/wiki/Development-~-Room-for-Improvement)
 * [Mounting Images](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-~-Mounting-images)
 * [Shrinking Images](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-%7E-Shrinking-Images)
 
