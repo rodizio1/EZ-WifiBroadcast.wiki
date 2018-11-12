@@ -53,6 +53,7 @@ _**Expert Settings**_
   * [SSH shell](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-~-SSH-shell)
   * WinSCP (copying files)
   * [Mounting Images](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-~-Mounting-images)
+  * [Shrink Images](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-%7E-Shrinking-Images)
   * [Raspivid camera settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-~-Raspivid-camera-settings)
   * [Optimizing-Power-Consumption](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-~-Optimizing-Power-Consumption)
 
