@@ -70,6 +70,7 @@ _**Community-HUB**_
 _**Developer's Corner**_
 * [Room for Improvement](https://github.com/bortek/EZ-WifiBroadcast/wiki/Development-~-Room-for-Improvement)
 * [Mounting Images](https://github.com/bortek/EZ-WifiBroadcast/wiki/Development-~-Mounting-images)
+* [Reducing Images size](https://github.com/bortek/EZ-WifiBroadcast/wiki/Development-~-Shrinking-Images)
 * WinSCP (copying files)
 
 
