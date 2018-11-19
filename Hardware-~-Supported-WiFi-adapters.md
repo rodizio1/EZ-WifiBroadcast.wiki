@@ -11,9 +11,9 @@ Pay attention to the version number of the wifi adapter, manufacturers often use
 | ALFA AWUS036AC           | X   |    ?    | RTL8812 | X  |  ?  | 2 antennas, support coming soon          |X|
 | Ubiquiti Wifistation     |  2.4   | >800mW | AR9271 |    | X  | 2.3ghz capable                           |?|
 | Ubiquiti Wifistation EXT | 2.4    | >800mW | AR9271 |    | X  | 2.3ghz capable                           |?|
-| TPLink TL-WN722N V1      |  2.4   | 60mW   | AR9271 |    | X  | 2.3ghz capable                           |?|
-| TPLink TL-WDN3200        | X   |        | RT5572 | X  |    |                                          |?|
-| Rosewill RNX-N600UBE     | X   |        | RT5572 | X  |    |                                          |?|
+| TPLink TL-WN722N V1      |  2.4   | 60mW   | AR9271 |    | X  | 2.3ghz capable                           |X|
+| TPLink TL-WDN3200        | X   |        | RT5572 | X  |    |                                          ||
+| Rosewill RNX-N600UBE     | X   |        | RT5572 | X  |    |                                          ||
 | AW-NU138                 |  2.4   | 50mW   | AR9271 |    | X  | 2.3ghz capable, needs good cooling       |?|
 | AW-NU137                 |   2.4  | 70mW   | AR9271 |    | X  | I-PEX antenna connection                 |?|
 
