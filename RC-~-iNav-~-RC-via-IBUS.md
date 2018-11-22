@@ -10,11 +10,11 @@
 
 1. Edit the wifibroadcast-1.txt in the boot partition (both AirPi & GroundPi) and set:
 
-    `RC=sumd` Or ‘RC=ibus’
+    `RC=sumd` Or `RC=ibus`
 
     `CTS_PROTECTION=Y`
 
-    ‘FC_RC_BAUDRATE=115200’
+    `FC_RC_BAUDRATE=115200`
 
 ### INAV Configurator Settings
 
