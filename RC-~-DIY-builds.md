@@ -47,6 +47,7 @@ Hardware used:
 * [Logilink UA0139 4 Port USB 2.0-Hub](https://www.amazon.de/USB-2-0-Hub-Smile-4-Port/dp/B0063UWJ4G)
 * [MINI DCDC UBEC BEC 2-6s DC 4.5-24V Step Down Module](https://www.banggood.com/MINI-DCDC-UBEC-BEC-2-6s-DC-4_5-24V-Step-Down-Module-for-FPV-Multicopters-p-1106869.html?rmmds=myorder&cur_warehouse=CN) (2x)
 * 25650 LiIon Cells (2x)
+* [2S Lipo-Battery-Voltage-Indicator] (https://www.banggood.com/1-5S-Lipo-Battery-Voltage-Display-Indicator-Board-p-1073721.html?rmmds=search&ID=47891&cur_warehouse=CN)
 * lots of small parts (SMA and JST connectors, etc...)
 
 Pictures:  
