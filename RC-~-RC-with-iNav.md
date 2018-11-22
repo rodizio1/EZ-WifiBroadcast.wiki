@@ -30,4 +30,4 @@
 
 2. Test. Power everything while the FC is connected to the iNav configurator and view the receiver tab 
 
-![EZ-WBC_iNav_02.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_iNav_RC_via_IBUS/EZ-WBC_iNav_02.jpg)
+![EZ-WBC_iNav_02.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_RC_with_iNav/EZ-WBC_iNav_02.jpg)
