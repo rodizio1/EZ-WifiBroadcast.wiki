@@ -26,6 +26,8 @@
 
 ### Hardware
 
-* Connect the Pi tx pin to your flight controller uart rx pin. This is the uart you have selected in the configurator. This uart might also be shared and/or labeled as the designated serial rx pin (serial rx, sbus, ppm) it depends on your board. 
+1. Connect the Pi tx pin to your flight controller uart rx pin. This is the uart you have selected in the configurator. This uart might also be shared and/or labeled as the designated serial rx pin (serial rx, sbus, ppm) it depends on your board. Keep in mind some boards have soft serial capability thereby allowing an uninverted serial connection to be made
+
+2. Test. Power everything while the FC is connected to the iNAV configurator and view the receiver tab 
 
 ![EZ-WBC_iNav_02.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_iNav_RC_via_IBUS/EZ-WBC_iNav_02.jpg)
