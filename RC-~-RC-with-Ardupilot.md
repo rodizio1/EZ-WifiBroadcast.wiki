@@ -93,7 +93,7 @@ Go ahead and set:
 `SERIAL1_BAUD=57`  
 `SERIAL1_PROTOCOL=1` (for EZ-WifiBroacast >= v1.6 final choose `=2` for MAVlink 2)
 
-![ArduPilot_Serial_Config_01.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_FC%20Parameters/ArduPilot_Serial_Config_01.JPG)
+![ArduPilot_Serial_Config_01.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_RC_with_Ardupilot/ArduPilot_Serial_Config_01.JPG)
 
 ### Stream Rates Setup
 Arducopter supports so called "telemetry streaming". You can choose from different subsets of telemetry information and how often you want the Flight Controller (FC) to stream that particular set of data per second (defined in Hz). These parameters are the so called `SRx_Parameters` where x represents the serial port number. In this walk-through we are using `Telem1` (aka Serial1) - hence X=1.
@@ -112,7 +112,7 @@ The following parameters have to be found working very reliably:
 `SR1_RAW_SENS=2`  
 `SR1_RC_CHAN=2`  
 
-![ArduPilot_Serial_Config_02.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_FC%20Parameters/ArduPilot_Serial_Config_02.JPG)
+![ArduPilot_Serial_Config_02.JPG](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_RC_with_Ardupilot/ArduPilot_Serial_Config_02.JPG)
 
 Now we are finished. After saving the parameters to the FC (Save Parameters Button), power cycle your FC and you should see all your OSD elements happily populated with the correct telemetry informations. Also [RC Control via MAVlink](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-RC-via-MAVlink) should work now!
 
