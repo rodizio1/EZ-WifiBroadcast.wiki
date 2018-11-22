@@ -2,7 +2,7 @@
 
 ### NOTES
 * only atheros chipsets support RC via EZ-WBC. ([Supported WiFi Adapters](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Supported-WiFi-adapters))
-* review your INAV board here before buying and connecting ([iNAV boards](https://github.com/iNavFlight/inav/tree/master/docs))
+* review your iNav board here before buying and connecting ([iNav boards](https://github.com/iNavFlight/inav/tree/master/docs))
 * only uninverted rc serial connections can be made
 * recommended and tested baud rate for RC is 115200
 
@@ -16,7 +16,7 @@
 
     `FC_RC_BAUDRATE=115200`
 
-### INAV Configurator Settings
+### iNav Configurator Settings
 
 1. Connect your flight controller to the configurator and open the Ports tab 
 
@@ -28,6 +28,6 @@
 
 1. Connect the Pi tx pin to your flight controller uart rx pin. This is the uart you have selected in the configurator. This uart might also be shared and/or labeled as the designated serial rx pin (serial rx, sbus, ppm) it depends on your board. Keep in mind some boards have soft serial capability thereby allowing an uninverted serial connection to be made
 
-2. Test. Power everything while the FC is connected to the iNAV configurator and view the receiver tab 
+2. Test. Power everything while the FC is connected to the iNav configurator and view the receiver tab 
 
 ![EZ-WBC_iNav_02.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_iNav_RC_via_IBUS/EZ-WBC_iNav_02.jpg)
