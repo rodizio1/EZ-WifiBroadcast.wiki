@@ -17,19 +17,19 @@ Hardware used:
 * lots of small parts (SMA and JST connectors, etc...)
 
 Pictures:  
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_01_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_01_sm.JPG)
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_02_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_02_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_01_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_01_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_02_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_02_sm.JPG)
 
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_03_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_03_sm.JPG)
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_04_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_04_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_03_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_03_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_04_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_04_sm.JPG)
 
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_05_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_05_sm.JPG)
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_06_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_06_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_05_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_05_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_06_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_06_sm.JPG)
 
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_07_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_07_sm.JPG)
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_08_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_08_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_07_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_07_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_08_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_08_sm.JPG)
 
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_09_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS1_09_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_09_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS1_09_sm.JPG)
 
 
 
@@ -51,22 +51,22 @@ Hardware used:
 * lots of small parts (SMA and JST connectors, etc...)
 
 Pictures:  
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_02_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_02_sm.JPG)
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_01_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_01_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_02_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_02_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_01_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_01_sm.JPG)
 
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_03_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_03_sm.JPG)
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_07_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_07_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_03_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_03_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_07_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_07_sm.JPG)
 
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_05_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_05_sm.JPG)
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_06_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_06_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_05_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_05_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_06_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_06_sm.JPG)
 
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_04_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_04_sm.JPG)
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_08_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_08_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_04_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_04_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_08_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_08_sm.JPG)
 
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_09_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_09_sm.JPG)
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_10_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_10_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_09_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_09_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_10_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_10_sm.JPG)
 
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_11_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_11_sm.JPG)
-[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_12_sm.JPG" width=320 height=214>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_12_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_11_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_11_sm.JPG)
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_12_sm.JPG" width=320 height=214>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_DIY_builds/FS2_12_sm.JPG)
 
 ***
