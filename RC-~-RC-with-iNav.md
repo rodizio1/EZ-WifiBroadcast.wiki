@@ -1,4 +1,4 @@
-## iNAV RC via Serial Protocol and EZ-WBC
+## iNav RC via Serial Protocol and EZ-WBC
 
 ### NOTES
 * only atheros chipsets support RC via EZ-WBC. ([Supported WiFi Adapters](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Supported-WiFi-adapters))
