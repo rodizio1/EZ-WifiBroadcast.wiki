@@ -66,6 +66,6 @@ Pictures:
 [<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_10_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_10_sm.JPG)
 
 [<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_11_sm.JPG" width=320>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_11_sm.JPG)
-
+[<img src="https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_12_sm.JPG" width=320 height=214>](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_Reliable_Setups/FS2_12_sm.JPG)
 
 ***
