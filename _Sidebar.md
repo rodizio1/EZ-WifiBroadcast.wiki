@@ -17,7 +17,7 @@ _**Hardware Setup**_
   * [Supported WiFi Adapters](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Supported-WiFi-adapters)
   * [Supported Displays](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Supported-Displays) 
   * [Antennas](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Antennas)
-  * [DIY builds](https://github.com/bortek/EZ-WifiBroadcast/wiki/HQardware-~-DIY-builds)
+  * [DIY builds](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-DIY-builds)
 
 _**Software Setup**_
   * Quick Start Guide
