@@ -1,7 +1,9 @@
 ## iNAV RC via Serial Protocol and EZ-WBC
 
 ### NOTES
-* only atheros chipset support RC via EZ-WBC. [Supported SOCs](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Supported-SOCs)
+* only atheros chipsets support RC via EZ-WBC. [Supported SOCs](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Supported-SOCs)
+* review your INAV board here before buying and connecting [iNAV boards](https://github.com/iNavFlight/inav/tree/master/docs)
+* only uninverted rc serial connections can be made
 * recommended and tested baud rate for RC is 115200
 
 ### EZ-WBC Settings
