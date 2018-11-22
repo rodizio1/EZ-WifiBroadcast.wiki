@@ -8,15 +8,21 @@
 
 ### EZ-WBC Settings
 
-* Access * BOTH * EZ-WBC sd card settings in the wifibroadcast-1.txt
-* Choose a serial protocol. Edit the line “RC=disabled” to read either “RC=sumd” or “RC=ibus”
-* Set the RC baud rate. Edit the line “FC_RC_BAUDRATE=“ to read “FC_RC_BAUDRATE=115200”
+1. Edit the wifibroadcast-1.txt in the boot partition (both AirPi & GroundPi) and set:
+
+    `RC=sumd` Or ‘RC=ibus’
+
+    `CTS_PROTECTION=Y`
+
+    ‘FC_RC_BAUDRATE=115200’
 
 ### INAV Configurator Settings
 
-* Connect your flight controller to the configurator and open the Ports tab 
-* Turn on “Serial RX” on the Uart you have connected the wire from the Pi tx pin. Now save settings
-* Open the Configuration tab. Under Receiver Mode select “RX_SERIAL” and the protocol you choose earlier in EZ-WBC settings. Now save settings
+1. Connect your flight controller to the configurator and open the Ports tab 
+
+2. Turn on “Serial RX” on the Uart you have connected the wire from the Pi tx pin. Now save settings
+
+3. Open the Configuration tab. Under Receiver Mode select “RX_SERIAL” and the protocol you choose earlier in EZ-WBC settings. Now save settings
 
 ### Hardware
 
