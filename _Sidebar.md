@@ -36,7 +36,7 @@ _**RC Control**_
   * Ardupilot specific[RC via MAVlink](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-RC-via-MAVlink)
   * ArduPilot : [FC Parameters](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-FC-Parameters)
   * iNav :  [RC via IBUS](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-iNav-~-RC-via-IBUS)
-  * [DIY builds](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-Reliable-Setups)
+  * [DIY builds](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-DIY-builds)
 
 _**Ground Stations**_
   * [Mission Planner](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-Mission-Planner) (Windows)
