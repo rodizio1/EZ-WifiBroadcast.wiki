@@ -43,11 +43,6 @@ _**Community-HUB**_
   * [Tips and tricks](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-~-Tips-and-tricks)
 
 
-_**Developer's Corner**_
-* [Room for Improvement](https://github.com/bortek/EZ-WifiBroadcast/wiki/Development-~-Room-for-Improvement)
-* [Mounting Images](https://github.com/bortek/EZ-WifiBroadcast/wiki/Development-~-Mounting-images)
-
-
 ***
 [_**Links**_](https://github.com/bortek/EZ-WifiBroadcast/wiki/Links)
 
