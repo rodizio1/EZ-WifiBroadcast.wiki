@@ -8,7 +8,7 @@ Essentially there are two ways in which EZ-WBC facilitates RC control, rc via ma
 * If you have a flight controller which can be controlled by  MAVLink RC_CHANNELS_OVERRIDE messages then that is the recommended solution. Since the RC_CHANNELS_OVERRIDE is an integral part of the bi-directional MAVLink telemetry protocol both Telemetry and RC can happily co-exist on the very same transmission medium. WifiBroadcast sends telemetry alongside the HD-video stream that means that only a single HF-Link between GCS and aircraft is required. 
 * If your flight controller cannot be controlled by MAVLink RC_CHANNELS_OVERRIDE messages you can still use EZ-WBC for RC control. You must have a flight controller that accepts one of the following uninverted serial receiver protocols: MSP, SUMD (Graupner/JR), IBUS (FlySky), SRXL / XBUS Mode B (Multiplex)
 
-If you meet any of these requirements you will simply plug in a supported usb Joystick (or transmitter) into the GroundPi. The inputs will be sent to the AirPi and forwarded on to your flight controller.
+If you meet any of these requirements you can eliminate your old radio receiver. Simply configure software and hardware and then plug in a supported usb joystick (or transmitter) into the GroundPi. The inputs will be sent to the AirPi and forwarded on to your flight controller.
 
 **One HF-Link for all aspects of modern UAV operations: Video + Telemetry + Control**
 
