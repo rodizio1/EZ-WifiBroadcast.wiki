@@ -20,16 +20,10 @@ _**Hardware Setup**_
   * [DIY builds](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-DIY-builds)
 
 _**Software Setup**_
-  * Quick Start Guide
+
   * [Basic configuration options](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Basic-configuration-options)
-  * Advanced Options
-    * [Telemetry & OSD](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-Telemetry-&-OSD)
-    * [Bi-directional Telemetry](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-Bidirectional-telemetry)
-    * [Configuration Profiles](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-Configuration-profiles)
-    * [USB Tethering](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-USB-Tethering)
-    * [WiFi Hotspot](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-WiFi-Hotspot)
-    * [Ethernet Hotspot](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-Ethernet-Hotspot)
-    * [Ground Recording](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-Ground-Recording)
+  * [Telemetry & OSD](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-Telemetry-&-OSD)
+  * [Bi-directional Telemetry](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-Bidirectional-telemetry)
 
 _**RC Control**_
   * [General](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-General)
@@ -40,7 +34,6 @@ _**RC Control**_
 _**Ground Stations**_
   * [Mission Planner](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-Mission-Planner) (Windows)
   * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-QGroundControl) (Windows / Linux / Mac / Android /iOS)
-  * APM Planner (Windows / Mac / Linux)
   * [Tower](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-Tower) (Android)
   * [FPV_VR](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-FPV_VR) (Android)
   * [GStreamer](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-GStreamer) (Windows / Mac / Linux)
@@ -56,10 +49,6 @@ _**Expert Settings**_
 
 _**Extensions / AddOns**_
   * [HDMI-in cards](https://github.com/bortek/EZ-WifiBroadcast/wiki/AddOns-~-HDMI-in-Cards)
-  * WebCams
-  * Video Switcher
-  * Thermal (FLIR, Seek)
-  * 360° cameras
 
 _**Community-HUB**_
   * [Pictures](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-~-Pictures)
@@ -71,7 +60,6 @@ _**Developer's Corner**_
 * [Room for Improvement](https://github.com/bortek/EZ-WifiBroadcast/wiki/Development-~-Room-for-Improvement)
 * [Mounting Images](https://github.com/bortek/EZ-WifiBroadcast/wiki/Development-~-Mounting-images)
 * [Reducing Images size](https://github.com/bortek/EZ-WifiBroadcast/wiki/Development-~-Shrinking-Images)
-* WinSCP (copying files)
 
 
 ***
