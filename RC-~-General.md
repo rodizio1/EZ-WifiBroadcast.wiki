@@ -11,28 +11,3 @@ WifiBroadcast is cabable of direct control of your model by transmitting your co
 * If your flight controller cannot be controlled by MAVLink RC_CHANNELS_OVERRIDE messages you can still use EZ-WBC for RC control. You must have a flight controller that accepts one of the following uninverted serial receiver protocols: MSP, SUMD (Graupner/JR), IBUS (FlySky), SRXL / XBUS Mode B (Multiplex). [RC with iNAV](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-RC-with-iNav)
 
 If you meet any of these requirements you can eliminate your old radio receiver. As described in this wiki you will configure software and hardware and then plug-in a supported usb joystick (or transmitter) into the GroundPi. The inputs will be sent to the AirPi and forwarded on to your flight controller.
-
-**One HF-Link for all aspects of operations: Video + Telemetry + Control**
-
-* Only single HF-Link (WiFi) required
-* weight savings
-* cost savings
-* simplicity
-* EZ-WBC rc control longer range than video 
-
-## Input Devices / Joysticks
-In order to allow control of your model the user needs some sort of usb joystick which will provide input to the GroundPi. For this HID-compatible USB-Joysticks and traditional RC transmitters (with usb/hid ability) can be used as input device. For the sake of simplicity this input device will be referred to as joystick in the following.
-The joystick simply connects via USB to the GroundPi and gets recognized automatically by the system. All standard HID-compatible joysticks can be used, however we recommend using a decent quality joystick with good quality gimbals and a narrow stick dead-band. Best results have been reported using RC transmitters with a USB-port (normaly used for flight simulators) can be used. NOTE: if possible disable the rf transmission function on your RC transmitter so that it does not interfere with EZ-WBC. 
-
-The following joysticks are known to work well with EZ-WifiBroadcast:
-* FrSky Taranis X9D
-* FrSky Taranis X9D+
-* FrSky Taranis X9E
-* iRangeX IR8M
-* [GeeekPi Raspberry Pi USB-Joystick controller](https://www.robotshop.com/en/joystick-controller-board-raspberry-pi.html) 
-
-**SBUS is a serial protocol, why is it not supported?**
-
-SBUS indeed is a serial protocol. However it has an inverted signal and a non-standard baudrate of 100.000 baud. The RaspberryPi serial port can not be configured to this non-standard baudrate, nor can the signal be inverted. Therefore SBUS sadly is not possible as of now. There is a slight chance that this could be possible with a software-serial but again the above mentioned limitations apply: complex coding / higher CPU load.
-
-There is a prototype implementation of SBUS readily available but it is not 100% bug free. It needs work. If you are a skilled coder and want to have a try just open an issue on the repository. We are happy to share the code.
