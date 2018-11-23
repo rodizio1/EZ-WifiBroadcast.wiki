@@ -4,8 +4,6 @@
 _**General**_
   * [Features](https://github.com/bortek/EZ-WifiBroadcast/wiki/General-~-Features)
 
-_**Hardware Setup**_
-  * [DIY builds](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-DIY-builds)
 
 _**Software Setup**_
 
