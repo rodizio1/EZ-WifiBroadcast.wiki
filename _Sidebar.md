@@ -45,7 +45,6 @@ _**Expert Settings**_
   * [Transmit power settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-~-Transmit-power-settings)
   * [SSH shell](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-~-SSH-shell)
   * [Raspivid camera settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-~-Raspivid-camera-settings)
-  * [Optimizing-Power-Consumption](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-~-Optimizing-Power-Consumption)
 
 _**Extensions / AddOns**_
   * [HDMI-in cards](https://github.com/bortek/EZ-WifiBroadcast/wiki/AddOns-~-HDMI-in-Cards)
@@ -59,7 +58,6 @@ _**Community-HUB**_
 _**Developer's Corner**_
 * [Room for Improvement](https://github.com/bortek/EZ-WifiBroadcast/wiki/Development-~-Room-for-Improvement)
 * [Mounting Images](https://github.com/bortek/EZ-WifiBroadcast/wiki/Development-~-Mounting-images)
-* [Reducing Images size](https://github.com/bortek/EZ-WifiBroadcast/wiki/Development-~-Shrinking-Images)
 
 
 ***
