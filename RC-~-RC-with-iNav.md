@@ -20,13 +20,13 @@
 
 1. Connect your flight controller to the configurator and open the Ports tab 
 
-2. Turn on “Serial RX” on the Uart you have connected the wire from the Pi tx pin. Now save settings
+2. Turn on “Serial RX” on the Uart you have connected the wire from the AirPi tx pin. Now save settings
 
 3. Open the Configuration tab. Under Receiver Mode select “RX_SERIAL” and the protocol you choose earlier in EZ-WBC settings. Now save settings
 
 ### Hardware
 
-1. Connect the Pi tx pin to your flight controller uart rx pin. This is the uart you have selected in the configurator. This uart might also be shared and/or labeled as the designated serial rx pin (serial rx, sbus, ppm) it depends on your board. Keep in mind some boards have soft serial capability thereby allowing an uninverted serial connection to be made. NOTE: softserial connections are limited to 19200 baud. This limits you to the msp protocol in EZ-WBC, which is msp v1. Users have had success with msp rc but beware.
+1. Connect the AirPi tx pin to your flight controller uart rx pin. This is the same uart you have selected in the configurator. This uart might also be shared and/or labeled as the designated serial rx pin (serial rx, sbus, ppm) it depends on your board. Keep in mind some boards have soft serial capability thereby allowing an uninverted serial connection to be made. NOTE: softserial connections are limited to 19200 baud. This limits you to the msp protocol in EZ-WBC, which is msp v1. Users have had success with msp rc but beware.
 
 2. Test. Power everything while the FC is connected to the iNav configurator and view the receiver tab 
 
