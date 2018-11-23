@@ -33,7 +33,6 @@ _**Software Setup**_
 
 _**RC Control**_
   * [General](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-General)
-  * [RC via regular RC protocols](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-regular-RC-protocols)
   * [RC with Ardupilot](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-RC-with-Ardupilot) (MAVlink)
   * [RC with iNav](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-RC-with-iNav)
   * [DIY builds](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-DIY-builds)
