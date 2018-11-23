@@ -18,10 +18,10 @@ If you meet any of these requirements you can eliminate your old radio receiver.
 * cost savings
 
 ## Input Devices / Joysticks
-In order to allow control of your model the user needs some sort of usb joystick which will provide input to the GroundPi. For this HID-compatible USB-Joysticks and traditional rc transmitters (with usb/hid ability) can be used as input device. For the sake of simplicity this input device will referred to as joystick in the following.
-The joystick simply connects via USB to the GroundPi and gets recognized automatically by the system. All standard HID-compatible joysticks can be used, however we recommend using a decent quality joystick with good quality gimbals and a narrow stick dead-band. Best results have been reported using RC-Transmitters with a USB-port (normaly used for flight simulators) can be used. NOTE: if possible disable the rf transmission function on your transmitter so that it does not interfere with EZ-WBC. 
+In order to allow control of your model the user needs some sort of usb joystick which will provide input to the GroundPi. For this HID-compatible USB-Joysticks and traditional RC transmitters (with usb/hid ability) can be used as input device. For the sake of simplicity this input device will be referred to as joystick in the following.
+The joystick simply connects via USB to the GroundPi and gets recognized automatically by the system. All standard HID-compatible joysticks can be used, however we recommend using a decent quality joystick with good quality gimbals and a narrow stick dead-band. Best results have been reported using RC transmitters with a USB-port (normaly used for flight simulators) can be used. NOTE: if possible disable the rf transmission function on your RC transmitter so that it does not interfere with EZ-WBC. 
 
-The following Joysticks are known to work perfectly with EZ-WifiBroadcast:
+The following joysticks are known to work perfectly with EZ-WifiBroadcast:
 * FrSky Taranis X9D
 * FrSky Taranis X9D+
 * FrSky Taranis X9E
