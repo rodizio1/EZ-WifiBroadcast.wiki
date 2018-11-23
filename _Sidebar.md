@@ -11,10 +11,6 @@ _**General**_
 
 _**Hardware Setup**_
   * [Proper Wiring](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Propper-Wiring)
-  * [Supported Pi models](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Supported-Pi-models)
-  * [Supported Cameras](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Supported-Cameras)
-  * [Supported WiFi Adapters](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Supported-WiFi-adapters)
-  * [Supported Displays](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Supported-Displays) 
   * [Antennas](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Antennas)
   * [DIY builds](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-DIY-builds)
 
