@@ -10,7 +10,6 @@ _**General**_
 
 
 _**Hardware Setup**_
-  * [Proper Wiring](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Propper-Wiring)
   * [Antennas](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Antennas)
   * [DIY builds](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-DIY-builds)
 
