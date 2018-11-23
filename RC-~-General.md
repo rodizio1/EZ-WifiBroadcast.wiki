@@ -11,7 +11,7 @@ Essentially there are two ways in which EZ-WBC facilitates RC control, rc via ma
 
 If you meet any of these requirements you can eliminate your old radio receiver. Simply configure software and hardware and then plug in a supported usb joystick (or transmitter) into the GroundPi. The inputs will be sent to the AirPi and forwarded on to your flight controller.
 
-**One HF-Link for all aspects of modern UAV operations: Video + Telemetry + Control**
+**One HF-Link for all aspects of operations: Video + Telemetry + Control**
 
 * Only single HF-Link (WiFi) required
 * weight savings
