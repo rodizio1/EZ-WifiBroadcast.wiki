@@ -19,15 +19,6 @@ _**RC Control**_
   * [RC with iNav](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-RC-with-iNav)
   * [DIY builds](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-DIY-builds)
 
-_**Ground Stations**_
-  * [Mission Planner](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-Mission-Planner) (Windows)
-  * [QGroundControl](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-QGroundControl) (Windows / Linux / Mac / Android /iOS)
-  * [Tower](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-Tower) (Android)
-  * [FPV_VR](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-FPV_VR) (Android)
-  * [GStreamer](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-GStreamer) (Windows / Mac / Linux)
-  * [Fishing FanCam](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-FishingFanCam) (iOS)
-
-
 _**Expert Settings**_
   * [OSD MAVLink message types](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-~-OSD-MAVLink-message-types)
   * [Transmit power settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-~-Transmit-power-settings)
