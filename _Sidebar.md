@@ -36,14 +36,3 @@ _**Expert Settings**_
 
 _**Extensions / AddOns**_
   * [HDMI-in cards](https://github.com/bortek/EZ-WifiBroadcast/wiki/AddOns-~-HDMI-in-Cards)
-
-_**Community-HUB**_
-  * [Pictures](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-~-Pictures)
-  * [3D Printed accessories](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-~-3D-Printed-accessories)
-  * [Tips and tricks](https://github.com/bortek/EZ-WifiBroadcast/wiki/Community-~-Tips-and-tricks)
-
-
-***
-[_**Links**_](https://github.com/bortek/EZ-WifiBroadcast/wiki/Links)
-
-[_**Known Issues**_](https://github.com/bortek/EZ-WifiBroadcast/wiki/Known-Issues)
