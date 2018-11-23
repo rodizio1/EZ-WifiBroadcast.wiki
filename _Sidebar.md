@@ -34,5 +34,3 @@ _**Expert Settings**_
   * [SSH shell](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-~-SSH-shell)
   * [Raspivid camera settings](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-~-Raspivid-camera-settings)
 
-_**Extensions / AddOns**_
-  * [HDMI-in cards](https://github.com/bortek/EZ-WifiBroadcast/wiki/AddOns-~-HDMI-in-Cards)
