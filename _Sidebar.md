@@ -12,10 +12,9 @@ _**Software Setup**_
   * [Bi-directional Telemetry](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-Bidirectional-telemetry)
 
 _**RC Control**_
-  * [General](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-General)
-  * [RC with Ardupilot](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-RC-with-Ardupilot) (MAVlink)
+  * [RC General](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-General)
   * [RC with iNav](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-RC-with-iNav)
-  * [DIY builds](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-DIY-builds)
+
 
 _**Expert Settings**_
   * [OSD MAVLink message types](https://github.com/bortek/EZ-WifiBroadcast/wiki/Expert-~-OSD-MAVLink-message-types)
