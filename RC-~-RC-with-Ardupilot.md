@@ -1,6 +1,7 @@
 ## Fundamentals of RC Control via MAVLink
-MAVLink defines certain message types one of which is the so called "[RC_CHANNELS_OVERRIDE](https://mavlink.io/en/messages/common.html#RC_CHANNELS_OVERRIDE)" message type. These messages are used to command the Flight Controller (FC) to ignore all inputs from the regular RC-Receiver (SBUS, SUMD, CPPM...) and instead overwrite the according RC channels with the information that is sent as a payload with the RC_CHANNELS_OVERRIDE messages. Thus this feature can be used to override the RC Transmitter and control the UAV from a GCS but it can also be used as the sole way to fly the drone. There is no need to have a actual (regular RC receiver) connected to the FC.
+MAVLink defines certain message types one of which is "[RC_CHANNELS_OVERRIDE](https://mavlink.io/en/messages/common.html#RC_CHANNELS_OVERRIDE)" message. These messages are used to command the Flight Controller (FC) to ignore all inputs from the regular RC-Receiver (SBUS, SUMD, CPPM...) and instead overwrite the according RC channels with the information that is sent as a payload with the RC_CHANNELS_OVERRIDE messages. Thus this feature can be used to override the RC Transmitter and control the UAV from a GCS but it can also be used as the sole way to fly the drone. There is no need to have a actual (regular RC receiver) connected to the FC.
 
+### Note
 * Currently limited to 8Ch (due to legacy MAVLink v1 support only) 
 
 ## Setting up MAVlink RC-Control with ArduPilot
@@ -34,8 +35,7 @@ The following walks you trough on how to setup MAVlink RC-Control using a Tarani
 
 10.  Once up and running connect your Taranis via USB to the GroundPi
      
-     You will notice a small "USB icon" showing on the Taranis Display. It is now in USB-Joystick Mode / Depending on 
-     your OpenTX version it might even prompt you to choose the mode) 
+     You will notice a small "USB icon" showing on the Taranis Display. It is now in USB-Joystick Mode / Depending on your OpenTX version it might even prompt you to choose the mode
 
      ![Taranis USB Icon](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_RC_with_Ardupilot/TaranisUSB_Joystick.JPG)
 
@@ -62,7 +62,7 @@ Open the `Config/Tuning` | `Full Parameter Tree` page.
 
 Set the baudrate of the respective telemetry port to 57600 baud. For telemetry ports used for MAVLink communication you may select to use MAVLink1 by setting the SERIALx_PROTOCOL to “1” or MAVLink2 by setting SERIALx_PROTOCOL to “2”.
 
-Go ahead and set:  
+Set:  
 `SERIAL1_BAUD=57`  
 `SERIAL1_PROTOCOL=1` (for EZ-WifiBroacast >= v1.6 final choose `=2` for MAVlink 2)
 
@@ -90,7 +90,6 @@ The following parameters have to be found working very reliably:
 Now we are finished. After saving the parameters to the FC (Save Parameters Button), power cycle your FC and you should see all your OSD elements happily populated with the correct telemetry informations. Also [RC Control via MAVlink](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-RC-via-MAVlink) should work now!
 
 **Note:** If you want to learn more specific details about SRx_Parameters consult this [comprehensive MAVlink documentation at ardupilot.org](http://ardupilot.org/copter/docs/parameters.html#sr1-parameters). 
-
 
 
 
