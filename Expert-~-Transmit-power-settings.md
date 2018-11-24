@@ -14,7 +14,7 @@ Important: Except for low-power Ralink dongles (see below), there is no need to 
 
 
 ### Setting transmit power
-- Login to the linux console (see [here](https://github.com/bortek/EZ-WifiBroadcast/wiki/Logging-into-the-linux-console) on how to do that)
+- Login to the linux console (see [here](Expert-~-SSH-shell) on how to do that)
 
 Atheros: 
 - Type e.g. `txpower_atheros 50` to change txpower value to "50". Min. value is 1, max. value is 63, default is 58.
