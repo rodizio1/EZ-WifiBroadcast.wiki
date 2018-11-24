@@ -35,7 +35,7 @@ _**RC Control**_
   * [General](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-General)
   * [RC with Ardupilot](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-RC-with-Ardupilot) (MAVlink)
   * [RC with iNav](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-RC-with-iNav)
-  * [DIY builds](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-DIY-build.md)
+  * [DIY builds](https://github.com/bortek/EZ-WifiBroadcast/wiki/RC-~-DIY-builds.md)
 
 _**Ground Stations**_
   * [Mission Planner](https://github.com/bortek/EZ-WifiBroadcast/wiki/GCS-~-Mission-Planner) (Windows)
