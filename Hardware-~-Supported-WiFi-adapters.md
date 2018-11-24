@@ -1,30 +1,4 @@
-## Supported Raspberry PIs
-
-EZ-WiFiBroadcast as of now supports the follwing Pi models:
-* Raspberry Pi A+ *
-* Raspberry Pi 1B+ *
-* Raspberry Pi 2B
-* Raspberry Pi Pi3B (**NOT** the new Pi3B+)
-* Raspberry Pi Zero *
-* Raspberry Pi Zero W *
-* Odroid-W (not available anymore ...)
-
-### *Notes 
-AirPi: The CPUs are around 75% maxxed out with standard settings (6Mbit bitrate, 8/4/1024 FEC). Two AirPi WiFi dongles and bitrates above about 9Mbit/s (depending on FEC settings etc.) will not be possible.
-
-GroundPi: Raspberry Pi1 and Pi Zero are not supported anymore from version 1.3 on. Use a Pi2 or Pi3.- i.e: **GroundPi needs to be at least a Pi2**
-
-
-## Supported Cameras
-* Raspberry Pi Camera Module V1 ("V1.3" on the PCB)
-* Raspberry Pi Camera Module V2 ("V2.1" on the PCB)
-
-For using 3rd party cameras via HDMI please refer to the [HDMI-in cards](https://github.com/bortek/EZ-WifiBroadcast/wiki/AddOns-~-HDMI-in-Cards) Section
-
-
 Pay attention to the version number of the wifi adapter, manufacturers often use a completely different chipset with a different version number!
-
-## Supported Wifi cards
 
 | Name                     | Dual bands 2.4/5.8 | TX Power | Chip | Diversity | RC |Notes| Available in 2018           |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -119,18 +93,3 @@ Another way to increase output power is to use a low-power wifi stick combined w
 https://www.banggood.com/2_4G-2W-Radio-Signal-Booster-Antenna-Feeder-For-DJI-Phantom-Multirotor-TX-Extend-Range-p-986756.html?rmmds=search
 
 Real output power is around 600mW with a low-power AR9271 stick.
-
-
-## Supported Display Options 
-Virtually any screen/monitor connected to the HDMI port on your Pi will work. Besides that the following displays have been successfully tested:
- - Samsung 32 inch TV connected via HDMI to Pi.
- - Pi Official Screen connected to CSI port on your Pi. Resolution 800x480.
- - An LCD module from old 17 inch laptop with eBay driver [(for example this)](http://www.ebay.com/itm/HDMI-VGA-2AV-Lcd-controller-Board-VS-TY2662-V1-for-LCD-panel-Only-driver-board-/181596796562?hash=item2a48033692:g:TGEAAOSwQJhUdwFZ) using 1920x1080 to HDMI on Pi. Default FPS.
- - Goggles One (1920x1080) (set to fixed 1920x1080 resolution in config.txt!)
- - Headplay HD (1280x800)
- - Fatshark Base HD (1280x720)
- - Fatshark HDO (960x720)
- - Fatshark HD1/2/3 (800x600) (set to fixed 800x600 resolution in config.txt!)
- - Yuneec Skyview
-
-Please note that the monitor has to be connected and powered before the Pi is powered because the auto-detection only works at start-up. You can define your (custom) monitor resolution in config.txt statically though to be able to connect the monitor after the Pi is already running.
