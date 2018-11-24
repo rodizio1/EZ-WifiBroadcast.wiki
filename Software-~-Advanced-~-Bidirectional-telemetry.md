@@ -7,5 +7,5 @@
 **Wiring diagram for bi-directional telemetry:**
 on pixhawk side.
 
-![RaspberryPi_Pixhawk_wiring1.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_RC_with_Ardupilot/EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg)
+![RaspberryPi_Pixhawk_wiring1.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/Software_Advanced_Bidirectional%20telemetry/EZ-WifiBroadcast_PixHawk_Pinout_sm.jpg)
 
