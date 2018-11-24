@@ -30,6 +30,6 @@
 
 2. Test. Power everything while the FC is connected to the iNav configurator and view the receiver tab 
 
- **NOTE** Because most users will want telemetry as well as RC via EZ-WBC: **Serial RX and telemetry are not allowed to share the same uart in the iNAV configurator**. Connect the AirPi rx pin (telemetry) to a different uart than the one you have assigned rc control (serial RX)
+ **NOTE:** Because most users will want telemetry as well as RC via EZ-WBC: **Serial RX and telemetry are not allowed to share the same uart in the iNAV configurator**. Connect the AirPi rx pin (telemetry) to a different uart than the one you have assigned rc control (serial RX)
 
 ![EZ-WBC_iNav_02.jpg](https://raw.githubusercontent.com/bortek/EZ-WifiBroadcast/develop/wiki-content/RC_RC_with_iNav/EZ-WBC_iNav_02_new.jpg)
