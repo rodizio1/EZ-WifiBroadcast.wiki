@@ -4,8 +4,7 @@ MAVLink defines certain message types one of which is "[RC_CHANNELS_OVERRIDE](ht
 ### Note
 * Currently limited to 8Ch (due to legacy MAVLink v1 support only) 
 
-## Setting up MAVlink RC-Control with ArduPilot
-The following walks you trough on how to setup MAVlink RC-Control using a Taranis and ArduCopter (PixHawk)
+## Setting up MAVlink RC-Control with ArduPilot (PixHawk)
 
 1.  Duplicate the currently used Model in your Taranis and assign a new name (e.g.: "MyQuad" -> "MyQuad EZ-WBC")
 2.  Switch to the new Model "MyQuad EZ-WBC"
@@ -49,8 +48,6 @@ The following walks you trough on how to setup MAVlink RC-Control using a Tarani
     1. **Unplug USB-JoyStick  --> FailSafe should be initiated**
 
     2. **Power-Off GroundPi   --> FailSafe should be initiated**
-
-15. Go Flying and have fun!
 
 ## Flight Controller Serial Port Setup via Mission Planner
 The Pixhawk Flight controller has 2 serial ports dedicated to telemetry
