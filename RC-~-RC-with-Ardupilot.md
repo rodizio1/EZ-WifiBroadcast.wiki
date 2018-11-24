@@ -1,11 +1,11 @@
 ## Fundamentals of RC Control via MAVLink
-MAVLink defines certain message types one of which is "[RC_CHANNELS_OVERRIDE](https://mavlink.io/en/messages/common.html#RC_CHANNELS_OVERRIDE)" message. These messages are used to command the Flight Controller (FC) to ignore all inputs from the regular RC-Receiver (SBUS, SUMD, CPPM...) and instead overwrite the according RC channels with the information that is sent as a payload with the RC_CHANNELS_OVERRIDE messages. Thus this feature can be used to override the RC Transmitter and control the UAV from a GCS but it can also be used as the sole way to fly the drone. There is no need to have a actual (regular RC receiver) connected to the FC.
+MAVLink defines certain message types one of which is "[RC_CHANNELS_OVERRIDE](https://mavlink.io/en/messages/common.html#RC_CHANNELS_OVERRIDE)" message. These messages are used to command the Flight Controller (FC) to ignore all inputs from the regular RC-Receiver (SBUS, SUMD, CPPM, etc) and instead override the RC channels with the information that is sent as a payload with the MAVLink RC_CHANNELS_OVERRIDE messages. Thus this feature can be used to override the RC Transmitter and control the UAV from a GCS but it can also be used as the sole way to fly the drone. There is no need to have a standard RC receiver connected to the FC.
 
 ### Note
 * Currently limited to 8Ch (due to legacy MAVLink v1 support only) 
 
 ## Setting up MAVlink RC-Control with ArduPilot (PixHawk)
-
+:
 1.  Duplicate the currently used Model in your Taranis and assign a new name (e.g.: "MyQuad" -> "MyQuad EZ-WBC")
 2.  Switch to the new Model "MyQuad EZ-WBC"
 3.  Enter the "MODEL SETUP" Screen and turn "`Internal RF Mode=OFF`" and "`External RF Mode=OFF`".
