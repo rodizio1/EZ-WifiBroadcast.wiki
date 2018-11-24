@@ -5,7 +5,7 @@ MAVLink defines certain message types one of which is "[RC_CHANNELS_OVERRIDE](ht
 * Currently limited to 8Ch (due to legacy MAVLink v1 support only) 
 
 ## Setting up MAVlink RC-Control with ArduPilot (PixHawk)
-:
+
 1.  Duplicate the currently used Model in your Taranis and assign a new name (e.g.: "MyQuad" -> "MyQuad EZ-WBC")
 2.  Switch to the new Model "MyQuad EZ-WBC"
 3.  Enter the "MODEL SETUP" Screen and turn "`Internal RF Mode=OFF`" and "`External RF Mode=OFF`".
