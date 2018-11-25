@@ -32,6 +32,43 @@ The following joysticks are known to work well with EZ-WifiBroadcast:
 * iRangeX IR8M
 * [GeeekPi Raspberry Pi USB-Joystick controller](https://www.robotshop.com/en/joystick-controller-board-raspberry-pi.html) 
 
+## Setting up R/C over Wifibroadcast with a Joystick
+
+The R/C link from ground Pi to air Pi uses MSP (MultiWii Serial Protocol). This is also what is being output on the air Pi serial port. To use it with other protocols, you can use an Arduino with code by Anemostec to convert the R/C data from MSP to PPM for example.
+
+Be careful, RTH or autopilot is recommended!
+
+### 1. Configure R/C general parameters in wifibroadcast-1.txt
+
+On TX and RX Pi:
+- set `ENABLE_RC=Y`
+- set `CTS_PROTECTION=Y`
+
+On TX Pi:
+- For the onboard Pi serial port leave default `RC_FC_SERIALPORT=/dev/serial0`, if using an external USB2Serial adapter, set `RC_SERIALPORT=/dev/ttyUSB0`
+- Set the `FC_RC_BAUDRATE=` parameter according to your flightcontrol. 19200 is the minimum required.
+
+
+### 2. Configure joystick related settings in joyconfig.txt on RX Pi
+- Axis mapping to ROLL, PITCH, THROTTLE, etc. may need to be changed.
+
+- `#define AXIS0_INITIAL=`sets the initial values for the controls. This is necessary, as it is currently not possible to detect the stick positions until they have been moved. For yaw, roll, pitch you probably want 1500, for throttle 1000.
+
+### 3. Enable R/C RSSI in osdconfig.txt on RX Pi
+- uncomment the `#define RC_RSSI` line
+
+### 4. Wiring
+Connect the serial port RX pin of your flight control to the serial port TX pin on the Raspberry. The Pi uses 3.3V logic level on the serial ports, make sure your flight control also uses 3.3V, or it might not reliably detect the serial signal (See https://pinout.xyz/ for pinout).
+
+### 5. Testing
+- Connect Joystick or Taranis in Joystick mode (Taranis needs to be powered before connecting)
+- Do a ground test for correct packet reception and signal:
+    - increase distance to the aircraft until you are at the end of the video range. R/C control should now still work, you should _not_ see lots of Lost packets in the RSSI display in the upper right corner.
+- If everything works as expected, fly. Be careful, this feature has not been tested much, RTH or autopilot is recommended
+
+
+
+
 **SBUS is a serial protocol, why is it not supported?**
 
 SBUS indeed is a serial protocol. However it has an inverted signal and a non-standard baudrate of 100.000 baud. The RaspberryPi serial port can not be configured to this non-standard baudrate, nor can the signal be inverted. Therefore SBUS sadly is not possible as of now. There is a slight chance that this could be possible with a software-serial but again the above mentioned limitations apply: complex coding / higher CPU load.
