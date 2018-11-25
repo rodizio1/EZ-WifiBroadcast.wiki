@@ -18,7 +18,7 @@
 
 2. To enable RC RSSI on the OSD edit the osdconfig.txt on GroundPi and **uncomment**:
 
-     `#define RC_RSSI` line
+     `#define RC_RSSI` line. (Remove the “#” symbol)
 
 ### iNav Configurator Settings
 
