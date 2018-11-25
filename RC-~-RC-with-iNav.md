@@ -16,6 +16,10 @@
 
     `FC_RC_BAUDRATE=115200`
 
+2. To enable RC RSSI on the OSD edit the osdconfig.txt on GroundPi and **uncomment**:
+
+     `#define RC_RSSI` line
+
 ### iNav Configurator Settings
 
 1. Connect your flight controller to the configurator and open the Ports tab 
