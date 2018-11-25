@@ -3,6 +3,7 @@ MAVLink defines certain message types one of which is "[RC_CHANNELS_OVERRIDE](ht
 
 ### Note
 * Currently limited to 8Ch (due to legacy MAVLink v1 support only) 
+* **review the RC General Page in the wiki**
 
 ## Setting up MAVlink RC-Control with ArduPilot (PixHawk)
 
@@ -87,7 +88,6 @@ The following parameters have to be found working very reliably:
 Now we are finished. After saving the parameters to the FC (Save Parameters Button), power cycle your FC and you should see all your OSD elements happily populated with the correct telemetry informations.
 
 **Note:** If you want to learn more specific details about SRx_Parameters consult this [comprehensive MAVlink documentation at ardupilot.org](http://ardupilot.org/copter/docs/parameters.html#sr1-parameters). 
-
 
 
 
