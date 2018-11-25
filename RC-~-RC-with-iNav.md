@@ -5,6 +5,7 @@
 * review your iNav board here before buying and connecting ([iNav boards](https://github.com/iNavFlight/inav/tree/master/docs))
 * only uninverted rc serial connections can be made
 * recommended and tested baud rate for RC is 115200
+* **review the RC General Page in the wiki**
 
 ### EZ-WBC Settings
 
