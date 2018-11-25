@@ -20,7 +20,6 @@ _**Hardware Setup**_
   * [DIY builds](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-DIY-builds)
 
 _**Software Setup**_
-  * Quick Start Guide
   * [Basic configuration options](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Basic-configuration-options)
   * Advanced Options
     * [Telemetry & OSD](https://github.com/bortek/EZ-WifiBroadcast/wiki/Software-~-Advanced-~-Telemetry-&-OSD)
