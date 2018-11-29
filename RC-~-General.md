@@ -54,7 +54,7 @@ On TX Pi:
 - `#define AXIS0_INITIAL=`sets the initial values for the controls. This is necessary, as it is currently not possible to detect the stick positions until they have been moved. For yaw, roll, pitch you probably want 1500, for throttle 1000.
 
 ### 3. Enable R/C RSSI in osdconfig.txt on RX Pi
-- uncomment the `#define RC_RSSI` line
+- uncomment the `#define RC_RSSI` line (Remove the “//” in front of the line)
 
 ### 4. Wiring
 Connect the serial port RX pin of your flight control to the serial port TX pin on the Raspberry. The Pi uses 3.3V logic level on the serial ports, make sure your flight control also uses 3.3V, or it might not reliably detect the serial signal (See https://pinout.xyz/ for pinout).
