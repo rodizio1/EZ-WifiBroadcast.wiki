@@ -1,4 +1,4 @@
-EZ-WiFiBroadcast as of now supports the follwing Pi models:
+EZ-WiFiBroadcast as of now supports the following Raspberry Pi models:
 * Raspberry Pi A+ * (**NOT** the new Pi3A+)
 * Raspberry Pi 1B+ *
 * Raspberry Pi 2B
