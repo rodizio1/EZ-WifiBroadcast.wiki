@@ -14,7 +14,7 @@
 
 
 ### Quick Start
-- _**IMPORTANT: Read and follow the [wiring instructions](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Propper-Wiring)**_
+- _**IMPORTANT: Read and follow the [wiring instructions](https://github.com/bortek/EZ-WifiBroadcast/wiki/Hardware-~-Proper-Wiring)**_
 
 * Download the sdcard image and unzip it
 
