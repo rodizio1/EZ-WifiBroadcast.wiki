@@ -33,6 +33,7 @@ Several frames are buffered inside the GPU when decoding. According to different
 - https://www.raspberrypi.org/forums/viewtopic.php?t=41584
 - https://www.raspberrypi.org/forums/viewtopic.php?t=41053
 - https://gridforums.nvidia.com/default/topic/752/benchmarks/vdi-click-to-photon-with-raspberry-pi/
+- https://www.raspberrypi.org/forums/viewtopic.php?f=70&t=148390
 - https://www.raspberrypi.org/forums/viewtopic.php?t=157049
 - https://github.com/raspberrypi/firmware/search?utf8=%E2%9C%93&q=SLICE&type=
 - https://gstreamer.freedesktop.org/data/events/gstreamer-conference/2016/John%20Sadler%20-%20Smooth%20video%20on%20Raspberry%20Pi%20with%20gst-mmal%20(Lightning%20Talk).pdf
